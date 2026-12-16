@@ -1,0 +1,90 @@
+{
+  "mining": {
+    "pairs_in": 6322,
+    "mined": 6322,
+    "validated": 4683,
+    "quarantined": 1639,
+    "validation_rate": 0.741,
+    "by_template_radius": {
+      "0": 4057,
+      "1": 626
+    },
+    "quarantine_reasons": {
+      "reverse template produced no output": 806,
+      "round-trip mismatch (1 candidate(s), substrate not recovered)": 813,
+      "no atom correspondence": 6,
+      "round-trip mismatch (3 candidate(s), substrate not recovered)": 3,
+      "round-trip mismatch (2 candidate(s), substrate not recovered)": 10,
+      "round-trip mismatch (4 candidate(s), substrate not recovered)": 1
+    },
+    "mean_site_size": 4.36,
+    "validated_by_mechanism": {
+      "metabolic": 1443,
+      "microbial": 1381,
+      "reductive": 17,
+      "oxidative": 78,
+      "hydrolytic": 151,
+      "unspecified": 1613
+    },
+    "train_reactions_validated": 3278,
+    "distinct_templates_in_train": 1590,
+    "template_classes_kept": 160,
+    "min_support": 3,
+    "train_reactions_in_kept_classes": 1727,
+    "template_support_quantiles": {
+      "p50": 5,
+      "p90": 25,
+      "max": 135
+    }
+  },
+  "corpus": {
+    "samples": 3132,
+    "unique_products": 2688,
+    "unique_parents": 1946,
+    "unique_scaffolds": 692,
+    "template_classes": 161,
+    "mean_atoms_per_product": 19.95,
+    "mean_site_atoms": 4.4,
+    "atom_level_labels": 62486,
+    "positive_atom_labels": 13785,
+    "by_mechanism": {
+      "microbial": 794,
+      "metabolic": 1160,
+      "hydrolytic": 81,
+      "oxidative": 40,
+      "reductive": 15,
+      "unspecified": 1042
+    },
+    "by_branch": {
+      "biotic": 1954,
+      "abiotic": 136,
+      "unspecified": 1042
+    },
+    "by_dataset": {
+      "eawag_tp_parents": 130,
+      "epa_cts::CTS Abiotic Hydrolysis": 94,
+      "eawag_bbd": 656,
+      "epa_cts::EPA PFAS": 88,
+      "epa_cts::EFSA MetaPath": 1110,
+      "epa_cts::AMOS Methods & Fact Sheets": 11,
+      "epa_cts::EPA Environmental Chemistry Methods": 77,
+      "epa_cts::Miscellaneous": 942,
+      "reftps": 24
+    },
+    "mechanism_labelled_share": 0.667,
+    "degeneracy_index_parents_per_product": 1.165,
+    "products_with_multiple_parents": 333,
+    "products_with_multiple_templates": 245
+  },
+  "split_sizes": {
+    "train": 1727,
+    "valid": 703,
+    "test": 702
+  },
+  "split_overlap": {
+    "scaffold_train_test": 0,
+    "product_train_test": 0,
+    "parent_train_test": 78
+  },
+  "test_template_coverage": 0.519
+}

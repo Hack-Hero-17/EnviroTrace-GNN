@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from functools import lru_cache
 from typing import Iterable, List, Optional, Sequence, Set, Tuple
 
 from rdkit import Chem, RDLogger
@@ -55,13 +56,29 @@ def canonical_with_site_remap(mol: Chem.Mol,
     return smi, remapped
 
 
-def inchikey14(smiles_or_mol) -> Optional[str]:
-    """First (skeleton) block of the InChIKey - the identity used for verification."""
-    mol = parse(smiles_or_mol) if isinstance(smiles_or_mol, str) else smiles_or_mol
+@lru_cache(maxsize=200_000)
+def _inchikey14_cached(smiles: str) -> Optional[str]:
+    mol = parse(smiles)
     if mol is None:
         return None
     try:
         return Chem.MolToInchiKey(mol).split("-")[0]
+    except Exception:                                              # noqa: BLE001
+        return None
+
+
+def inchikey14(smiles_or_mol) -> Optional[str]:
+    """First (skeleton) block of the InChIKey - the identity used for verification.
+
+    Memoised on SMILES: structure identity is asked for tens of thousands of times
+    per retrieval run and InChI generation is the dominant cost when it is not.
+    """
+    if isinstance(smiles_or_mol, str):
+        return _inchikey14_cached(smiles_or_mol)
+    if smiles_or_mol is None:
+        return None
+    try:
+        return Chem.MolToInchiKey(smiles_or_mol).split("-")[0]
     except Exception:                                              # noqa: BLE001
         return None
 

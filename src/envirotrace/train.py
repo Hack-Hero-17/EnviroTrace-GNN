@@ -44,10 +44,17 @@ class LabelMaps:
         return LabelMaps(**json.loads(path.read_text(encoding="utf-8")))
 
 
+#: mechanism label used when a source does not record the transformation route.
+#: It is masked out of the mechanism loss and of mechanism accuracy, never
+#: trained on as if it were a seventh mechanism.
+UNSPECIFIED = "unspecified"
+MASK = -100
+
+
 def build_label_maps(samples: Sequence[Sample]) -> LabelMaps:
     return LabelMaps(
-        rules=sorted({s.rule_id for s in samples}),
-        mechanisms=sorted({s.mechanism for s in samples}),
+        rules=sorted({s.rule_id for s in samples if s.rule_id}),
+        mechanisms=sorted({s.mechanism for s in samples} - {UNSPECIFIED}),
     )
 
 
@@ -55,13 +62,15 @@ def to_graphs(samples: Sequence[Sample], maps: LabelMaps) -> List[Graph]:
     r2i, m2i = maps.rule_to_i, maps.mech_to_i
     out = []
     for s in samples:
-        if s.rule_id not in r2i or s.mechanism not in m2i:
+        if s.rule_id not in r2i:
             continue
+        mech = m2i.get(s.mechanism, MASK)
         g = mol_to_graph(
-            s.product_smiles, s.site_indices, r2i[s.rule_id], m2i[s.mechanism],
+            s.product_smiles, s.site_indices, r2i[s.rule_id], mech,
             meta={"parent_smiles": s.parent_smiles, "parent_name": s.parent_name,
                   "source": s.source, "rule_id": s.rule_id, "mechanism": s.mechanism,
-                  "sector": s.sector, "scaffold": s.scaffold},
+                  "sector": getattr(s, "sector", getattr(s, "dataset", "")),
+                  "scaffold": s.scaffold},
         )
         if g is not None:
             out.append(g)
@@ -105,6 +114,7 @@ def evaluate(model: InverseInferenceGNN, graphs: Sequence[Graph],
     site_scores, site_truth = [], []
     rule_top1 = rule_top3 = mech_ok = joint_ok = 0
     n = 0
+    n_mech = 0
     per_mech = defaultdict(lambda: {"n": 0, "rule": 0, "site": 0, "mech": 0})
     per_rule = defaultdict(lambda: {"n": 0, "correct": 0})
     per_source = defaultdict(lambda: {"n": 0, "rule": 0, "site": 0, "mech": 0})
@@ -137,9 +147,11 @@ def evaluate(model: InverseInferenceGNN, graphs: Sequence[Graph],
             r_pred = int(top3[gi, 0])
             r1 = r_pred == r_true
             r3 = r_true in top3[gi].tolist()
-            m_ok = int(mech_pred[gi]) == int(b.mech[gi])
+            mech_labelled = int(b.mech[gi]) >= 0
+            m_ok = mech_labelled and int(mech_pred[gi]) == int(b.mech[gi])
             rule_top1 += int(r1)
             rule_top3 += int(r3)
+            n_mech += int(mech_labelled)
             mech_ok += int(m_ok)
             joint_ok += int(r1 and hit)
             n += 1
@@ -199,7 +211,8 @@ def evaluate(model: InverseInferenceGNN, graphs: Sequence[Graph],
         "rule_top1_accuracy": rule_top1 / n,
         "rule_top3_accuracy": rule_top3 / n,
         "edit_top1_accuracy": (edit_top1 / n) if edit_of is not None else None,
-        "mechanism_accuracy": mech_ok / n,
+        "mechanism_accuracy": mech_ok / max(1, n_mech),
+        "n_mechanism_labelled": n_mech,
         "joint_site_and_rule_accuracy": joint_ok / n,
         "ambiguity_tolerant": None if alt_labels is None else {
             "site_top1_any": round(site_any / n, 4),
@@ -213,7 +226,8 @@ def evaluate(model: InverseInferenceGNN, graphs: Sequence[Graph],
                 "rule_top1": round(v["rule"] / max(1, v["n"]), 4),
                 "edit_top1": round(per_mech_edit[k] / max(1, v["n"]), 4),
                 "site_top1": round(v["site"] / max(1, v["n"]), 4),
-                "mechanism": round(v["mech"] / max(1, v["n"]), 4)}
+                "mechanism": (None if k == "unspecified"
+                              else round(v["mech"] / max(1, v["n"]), 4))}
             for k, v in sorted(per_mech.items())},
         "per_rule": {
             k: {"n": v["n"], "top1": round(v["correct"] / max(1, v["n"]), 4)}

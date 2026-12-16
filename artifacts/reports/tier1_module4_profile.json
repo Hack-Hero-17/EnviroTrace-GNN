@@ -1,0 +1,38 @@
+{
+  "profiles": 50,
+  "min_products_per_profile": 3,
+  "parsimony": 0.25,
+  "per_product": {
+    "parent_recovered": 0.7,
+    "mean_parent_set_size": 3.56,
+    "precision_per_nominated_parent": 0.1966
+  },
+  "joint": {
+    "parent_recovered": 0.62,
+    "mean_parent_set_size": 1.22,
+    "precision_per_nominated_parent": 0.5082,
+    "mean_residual_fraction": 0.0211,
+    "mean_coverage": 0.9789
+  },
+  "worked_example": {
+    "true_parent": "COc1cc(C)c(C(=O)c2c(OC)ccc(Br)c2C)c(OC)c1OC",
+    "true_parent_name": "Metrafenone",
+    "co_detected_products": [
+      "COc1cc(C)c(C(=O)c2c(C=O)cccc2OC)c(OC)c1OC",
+      "COc1cc(C)c(C(=O)c2c(O)ccc(Br)c2C)c(OC)c1OC",
+      "COc1cc(C)c(C(=O)c2c(OC)ccc(Br)c2C)c(O)c1OC",
+      "COc1cc(C)c(C(=O)c2c(OC)ccc(Br)c2C)c(OC)c1O",
+      "COc1cc(C)c(C2OC(=O)c3c(Br)ccc(OC)c32)c(OC)c1OC",
+      "COc1cc2c(c(OC)c1OC)C(c1c(OC)ccc(Br)c1C)OC2=O",
+      "COc1ccc(Br)c(C)c1C(=O)c1c(C)cc(O)c(OC)c1OC"
+    ],
+    "per_product_distinct_top1_parents": 5,
+    "joint_parent_set": [
+      "COc1cc(C)c(C(=O)c2c(OC)ccc(Br)c2C)c(OC)c1OC"
+    ],
+    "joint_set_size": 1,
+    "coverage": 1.0,
+    "residual": [],
+    "alternatives_of_comparable_cost": []
+  }
+}

@@ -180,10 +180,16 @@ class MultiTaskLoss(nn.Module):
         w = (self.rule_class_weight.to(batch.rule.device)
              if self.rule_class_weight is not None else None)
         l_rule = F.cross_entropy(out["rule_logit"], batch.rule, weight=w)
-        l_mech = F.cross_entropy(out["mech_logit"], batch.mech)
+        # Mechanism is masked (-100) wherever the source does not record the route.
+        # Guessing a tag there would teach the head the library's default rather
+        # than the chemistry (P6: absence of a rule is not evidence of absence).
+        if bool((batch.mech >= 0).any()):
+            l_mech = F.cross_entropy(out["mech_logit"], batch.mech, ignore_index=-100)
+        else:
+            l_mech = out["mech_logit"].sum() * 0.0
         total = self.w_site * l_site + self.w_rule * l_rule + self.w_mech * l_mech
-        return total, {"loss": float(total), "site": float(l_site),
-                       "rule": float(l_rule), "mech": float(l_mech)}
+        return total, {"loss": float(total.detach()), "site": float(l_site.detach()),
+                       "rule": float(l_rule.detach()), "mech": float(l_mech.detach())}
 
 
 def count_parameters(model: nn.Module) -> int:
