@@ -1,0 +1,571 @@
+{
+  "scenario": "municipal_wwtp",
+  "ground_truth_parents": [
+    "Di-2-ethylhexyl_phthalate",
+    "Triclosan",
+    "Venlafaxine"
+  ],
+  "observed_products": [
+    "CCCCC(CC)CO",
+    "CCCCC(CC)COC(=O)c1ccccc1C(=O)O",
+    "Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1O",
+    "Oc1cc(Cl)c(Cl)cc1Oc1ccc(Cl)cc1Cl",
+    "Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1",
+    "Oc1ccccc1Oc1ccc(Cl)cc1Cl",
+    "CNCC(c1ccc(OC)cc1)C1(O)CCCCC1",
+    "COc1ccc(C(CN(C)C)C2(O)CCCCC2)c(Cl)c1",
+    "COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1O",
+    "COc1ccc(C(CN(C)C)C2(O)CCCCC2)c(O)c1"
+  ],
+  "attributed": [
+    {
+      "parent_name": "Venlafaxine",
+      "parent_smiles": "COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1",
+      "sector": "pharma_manufacturing",
+      "chem_class": "pharmaceutical",
+      "score": 0.9848,
+      "explains": [
+        "CNCC(c1ccc(OC)cc1)C1(O)CCCCC1",
+        "COc1ccc(C(CN(C)C)C2(O)CCCCC2)c(Cl)c1",
+        "COc1ccc(C(CN(C)C)C2(O)CCCCC2)c(O)c1",
+        "COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1O"
+      ],
+      "n_explained": 4,
+      "mechanisms": [
+        "oxidative"
+      ]
+    },
+    {
+      "parent_name": "Triclosan",
+      "parent_smiles": "Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1Cl",
+      "sector": "personal_care_manufacturing",
+      "chem_class": "chlorinated_biocide",
+      "score": 0.8536,
+      "explains": [
+        "Oc1cc(Cl)c(Cl)cc1Oc1ccc(Cl)cc1Cl",
+        "Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1",
+        "Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1O",
+        "Oc1ccccc1Oc1ccc(Cl)cc1Cl"
+      ],
+      "n_explained": 4,
+      "mechanisms": [
+        "oxidative"
+      ]
+    },
+    {
+      "parent_name": "2-Ethylhexyl_diphenyl_phosphate",
+      "parent_smiles": "CCCCC(CC)COP(=O)(Oc1ccccc1)Oc1ccccc1",
+      "sector": "plastics_manufacturing",
+      "chem_class": "organophosphate_flame_retardant",
+      "score": 0.59,
+      "explains": [
+        "CCCCC(CC)CO"
+      ],
+      "n_explained": 1,
+      "mechanisms": []
+    },
+    {
+      "parent_name": "Di-2-ethylhexyl_phthalate",
+      "parent_smiles": "CCCCC(CC)COC(=O)c1ccccc1C(=O)OCC(CC)CCCC",
+      "sector": "plastics_manufacturing",
+      "chem_class": "phthalate_plasticiser",
+      "score": 0.59,
+      "explains": [
+        "CCCCC(CC)COC(=O)c1ccccc1C(=O)O"
+      ],
+      "n_explained": 1,
+      "mechanisms": []
+    }
+  ],
+  "residual": [],
+  "degeneracy": {
+    "CCCCC(CC)CO": 2,
+    "CCCCC(CC)COC(=O)c1ccccc1C(=O)O": 2,
+    "Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1O": 3,
+    "Oc1cc(Cl)c(Cl)cc1Oc1ccc(Cl)cc1Cl": 5,
+    "Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1": 7,
+    "Oc1ccccc1Oc1ccc(Cl)cc1Cl": 9,
+    "CNCC(c1ccc(OC)cc1)C1(O)CCCCC1": 5,
+    "COc1ccc(C(CN(C)C)C2(O)CCCCC2)c(Cl)c1": 1,
+    "COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1O": 2,
+    "COc1ccc(C(CN(C)C)C2(O)CCCCC2)c(O)c1": 2
+  },
+  "per_product_candidates": {
+    "CCCCC(CC)CO": [
+      {
+        "parent_name": "2-Ethylhexyl_diphenyl_phosphate",
+        "parent_smiles": "CCCCC(CC)COP(=O)(Oc1ccccc1)Oc1ccccc1",
+        "score": 0.59,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 0.6,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "plastics_manufacturing"
+      },
+      {
+        "parent_name": "Di-2-ethylhexyl_adipate",
+        "parent_smiles": "CCCCC(CC)COC(=O)CCCCC(=O)OCC(CC)CCCC",
+        "score": 0.59,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 0.6,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "plastics_manufacturing"
+      }
+    ],
+    "CCCCC(CC)COC(=O)c1ccccc1C(=O)O": [
+      {
+        "parent_name": "Di-2-ethylhexyl_phthalate",
+        "parent_smiles": "CCCCC(CC)COC(=O)c1ccccc1C(=O)OCC(CC)CCCC",
+        "score": 0.59,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 0.6,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "plastics_manufacturing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CCCCC(CC)COC(=O)c1ccccc1CO",
+        "score": 0.3752,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.1076,
+        "prior": 0.25,
+        "rules": "B04",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1O": [
+      {
+        "parent_name": "Triclosan",
+        "parent_smiles": "Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1Cl",
+        "score": 0.748,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.323,
+        "prior": 0.9,
+        "rules": "P02",
+        "origin": "catalogue,reverse_rule",
+        "sector": "personal_care_manufacturing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1",
+        "score": 0.4734,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.3882,
+        "prior": 0.25,
+        "rules": "O02",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1ccccc1Oc1ccc(Cl)cc1O",
+        "score": 0.3716,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.0975,
+        "prior": 0.25,
+        "rules": "O01",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "Oc1cc(Cl)c(Cl)cc1Oc1ccc(Cl)cc1Cl": [
+      {
+        "parent_name": "Triclosan",
+        "parent_smiles": "Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1Cl",
+        "score": 0.8536,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.6246,
+        "prior": 0.9,
+        "rules": "O01",
+        "origin": "catalogue,reverse_rule",
+        "sector": "personal_care_manufacturing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1ccc(Cl)cc1Oc1ccc(Cl)cc1Cl",
+        "score": 0.5561,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.6246,
+        "prior": 0.25,
+        "rules": "O01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1cc(Cl)c(Cl)cc1Oc1ccccc1Cl",
+        "score": 0.5561,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.6246,
+        "prior": 0.25,
+        "rules": "O01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1cc(Cl)c(Cl)cc1Oc1ccc(Cl)cc1",
+        "score": 0.5561,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.6246,
+        "prior": 0.25,
+        "rules": "O01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Clc1ccc(Oc2cc(Cl)c(Cl)cc2Cl)c(Cl)c1",
+        "score": 0.3729,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.1011,
+        "prior": 0.25,
+        "rules": "P02",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Clc1ccc(Oc2ccc(Cl)c(Cl)c2)c(Cl)c1",
+        "score": 0.078,
+        "verified": false,
+        "in_catalogue": false,
+        "model_confidence": 0.1157,
+        "prior": 0.25,
+        "rules": "O02",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1": [
+      {
+        "parent_name": "Triclosan",
+        "parent_smiles": "Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1Cl",
+        "score": 0.7059,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.2026,
+        "prior": 0.9,
+        "rules": "B07,P01",
+        "origin": "catalogue,reverse_rule",
+        "sector": "personal_care_manufacturing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1ccccc1Oc1ccc(Cl)cc1",
+        "score": 0.4245,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.2485,
+        "prior": 0.25,
+        "rules": "O01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1cc(Cl)ccc1Oc1ccccc1",
+        "score": 0.4245,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.2485,
+        "prior": 0.25,
+        "rules": "O01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1c(Oc2ccc(Cl)cc2)ccc(Cl)c1Cl",
+        "score": 0.4084,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.2026,
+        "prior": 0.25,
+        "rules": "B07,P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1cc(Cl)c(Cl)cc1Oc1ccc(Cl)cc1",
+        "score": 0.4084,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.2026,
+        "prior": 0.25,
+        "rules": "B07,P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1cc(Cl)cc(Cl)c1Oc1ccc(Cl)cc1",
+        "score": 0.4084,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.2026,
+        "prior": 0.25,
+        "rules": "B07,P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1cc(Cl)ccc1Oc1ccc(Cl)c(Cl)c1",
+        "score": 0.4084,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.2026,
+        "prior": 0.25,
+        "rules": "B07,P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "Oc1ccccc1Oc1ccc(Cl)cc1Cl": [
+      {
+        "parent_name": "Triclosan",
+        "parent_smiles": "Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1Cl",
+        "score": 0.7096,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.2131,
+        "prior": 0.9,
+        "rules": "B07,P01",
+        "origin": "catalogue,reverse_rule",
+        "sector": "personal_care_manufacturing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1ccccc1Oc1ccccc1Cl",
+        "score": 0.4292,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.2621,
+        "prior": 0.25,
+        "rules": "O01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1ccccc1Oc1ccc(Cl)cc1",
+        "score": 0.4292,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.2621,
+        "prior": 0.25,
+        "rules": "O01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1c(Cl)cccc1Oc1ccc(Cl)cc1Cl",
+        "score": 0.4121,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.2131,
+        "prior": 0.25,
+        "rules": "B07,P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1ccc(Cl)cc1Oc1ccc(Cl)cc1Cl",
+        "score": 0.4121,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.2131,
+        "prior": 0.25,
+        "rules": "B07,P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1cccc(Cl)c1Oc1ccc(Cl)cc1Cl",
+        "score": 0.4121,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.2131,
+        "prior": 0.25,
+        "rules": "B07,P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1ccccc1Oc1c(Cl)cc(Cl)cc1Cl",
+        "score": 0.4121,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.2131,
+        "prior": 0.25,
+        "rules": "B07,P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Oc1ccccc1Oc1cc(Cl)c(Cl)cc1Cl",
+        "score": 0.4121,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.2131,
+        "prior": 0.25,
+        "rules": "B07,P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "CNCC(c1ccc(OC)cc1)C1(O)CCCCC1": [
+      {
+        "parent_name": "Venlafaxine",
+        "parent_smiles": "COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1",
+        "score": 0.635,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 0.9,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "pharma_manufacturing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CNCC(c1ccc(OC)cc1C(=O)O)C1(O)CCCCC1",
+        "score": 0.561,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.6387,
+        "prior": 0.25,
+        "rules": "B08",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CNCC(c1ccc(OC)c(C(=O)O)c1)C1(O)CCCCC1",
+        "score": 0.561,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.6387,
+        "prior": 0.25,
+        "rules": "B08",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CNCC(c1ccc(OC)cc1Cl)C1(O)CCCCC1",
+        "score": 0.3772,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.1135,
+        "prior": 0.25,
+        "rules": "P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CNCC(c1ccc(OC)c(Cl)c1)C1(O)CCCCC1",
+        "score": 0.3772,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.1135,
+        "prior": 0.25,
+        "rules": "P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "COc1ccc(C(CN(C)C)C2(O)CCCCC2)c(Cl)c1": [
+      {
+        "parent_name": "Venlafaxine",
+        "parent_smiles": "COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1",
+        "score": 0.9848,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.9993,
+        "prior": 0.9,
+        "rules": "O01",
+        "origin": "catalogue,reverse_rule",
+        "sector": "pharma_manufacturing"
+      }
+    ],
+    "COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1O": [
+      {
+        "parent_name": "Venlafaxine",
+        "parent_smiles": "COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1",
+        "score": 0.8868,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.7195,
+        "prior": 0.9,
+        "rules": "B01,O02",
+        "origin": "catalogue,reverse_rule",
+        "sector": "pharma_manufacturing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1Cl",
+        "score": 0.3532,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.0449,
+        "prior": 0.25,
+        "rules": "P02",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "COc1ccc(C(CN(C)C)C2(O)CCCCC2)c(O)c1": [
+      {
+        "parent_name": "Venlafaxine",
+        "parent_smiles": "COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1",
+        "score": 0.8802,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.7005,
+        "prior": 0.9,
+        "rules": "B01,O02",
+        "origin": "catalogue,reverse_rule",
+        "sector": "pharma_manufacturing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "COc1ccc(C(CN(C)C)C2(O)CCCCC2)c(Cl)c1",
+        "score": 0.3538,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.0465,
+        "prior": 0.25,
+        "rules": "P02",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ]
+  }
+}

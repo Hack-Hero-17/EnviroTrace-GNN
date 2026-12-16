@@ -1,0 +1,40 @@
+{
+  "pairs_in": 45,
+  "templates_extracted": 45,
+  "validated": 42,
+  "quarantined": 3,
+  "extraction_failures": 0,
+  "validation_rate": 0.933,
+  "by_mechanism": {
+    "hydrolytic": {
+      "extracted": 7,
+      "validated": 7
+    },
+    "metabolic": {
+      "extracted": 6,
+      "validated": 6
+    },
+    "microbial": {
+      "extracted": 11,
+      "validated": 11
+    },
+    "oxidative": {
+      "extracted": 5,
+      "validated": 5
+    },
+    "photolytic": {
+      "extracted": 6,
+      "validated": 5
+    },
+    "reductive": {
+      "extracted": 10,
+      "validated": 8
+    }
+  },
+  "quarantine_reasons": {
+    "reverse template produced no output": 2,
+    "round-trip mismatch (1 candidate(s), substrate not recovered)": 1
+  },
+  "extraction_failure_detail": [],
+  "mean_site_size": 1.38
+}

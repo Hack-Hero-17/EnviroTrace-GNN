@@ -1,0 +1,76 @@
+{
+  "samples": 5348,
+  "unique_products": 2686,
+  "unique_parents": 491,
+  "unique_scaffolds": 22,
+  "literature_samples": 45,
+  "rules_used": 27,
+  "rules_dropped_low_support": {
+    "R04": 3,
+    "R03": 5,
+    "H04": 2
+  },
+  "mean_atoms_per_product": 16.9,
+  "mean_site_atoms": 2.15,
+  "atom_level_labels": 90356,
+  "positive_atom_labels": 11507,
+  "label_amplification_vs_molecule_level": 16.9,
+  "by_depth": {
+    "1": 595,
+    "2": 4753
+  },
+  "by_mechanism": {
+    "oxidative": 2975,
+    "photolytic": 569,
+    "microbial": 899,
+    "metabolic": 721,
+    "hydrolytic": 93,
+    "reductive": 91
+  },
+  "by_branch": {
+    "abiotic": 3728,
+    "biotic": 1620
+  },
+  "by_rule": {
+    "B01": 546,
+    "B02": 97,
+    "B03": 42,
+    "B04": 31,
+    "B05": 6,
+    "B06": 36,
+    "B07": 127,
+    "B08": 14,
+    "H01": 27,
+    "H02": 44,
+    "H03": 22,
+    "M02": 39,
+    "M03": 6,
+    "M04": 584,
+    "M05": 92,
+    "O01": 1485,
+    "O02": 1377,
+    "O03": 15,
+    "O04": 6,
+    "O05": 92,
+    "P01": 189,
+    "P02": 276,
+    "P03": 44,
+    "P04": 7,
+    "P05": 53,
+    "R01": 38,
+    "R02": 53
+  },
+  "degeneracy_index_parents_per_product": 1.548,
+  "products_with_multiple_rules": 1595,
+  "products_with_multiple_parents": 1272,
+  "split_sizes": {
+    "train": 3883,
+    "valid": 705,
+    "test": 556
+  },
+  "split_overlap": {
+    "root_parent_train_test": 0,
+    "product_train_test": 0,
+    "scaffold_train_test": 3
+  }
+}

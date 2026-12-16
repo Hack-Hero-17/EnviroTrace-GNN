@@ -1,0 +1,143 @@
+{
+  "scenario": "metal_finishing_estate",
+  "ground_truth_parents": [
+    "Tetrachloroethylene",
+    "1H-Benzotriazole",
+    "Tributyl_phosphate"
+  ],
+  "observed_products": [
+    "ClC=C(Cl)Cl",
+    "O=C(Cl)Cl",
+    "CCCCOP(=O)(O)OCCCC",
+    "CCCCO"
+  ],
+  "attributed": [
+    {
+      "parent_name": "Tetrachloroethylene",
+      "parent_smiles": "ClC(Cl)=C(Cl)Cl",
+      "sector": "metal_degreasing",
+      "chem_class": "chlorinated_solvent",
+      "score": 0.65,
+      "explains": [
+        "ClC=C(Cl)Cl",
+        "O=C(Cl)Cl"
+      ],
+      "n_explained": 2,
+      "mechanisms": []
+    },
+    {
+      "parent_name": "Tributyl_phosphate",
+      "parent_smiles": "CCCCOP(=O)(OCCCC)OCCCC",
+      "sector": "metal_degreasing",
+      "chem_class": "organophosphate_flame_retardant",
+      "score": 0.65,
+      "explains": [
+        "CCCCO",
+        "CCCCOP(=O)(O)OCCCC"
+      ],
+      "n_explained": 2,
+      "mechanisms": []
+    }
+  ],
+  "residual": [],
+  "degeneracy": {
+    "ClC=C(Cl)Cl": 1,
+    "O=C(Cl)Cl": 2,
+    "CCCCOP(=O)(O)OCCCC": 1,
+    "CCCCO": 3
+  },
+  "per_product_candidates": {
+    "ClC=C(Cl)Cl": [
+      {
+        "parent_name": "Tetrachloroethylene",
+        "parent_smiles": "ClC(Cl)=C(Cl)Cl",
+        "score": 0.65,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 1.0,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "metal_degreasing"
+      }
+    ],
+    "O=C(Cl)Cl": [
+      {
+        "parent_name": "Tetrachloroethylene",
+        "parent_smiles": "ClC(Cl)=C(Cl)Cl",
+        "score": 0.65,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 1.0,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "metal_degreasing"
+      },
+      {
+        "parent_name": "Trichloroethylene",
+        "parent_smiles": "ClC=C(Cl)Cl",
+        "score": 0.65,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 1.0,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "metal_degreasing"
+      }
+    ],
+    "CCCCOP(=O)(O)OCCCC": [
+      {
+        "parent_name": "Tributyl_phosphate",
+        "parent_smiles": "CCCCOP(=O)(OCCCC)OCCCC",
+        "score": 0.65,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 1.0,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "metal_degreasing"
+      }
+    ],
+    "CCCCO": [
+      {
+        "parent_name": "Tributyl_phosphate",
+        "parent_smiles": "CCCCOP(=O)(OCCCC)OCCCC",
+        "score": 0.65,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 1.0,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "metal_degreasing"
+      },
+      {
+        "parent_name": "Benzyl_butyl_phthalate",
+        "parent_smiles": "CCCCOC(=O)c1ccccc1C(=O)OCc1ccccc1",
+        "score": 0.545,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 0.3,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "plastics_manufacturing"
+      },
+      {
+        "parent_name": "Dibutyl_phthalate",
+        "parent_smiles": "CCCCOC(=O)c1ccccc1C(=O)OCCCC",
+        "score": 0.545,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 0.3,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "plastics_manufacturing"
+      }
+    ]
+  }
+}

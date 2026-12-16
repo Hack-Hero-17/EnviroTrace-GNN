@@ -1,0 +1,537 @@
+{
+  "scenario": "textile_district",
+  "ground_truth_parents": [
+    "Methyl_orange",
+    "4-Nonylphenol",
+    "Disperse_Orange_3"
+  ],
+  "observed_products": [
+    "CNc1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)cc1",
+    "Nc1ccc(S(=O)(=O)O)cc1",
+    "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)c(O)c1",
+    "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2O)cc1",
+    "CCCCCCCCCc1ccc(O)c(O)c1",
+    "CCCCCCCCCc1ccc(O)c(Cl)c1",
+    "CCCCCCCCCc1ccc(O)cc1O",
+    "CCCCCCCCCc1ccc(O)cc1Cl",
+    "O=[N+]([O-])c1ccc(N=Nc2ccc(O)cc2)cc1",
+    "Nc1ccc(N=Nc2ccc(O)cc2)cc1",
+    "Nc1ccc(N=Nc2ccc([N+](=O)[O-])cc2)c(Cl)c1",
+    "O=[N+]([O-])c1ccc(N=Nc2ccc(NCl)cc2)cc1"
+  ],
+  "attributed": [
+    {
+      "parent_name": "Disperse_Orange_3",
+      "parent_smiles": "Nc1ccc(N=Nc2ccc([N+](=O)[O-])cc2)cc1",
+      "sector": "textile_dyeing",
+      "chem_class": "azo_dye",
+      "score": 0.9985,
+      "explains": [
+        "Nc1ccc(N=Nc2ccc(O)cc2)cc1",
+        "Nc1ccc(N=Nc2ccc([N+](=O)[O-])cc2)c(Cl)c1",
+        "O=[N+]([O-])c1ccc(N=Nc2ccc(NCl)cc2)cc1",
+        "O=[N+]([O-])c1ccc(N=Nc2ccc(O)cc2)cc1"
+      ],
+      "n_explained": 4,
+      "mechanisms": [
+        "oxidative"
+      ]
+    },
+    {
+      "parent_name": "4-Nonylphenol",
+      "parent_smiles": "CCCCCCCCCc1ccc(O)cc1",
+      "sector": "textile_finishing",
+      "chem_class": "alkylphenol_surfactant",
+      "score": 0.913,
+      "explains": [
+        "CCCCCCCCCc1ccc(O)c(Cl)c1",
+        "CCCCCCCCCc1ccc(O)c(O)c1",
+        "CCCCCCCCCc1ccc(O)cc1Cl",
+        "CCCCCCCCCc1ccc(O)cc1O"
+      ],
+      "n_explained": 4,
+      "mechanisms": [
+        "oxidative"
+      ]
+    },
+    {
+      "parent_name": "Methyl_orange",
+      "parent_smiles": "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)cc1",
+      "sector": "textile_dyeing",
+      "chem_class": "azo_dye",
+      "score": 0.8316,
+      "explains": [
+        "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)c(O)c1",
+        "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2O)cc1",
+        "CNc1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)cc1",
+        "Nc1ccc(S(=O)(=O)O)cc1"
+      ],
+      "n_explained": 4,
+      "mechanisms": [
+        "microbial",
+        "oxidative"
+      ]
+    }
+  ],
+  "residual": [],
+  "degeneracy": {
+    "CNc1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)cc1": 9,
+    "Nc1ccc(S(=O)(=O)O)cc1": 3,
+    "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)c(O)c1": 2,
+    "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2O)cc1": 2,
+    "CCCCCCCCCc1ccc(O)c(O)c1": 4,
+    "CCCCCCCCCc1ccc(O)c(Cl)c1": 2,
+    "CCCCCCCCCc1ccc(O)cc1O": 4,
+    "CCCCCCCCCc1ccc(O)cc1Cl": 2,
+    "O=[N+]([O-])c1ccc(N=Nc2ccc(O)cc2)cc1": 3,
+    "Nc1ccc(N=Nc2ccc(O)cc2)cc1": 3,
+    "Nc1ccc(N=Nc2ccc([N+](=O)[O-])cc2)c(Cl)c1": 1,
+    "O=[N+]([O-])c1ccc(N=Nc2ccc(NCl)cc2)cc1": 1
+  },
+  "per_product_candidates": {
+    "CNc1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)cc1": [
+      {
+        "parent_name": "Methyl_orange",
+        "parent_smiles": "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)cc1",
+        "score": 0.65,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 1.0,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "textile_dyeing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CNc1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)cc1Cl",
+        "score": 0.5034,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.4739,
+        "prior": 0.25,
+        "rules": "B07,P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CNc1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)c(Cl)c1",
+        "score": 0.5034,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.4739,
+        "prior": 0.25,
+        "rules": "B07,P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CNc1ccc(N=Nc2ccc(S(=O)(=O)O)cc2Cl)cc1",
+        "score": 0.5034,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.4739,
+        "prior": 0.25,
+        "rules": "B07,P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CNc1ccc(N=Nc2ccc(S(=O)(=O)O)c(Cl)c2)cc1",
+        "score": 0.5034,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.4739,
+        "prior": 0.25,
+        "rules": "B07,P01",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CNc1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)cc1C(=O)O",
+        "score": 0.498,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.4585,
+        "prior": 0.25,
+        "rules": "B08",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CNc1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)c(C(=O)O)c1",
+        "score": 0.498,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.4585,
+        "prior": 0.25,
+        "rules": "B08",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CNc1ccc(N=Nc2ccc(S(=O)(=O)O)cc2C(=O)O)cc1",
+        "score": 0.498,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.4585,
+        "prior": 0.25,
+        "rules": "B08",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "Nc1ccc(S(=O)(=O)O)cc1": [
+      {
+        "parent_name": "Acid_Orange_7",
+        "parent_smiles": "O=S(=O)(O)c1ccc(N=Nc2c(O)ccc3ccccc23)cc1",
+        "score": 0.65,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 1.0,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "textile_dyeing"
+      },
+      {
+        "parent_name": "Methyl_orange",
+        "parent_smiles": "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)cc1",
+        "score": 0.65,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 1.0,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "textile_dyeing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "O=[N+]([O-])c1ccc(S(=O)(=O)O)cc1",
+        "score": 0.5228,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.5294,
+        "prior": 0.25,
+        "rules": "R01",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)c(O)c1": [
+      {
+        "parent_name": "Methyl_orange",
+        "parent_smiles": "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)cc1",
+        "score": 0.8289,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.5112,
+        "prior": 1.0,
+        "rules": "B01,O02",
+        "origin": "catalogue,reverse_rule",
+        "sector": "textile_dyeing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)c(Cl)c1",
+        "score": 0.3515,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.0399,
+        "prior": 0.25,
+        "rules": "P02",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2O)cc1": [
+      {
+        "parent_name": "Methyl_orange",
+        "parent_smiles": "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2)cc1",
+        "score": 0.8316,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.519,
+        "prior": 1.0,
+        "rules": "B01,O02",
+        "origin": "catalogue,reverse_rule",
+        "sector": "textile_dyeing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CN(C)c1ccc(N=Nc2ccc(S(=O)(=O)O)cc2Cl)cc1",
+        "score": 0.3517,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.0406,
+        "prior": 0.25,
+        "rules": "P02",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "CCCCCCCCCc1ccc(O)c(O)c1": [
+      {
+        "parent_name": "4-Nonylphenol",
+        "parent_smiles": "CCCCCCCCCc1ccc(O)cc1",
+        "score": 0.8513,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.6179,
+        "prior": 0.9,
+        "rules": "B01,O02",
+        "origin": "catalogue,reverse_rule",
+        "sector": "textile_finishing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CCCCCCCCCc1cccc(O)c1",
+        "score": 0.5538,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.6179,
+        "prior": 0.25,
+        "rules": "B01,O02",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CCCCCCCCCc1ccc(Cl)c(O)c1",
+        "score": 0.3643,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.0764,
+        "prior": 0.25,
+        "rules": "P02",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CCCCCCCCCc1ccc(O)c(Cl)c1",
+        "score": 0.3643,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.0764,
+        "prior": 0.25,
+        "rules": "P02",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "CCCCCCCCCc1ccc(O)c(Cl)c1": [
+      {
+        "parent_name": "4-Nonylphenol",
+        "parent_smiles": "CCCCCCCCCc1ccc(O)cc1",
+        "score": 0.913,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.7943,
+        "prior": 0.9,
+        "rules": "O01",
+        "origin": "catalogue,reverse_rule",
+        "sector": "textile_finishing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CCCCCCCCCc1cccc(Cl)c1",
+        "score": 0.3771,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.1131,
+        "prior": 0.25,
+        "rules": "B01,O02",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "CCCCCCCCCc1ccc(O)cc1O": [
+      {
+        "parent_name": "4-Nonylphenol",
+        "parent_smiles": "CCCCCCCCCc1ccc(O)cc1",
+        "score": 0.8556,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.6304,
+        "prior": 0.9,
+        "rules": "B01,O02",
+        "origin": "catalogue,reverse_rule",
+        "sector": "textile_finishing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CCCCCCCCCc1ccccc1O",
+        "score": 0.5581,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.6304,
+        "prior": 0.25,
+        "rules": "B01,O02",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CCCCCCCCCc1ccc(Cl)cc1O",
+        "score": 0.3633,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.0738,
+        "prior": 0.25,
+        "rules": "P02",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CCCCCCCCCc1ccc(O)cc1Cl",
+        "score": 0.3633,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.0738,
+        "prior": 0.25,
+        "rules": "P02",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "CCCCCCCCCc1ccc(O)cc1Cl": [
+      {
+        "parent_name": "4-Nonylphenol",
+        "parent_smiles": "CCCCCCCCCc1ccc(O)cc1",
+        "score": 0.8957,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.7447,
+        "prior": 0.9,
+        "rules": "O01",
+        "origin": "catalogue,reverse_rule",
+        "sector": "textile_finishing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "CCCCCCCCCc1ccccc1Cl",
+        "score": 0.3858,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.138,
+        "prior": 0.25,
+        "rules": "B01,O02",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "O=[N+]([O-])c1ccc(N=Nc2ccc(O)cc2)cc1": [
+      {
+        "parent_name": "Disperse_Orange_3",
+        "parent_smiles": "Nc1ccc(N=Nc2ccc([N+](=O)[O-])cc2)cc1",
+        "score": 0.65,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 1.0,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "textile_dyeing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "O=[N+]([O-])c1ccc(N=Nc2ccccc2)cc1",
+        "score": 0.4714,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.3825,
+        "prior": 0.25,
+        "rules": "M04,O02",
+        "origin": "reverse_rule",
+        "sector": ""
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "O=[N+]([O-])c1ccc(N=Nc2ccc(Cl)cc2)cc1",
+        "score": 0.3839,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.1325,
+        "prior": 0.25,
+        "rules": "P02",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "Nc1ccc(N=Nc2ccc(O)cc2)cc1": [
+      {
+        "parent_name": "4-Aminoazobenzene",
+        "parent_smiles": "Nc1ccc(N=Nc2ccccc2)cc1",
+        "score": 0.7773,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.3638,
+        "prior": 1.0,
+        "rules": "M04,O02",
+        "origin": "catalogue,reverse_rule",
+        "sector": "textile_dyeing"
+      },
+      {
+        "parent_name": "Disperse_Orange_3",
+        "parent_smiles": "Nc1ccc(N=Nc2ccc([N+](=O)[O-])cc2)cc1",
+        "score": 0.65,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.0,
+        "prior": 1.0,
+        "rules": "",
+        "origin": "catalogue",
+        "sector": "textile_dyeing"
+      },
+      {
+        "parent_name": "(generated)",
+        "parent_smiles": "Nc1ccc(N=Nc2ccc(Cl)cc2)cc1",
+        "score": 0.3646,
+        "verified": true,
+        "in_catalogue": false,
+        "model_confidence": 0.0773,
+        "prior": 0.25,
+        "rules": "P02",
+        "origin": "reverse_rule",
+        "sector": ""
+      }
+    ],
+    "Nc1ccc(N=Nc2ccc([N+](=O)[O-])cc2)c(Cl)c1": [
+      {
+        "parent_name": "Disperse_Orange_3",
+        "parent_smiles": "Nc1ccc(N=Nc2ccc([N+](=O)[O-])cc2)cc1",
+        "score": 0.9806,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.9446,
+        "prior": 1.0,
+        "rules": "O01",
+        "origin": "catalogue,reverse_rule",
+        "sector": "textile_dyeing"
+      }
+    ],
+    "O=[N+]([O-])c1ccc(N=Nc2ccc(NCl)cc2)cc1": [
+      {
+        "parent_name": "Disperse_Orange_3",
+        "parent_smiles": "Nc1ccc(N=Nc2ccc([N+](=O)[O-])cc2)cc1",
+        "score": 0.9985,
+        "verified": true,
+        "in_catalogue": true,
+        "model_confidence": 0.9957,
+        "prior": 1.0,
+        "rules": "O05",
+        "origin": "catalogue,reverse_rule",
+        "sector": "textile_dyeing"
+      }
+    ]
+  }
+}

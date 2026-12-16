@@ -1,0 +1,39 @@
+{
+  "rules": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08",
+    "H01",
+    "H02",
+    "H03",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "O01",
+    "O02",
+    "O03",
+    "O04",
+    "O05",
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "R01",
+    "R02"
+  ],
+  "mechanisms": [
+    "hydrolytic",
+    "metabolic",
+    "microbial",
+    "oxidative",
+    "photolytic",
+    "reductive"
+  ]
+}

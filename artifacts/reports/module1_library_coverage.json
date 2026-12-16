@@ -1,0 +1,403 @@
+{
+  "summary": {
+    "pairs": 45,
+    "reproduced_by_library": 41,
+    "coverage": 0.911,
+    "mechanism_recovered": 41,
+    "mechanism_recovery_rate": 0.911,
+    "per_mechanism": {
+      "hydrolytic": {
+        "n": 7,
+        "covered": 7,
+        "mech_correct": 7
+      },
+      "metabolic": {
+        "n": 6,
+        "covered": 6,
+        "mech_correct": 6
+      },
+      "microbial": {
+        "n": 11,
+        "covered": 9,
+        "mech_correct": 9
+      },
+      "oxidative": {
+        "n": 5,
+        "covered": 5,
+        "mech_correct": 5
+      },
+      "photolytic": {
+        "n": 6,
+        "covered": 5,
+        "mech_correct": 5
+      },
+      "reductive": {
+        "n": 10,
+        "covered": 9,
+        "mech_correct": 9
+      }
+    }
+  },
+  "detail": [
+    {
+      "pair": "Tetrachloroethylene->Trichloroethylene",
+      "true_mechanism": "reductive",
+      "rules_reproducing": "R04",
+      "mechanisms_offered": "reductive",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Trichloroethylene->cis-1_2-Dichloroethylene",
+      "true_mechanism": "reductive",
+      "rules_reproducing": "R04",
+      "mechanisms_offered": "reductive",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "cis-1_2-Dichloroethylene->Vinyl_chloride",
+      "true_mechanism": "reductive",
+      "rules_reproducing": "-",
+      "mechanisms_offered": "-",
+      "covered": false,
+      "mechanism_recovered": false
+    },
+    {
+      "pair": "1_1_1-Trichloroethane->1_1-Dichloroethane",
+      "true_mechanism": "reductive",
+      "rules_reproducing": "R03",
+      "mechanisms_offered": "reductive",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Nitrobenzene->Aniline",
+      "true_mechanism": "reductive",
+      "rules_reproducing": "R01",
+      "mechanisms_offered": "reductive",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "4-Nitrotoluene->4-Toluidine",
+      "true_mechanism": "reductive",
+      "rules_reproducing": "R01",
+      "mechanisms_offered": "reductive",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "2_4-Dinitrotoluene->4-Amino-2-nitrotoluene",
+      "true_mechanism": "reductive",
+      "rules_reproducing": "R01",
+      "mechanisms_offered": "reductive",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Disperse_Orange_3->4-Nitroaniline",
+      "true_mechanism": "reductive",
+      "rules_reproducing": "P05,R02",
+      "mechanisms_offered": "photolytic,reductive",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Methyl_orange->Sulfanilic_acid",
+      "true_mechanism": "reductive",
+      "rules_reproducing": "P05,R02",
+      "mechanisms_offered": "photolytic,reductive",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "4-Aminoazobenzene->Aniline",
+      "true_mechanism": "reductive",
+      "rules_reproducing": "P05,R02",
+      "mechanisms_offered": "photolytic,reductive",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Di-2-ethylhexyl_phthalate->Mono-2-ethylhexyl_phthalate",
+      "true_mechanism": "hydrolytic",
+      "rules_reproducing": "H01",
+      "mechanisms_offered": "hydrolytic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Dibutyl_phthalate->Monobutyl_phthalate",
+      "true_mechanism": "hydrolytic",
+      "rules_reproducing": "H01",
+      "mechanisms_offered": "hydrolytic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Dimethyl_phthalate->Monomethyl_phthalate",
+      "true_mechanism": "hydrolytic",
+      "rules_reproducing": "H01",
+      "mechanisms_offered": "hydrolytic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Tris-2-chloroethyl_phosphate->Bis-2-chloroethyl_phosphate",
+      "true_mechanism": "hydrolytic",
+      "rules_reproducing": "H03",
+      "mechanisms_offered": "hydrolytic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Triphenyl_phosphate->Diphenyl_phosphate",
+      "true_mechanism": "hydrolytic",
+      "rules_reproducing": "H03",
+      "mechanisms_offered": "hydrolytic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Tributyl_phosphate->Dibutyl_phosphate",
+      "true_mechanism": "hydrolytic",
+      "rules_reproducing": "H03",
+      "mechanisms_offered": "hydrolytic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Acrylonitrile->Acrylic_acid",
+      "true_mechanism": "hydrolytic",
+      "rules_reproducing": "H04",
+      "mechanisms_offered": "hydrolytic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Nonylphenol_diethoxylate->Nonylphenol_monoethoxylate",
+      "true_mechanism": "microbial",
+      "rules_reproducing": "-",
+      "mechanisms_offered": "-",
+      "covered": false,
+      "mechanism_recovered": false
+    },
+    {
+      "pair": "Nonylphenol_monoethoxylate->4-Nonylphenol",
+      "true_mechanism": "microbial",
+      "rules_reproducing": "B05",
+      "mechanisms_offered": "microbial",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Octylphenol_monoethoxylate->4-Octylphenol",
+      "true_mechanism": "microbial",
+      "rules_reproducing": "B05",
+      "mechanisms_offered": "microbial",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "6_2-Fluorotelomer_alcohol->6_2-Fluorotelomer_carboxylic_acid",
+      "true_mechanism": "microbial",
+      "rules_reproducing": "B04",
+      "mechanisms_offered": "microbial",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Toluene->Benzyl_alcohol",
+      "true_mechanism": "microbial",
+      "rules_reproducing": "B02",
+      "mechanisms_offered": "microbial",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Ethylbenzene->1-Phenylethanol",
+      "true_mechanism": "microbial",
+      "rules_reproducing": "-",
+      "mechanisms_offered": "-",
+      "covered": false,
+      "mechanism_recovered": false
+    },
+    {
+      "pair": "Anisole->Phenol",
+      "true_mechanism": "microbial",
+      "rules_reproducing": "B03",
+      "mechanisms_offered": "microbial",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "4-Methylanisole->4-Cresol",
+      "true_mechanism": "microbial",
+      "rules_reproducing": "B03",
+      "mechanisms_offered": "microbial",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "2_4_6-Trichlorophenol->2_4-Dichlorophenol",
+      "true_mechanism": "microbial",
+      "rules_reproducing": "B07,P01",
+      "mechanisms_offered": "microbial,photolytic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Pentachlorophenol->2_3_4_5-Tetrachlorophenol",
+      "true_mechanism": "microbial",
+      "rules_reproducing": "B07,P01",
+      "mechanisms_offered": "microbial,photolytic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Dodecylbenzenesulfonic_acid->Dodecylbenzene",
+      "true_mechanism": "microbial",
+      "rules_reproducing": "B06",
+      "mechanisms_offered": "microbial",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "N_N-Dimethylaniline->N-Methylaniline",
+      "true_mechanism": "metabolic",
+      "rules_reproducing": "M02",
+      "mechanisms_offered": "metabolic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Dimethyl_sulfide_aryl->Methyl_phenyl_sulfoxide",
+      "true_mechanism": "metabolic",
+      "rules_reproducing": "M03,O04",
+      "mechanisms_offered": "metabolic,oxidative",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Diphenyl_sulfide->Diphenyl_sulfoxide",
+      "true_mechanism": "metabolic",
+      "rules_reproducing": "M03,O04",
+      "mechanisms_offered": "metabolic,oxidative",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Diclofenac->4-Hydroxydiclofenac",
+      "true_mechanism": "metabolic",
+      "rules_reproducing": "B01,M04,O02",
+      "mechanisms_offered": "metabolic,microbial,oxidative",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Venlafaxine->N-Desmethylvenlafaxine",
+      "true_mechanism": "metabolic",
+      "rules_reproducing": "M02",
+      "mechanisms_offered": "metabolic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Tramadol->N-Desmethyltramadol",
+      "true_mechanism": "metabolic",
+      "rules_reproducing": "M02",
+      "mechanisms_offered": "metabolic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Phenol->2-Chlorophenol",
+      "true_mechanism": "oxidative",
+      "rules_reproducing": "O01",
+      "mechanisms_offered": "oxidative",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "4-Cresol->2-Chloro-4-methylphenol",
+      "true_mechanism": "oxidative",
+      "rules_reproducing": "O01",
+      "mechanisms_offered": "oxidative",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Bisphenol_A->Monochloro-bisphenol_A",
+      "true_mechanism": "oxidative",
+      "rules_reproducing": "O01",
+      "mechanisms_offered": "oxidative",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Aniline->N-Chloroaniline",
+      "true_mechanism": "oxidative",
+      "rules_reproducing": "O05",
+      "mechanisms_offered": "oxidative",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Dimethyl_sulfide_aryl->Methyl_phenyl_sulfoxide",
+      "true_mechanism": "oxidative",
+      "rules_reproducing": "M03,O04",
+      "mechanisms_offered": "metabolic,oxidative",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "2_4-Dichlorophenol->4-Chlorocatechol",
+      "true_mechanism": "photolytic",
+      "rules_reproducing": "P02",
+      "mechanisms_offered": "photolytic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Triclosan->2_4-Dichlorophenol",
+      "true_mechanism": "photolytic",
+      "rules_reproducing": "-",
+      "mechanisms_offered": "-",
+      "covered": false,
+      "mechanism_recovered": false
+    },
+    {
+      "pair": "4-Chlorophenol->Hydroquinone",
+      "true_mechanism": "photolytic",
+      "rules_reproducing": "P02",
+      "mechanisms_offered": "photolytic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "4-Nitrophenol->Hydroquinone",
+      "true_mechanism": "photolytic",
+      "rules_reproducing": "P03",
+      "mechanisms_offered": "photolytic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "3_4-Dichloroaniline->3-Chloroaniline",
+      "true_mechanism": "photolytic",
+      "rules_reproducing": "P01",
+      "mechanisms_offered": "photolytic",
+      "covered": true,
+      "mechanism_recovered": true
+    },
+    {
+      "pair": "Chlorobenzene->Phenol",
+      "true_mechanism": "photolytic",
+      "rules_reproducing": "P02",
+      "mechanisms_offered": "photolytic",
+      "covered": true,
+      "mechanism_recovered": true
+    }
+  ]
+}
