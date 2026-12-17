@@ -121,7 +121,7 @@
   <h1>ENVIROTRACE-GNN</h1>
   <div class="sub-title">Retro-transformation inference for industrial waste source
     attribution — working proof of concept</div>
-  <div class="meta">Modules I–IV implemented and running on <b>Tier 1 data: 6,322
+  <div class="meta">Modules I–IV implemented and running on <b>Tier 1 data: 8,583
     confirmed environmental transformations</b> · every number on this page is read from a
     real run on a scaffold-disjoint holdout, with the template library mined from the
     training split only · figures marked <span class="d up">+x pts</span> compare against
@@ -147,12 +147,12 @@
     ill-posed.
   </p>
   <div class="kpis">
-    <div class="kpi"><div class="kpi-v">90.9%</div><div class="kpi-l">top-5 parent recovery</div><div class=kpi-n>true parent in a 5-compound shortlist, where the mined library has a template</div></div>
-    <div class="kpi"><div class="kpi-v">78.8%</div><div class="kpi-l">top-1 parent recovery</div><div class=kpi-n>vs 27.5% for fingerprint similarity</div></div>
-    <div class="kpi"><div class="kpi-v">6,322</div><div class="kpi-l">confirmed reactions used</div><div class=kpi-n>was 45 literature pairs in the previous corpus</div></div>
-    <div class="kpi"><div class="kpi-v">692</div><div class="kpi-l">scaffold diversity</div><div class=kpi-n>was 22 Murcko scaffolds</div></div>
-    <div class="kpi"><div class="kpi-v">0.966</div><div class="kpi-l">site localisation ROC-AUC</div><div class=kpi-n>Head A, atom level · was 0.875</div></div>
-    <div class="kpi"><div class="kpi-v">0.51</div><div class="kpi-l">joint vs per-product precision</div><div class=kpi-n>vs 0.20 per-product — Module IV</div></div>
+    <div class="kpi"><div class="kpi-v">90.8%</div><div class="kpi-l">top-5 parent recovery</div><div class=kpi-n>true parent in a 5-compound shortlist, where the mined library has a template</div></div>
+    <div class="kpi"><div class="kpi-v">76.3%</div><div class="kpi-l">top-1 parent recovery</div><div class=kpi-n>vs 29.8% for fingerprint similarity</div></div>
+    <div class="kpi"><div class="kpi-v">8,583</div><div class="kpi-l">confirmed reactions used</div><div class=kpi-n>was 45 literature pairs in the previous corpus</div></div>
+    <div class="kpi"><div class="kpi-v">948</div><div class="kpi-l">scaffold diversity</div><div class=kpi-n>was 22 Murcko scaffolds</div></div>
+    <div class="kpi"><div class="kpi-v">0.953</div><div class="kpi-l">site localisation ROC-AUC</div><div class=kpi-n>Head A, atom level · was 0.875</div></div>
+    <div class="kpi"><div class="kpi-v">0.54</div><div class="kpi-l">joint vs per-product precision</div><div class=kpi-n>vs 0.26 per-product — Module IV</div></div>
   </div>
   </div>
 </section>
@@ -174,8 +174,9 @@
     <tbody>
       <tr><td><b>Where reactions come from</b></td>
         <td class="old">31 hand-written rules applied to a catalogue</td>
-        <td><b>6,322 documented reactions</b> — Eawag-BBD,
-            EPA CTS/CHET, NORMAN S74, Eawag TP↔parent</td>
+        <td><b>8,583 documented reactions</b> — the full
+            enviPath package exports (Eawag BBD, Soil, Sludge), EPA CTS/CHET,
+            NORMAN S74, Eawag TP↔parent</td>
         <td class="dim">removes the circularity: the data is no longer produced by the
             thing being tested</td></tr>
       <tr><td><b>Confirmed reactions in training</b></td>
@@ -184,16 +185,16 @@
         <td class="dim">every example is something that was actually observed</td></tr>
       <tr><td><b>Scaffold diversity</b></td>
         <td class="old">22 scaffolds</td>
-        <td><b>692 scaffolds</b></td>
+        <td><b>948 scaffolds</b></td>
         <td class="dim">a scaffold split is meaningful rather than degenerate</td></tr>
       <tr><td><b>Rule library</b></td>
         <td class="old">32 rules, hand-written</td>
-        <td><b>160 template classes</b> mined from
-            the training split, 74.1% round-trip validated</td>
+        <td><b>207 template classes</b> mined from
+            the training split, 74.5% round-trip validated</td>
         <td class="dim">the library is evidence, not an assumption</td></tr>
       <tr><td><b>What Head B predicts</b></td>
         <td class="old">which of 27 hand-written rules</td>
-        <td><b>which of 160 mined templates</b></td>
+        <td><b>which of 207 mined templates</b></td>
         <td class="dim">previously 77.2%
             of products admitted several valid rules, so the label was ill-posed</td></tr>
       <tr><td><b>Headline metric</b></td>
@@ -218,41 +219,57 @@
     <tbody>
       <tr class="hero"><td><b>Head A — site localisation, top-1 atom</b></td>
         <td class="num old">41.0%</td>
-        <td class="num">76.6% <span class="d up">+35.6 pts</span></td>
+        <td class="num">75.5% <span class="d up">+34.5 pts</span></td>
         <td class="dim">the most probable atom really is a transformation site</td></tr>
       <tr><td>Head A — ROC-AUC per atom</td>
         <td class="num old">0.875</td>
-        <td class="num">0.966
-            <span class="d up">+9.1 pts</span></td>
+        <td class="num">0.953
+            <span class="d up">+7.9 pts</span></td>
         <td class="dim">threshold-independent ranking quality</td></tr>
       <tr><td>Head A — F1 per atom</td>
         <td class="num old">54.2%</td>
-        <td class="num">82.2% <span class="d up">+28.0 pts</span></td>
+        <td class="num">76.6% <span class="d up">+22.4 pts</span></td>
         <td class="dim">precision and recall balanced</td></tr>
       <tr class="hero"><td><b>Head C — mechanism accuracy</b></td>
         <td class="num old">58.3%</td>
-        <td class="num">86.0% <span class="d up">+27.7 pts</span></td>
-        <td class="dim">now measured only on the 279
+        <td class="num">82.6% <span class="d up">+24.3 pts</span></td>
+        <td class="dim">now measured only on the 413
             held-out reactions whose source states a mechanism; the rest are masked,
             not guessed</td></tr>
       <tr><td>Head B — label top-1</td>
         <td class="num old">36.7% <span class="dim">(27 rules)</span></td>
-        <td class="num">64.3% <span class="d up">+27.6 pts</span>
-            <span class="dim">(160 templates)</span></td>
+        <td class="num">58.8% <span class="d up">+22.1 pts</span>
+            <span class="dim">(207 templates)</span></td>
         <td class="dim">harder task — six times the classes — and still far more accurate</td></tr>
       <tr><td>Head B — label top-3</td>
         <td class="num old">81.3%</td>
-        <td class="num">76.4% <span class="d down">−4.9 pts</span></td>
+        <td class="num">75.5% <span class="d down">−5.8 pts</span></td>
         <td class="dim">the one measure that fell. With 27 classes, three guesses cover
-            a large share by chance; with 160 they do not.
+            a large share by chance; with 207 they do not.
             Not comparable like for like</td></tr>
       <tr><td>Non-model baseline it must beat</td>
         <td class="num old">31.5%</td>
-        <td class="num">59.3% <span class="dim">top-5</span></td>
+        <td class="num">64.5% <span class="dim">top-5</span></td>
         <td class="dim">before, the model beat its baseline by 6.7 pts on rule top-1;
             the comparison is now made on parent recovery</td></tr>
     </tbody>
   </table>
+
+  <div class="caveat" style="background:#eef4fd;border-color:#cfe0f7">
+    <b>What the enviPath packages added, and what they did not.</b>
+    The original enviPath exports replaced the flat transformation CSV, taking the
+    corpus from 6,322 to 8,583 confirmed reactions, scaffold
+    diversity from 692 to 948, and the retrieval
+    catalogue from 4,906 to 9,171 compounds — with a citation
+    per reaction, multistep records excluded, and 846 pathway-root compounds that mark
+    what was actually applied or discharged. What they did <b>not</b> change is the
+    held-out template coverage: 51.9% before, 51.9% after, identical to the decimal.
+    The two runs use different holdouts (702 and 959 reactions), so the recovery
+    figures are not strictly comparable and no improvement is claimed from them.
+    enviPath's 290 curated rules were also wired in as a third candidate source and
+    measured: they reproduce ~22% of confirmed Eawag-BBD reactions and changed the
+    validation shortlist by nothing at all, so that branch ships off by default.
+  </div>
 
   <div class="caveat">
     <b>One correction found and fixed during this work, stated because it matters.</b>
@@ -261,7 +278,7 @@
     in the library only because that reaction existed, and reversing the product
     recovered the parent by construction. That reading was 84.2% top-5 on the full
     holdout. The library is now mined from the training split alone and the honest
-    figure is 62.5%. Every number on this page comes from the
+    figure is 66.2%. Every number on this page comes from the
     corrected setup.
   </div>
 </section>
@@ -280,20 +297,20 @@
         <td class="dim">DiffMS-style front end</td>
         <td><span class="nope">not implemented</span></td></tr>
       <tr><td><b>Module I — rule mining</b></td>
-        <td>6,322 confirmed reaction pairs →
-            160 reversible, mechanism-tagged
+        <td>8,583 confirmed reaction pairs →
+            207 reversible, mechanism-tagged
             template classes, each validated by round trip
-            (74.1% pass, the rest quarantined with a reason)</td>
+            (74.5% pass, the rest quarantined with a reason)</td>
         <td class="dim"><code>corpus_tier1.py</code> · MCS atom correspondence, site
             detection, minimal template first and widened only on failure</td>
         <td><span class="yes">working</span></td></tr>
       <tr><td><b>Module II — inverse inference</b></td>
         <td>product graph → where it changed, which template, which mechanism</td>
         <td class="dim"><code>model.py</code> · 4-layer edge-conditioned MPNN,
-            1,350,326 parameters, three heads</td>
+            1,357,893 parameters, three heads</td>
         <td><span class="yes">trained on confirmed reactions</span></td></tr>
       <tr><td><b>Module III — candidates + verification</b></td>
-        <td>reverse templates ∪ retrieval from a 4,906-compound
+        <td>reverse templates ∪ retrieval from a 9,171-compound
             catalogue, each candidate checked by a <b>frozen</b> forward engine</td>
         <td class="dim"><code>retrieval.py</code> · deterministic, untrained, memoised;
             generated and retrieved candidates share the shortlist by reserved slots</td>
@@ -1821,45 +1838,45 @@ Q 26.7 136.9, 28.1 136.9
     <tbody>
       <tr class="hero"><td><b>ENVIROTRACE-GNN</b> — where the mined library has a
           template <span class="dim">(51.9% of the holdout)</span></td>
-        <td class="num">364</td>
-        <td class="num"><b>78.8%</b></td>
-        <td class="num">87.1%</td>
-        <td class="num"><b>90.9%</b></td>
-        <td class="num">94.5%</td>
-        <td class="num">0.843</td></tr>
+        <td class="num">498</td>
+        <td class="num"><b>76.3%</b></td>
+        <td class="num">87.5%</td>
+        <td class="num"><b>90.8%</b></td>
+        <td class="num">94.4%</td>
+        <td class="num">0.833</td></tr>
       <tr class="ours"><td><b>ENVIROTRACE-GNN</b> — every held-out reaction, uncovered
           chemistry included</td>
-        <td class="num">702</td>
+        <td class="num">959</td>
         <td class="num"><b>42.0%</b></td>
-        <td class="num">47.1%</td>
-        <td class="num"><b>62.5%</b></td>
-        <td class="num">68.0%</td>
-        <td class="num">0.495</td></tr>
+        <td class="num">48.9%</td>
+        <td class="num"><b>66.2%</b></td>
+        <td class="num">72.0%</td>
+        <td class="num">0.511</td></tr>
       <tr><td>Control — same templates ranked by corpus frequency, <b>no model</b></td>
-        <td class="num">702</td>
-        <td class="num">36.0%</td><td class="num">40.2%</td>
-        <td class="num">59.3%</td><td class="num">67.2%</td>
-        <td class="num">0.444</td></tr>
+        <td class="num">959</td>
+        <td class="num">38.2%</td><td class="num">43.7%</td>
+        <td class="num">64.5%</td><td class="num">70.4%</td>
+        <td class="num">0.476</td></tr>
       <tr><td>Baseline — Morgan fingerprint catalogue similarity</td>
-        <td class="num">702</td>
-        <td class="num">27.5%</td><td class="num">51.7%</td>
-        <td class="num">61.0%</td><td class="num">70.1%</td>
+        <td class="num">959</td>
+        <td class="num">29.8%</td><td class="num">57.2%</td>
+        <td class="num">68.2%</td><td class="num">81.7%</td>
         <td class="num">—</td></tr>
       <tr><td>Ablation — Head A site term switched off</td>
-        <td class="num">702</td>
-        <td class="num">44.2%</td><td class="num">48.9%</td>
-        <td class="num">64.2%</td><td class="num">69.1%</td>
-        <td class="num">0.513</td></tr>
+        <td class="num">959</td>
+        <td class="num">44.8%</td><td class="num">51.9%</td>
+        <td class="num">69.2%</td><td class="num">74.0%</td>
+        <td class="num">0.537</td></tr>
     </tbody>
   </table>
   <p class="dim" style="margin-top:8px">Read the two ENVIROTRACE rows together. Where
     the chemistry is represented in the mined library the system is strong —
-    78.8% top-1 against 27.5% for structural similarity,
+    76.3% top-1 against 29.8% for structural similarity,
     so it is not merely re-deriving "the parent looks like the product". Across the
     whole holdout the library covers only 51.9%,
     and that ceiling, not the ranking, is what caps the full-set figure.</p>
 
-  <div class="fig" style="margin-top:14px"><svg viewBox="0 0 740 220" width="100%" style="max-width:740px" role="img" aria-label="Parent recovery by system" font-family="inherit"><rect x="250" y="6" width="9" height="9" rx="2" fill="#257de0"/><text x="264" y="14.5" font-size="11.5" fill="#666c72">top-1 parent recovery</text><rect x="404.4" y="6" width="9" height="9" rx="2" fill="#f47230"/><text x="418.4" y="14.5" font-size="11.5" fill="#666c72">top-5 parent recovery</text><line x1="250.0" y1="28" x2="250.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="250.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">0%</text><line x1="359.0" y1="28" x2="359.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="359.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">25%</text><line x1="468.0" y1="28" x2="468.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="468.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">50%</text><line x1="577.0" y1="28" x2="577.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="577.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">75%</text><line x1="686.0" y1="28" x2="686.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="686.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">100%</text><text x="240" y="49" font-size="11.5" fill="#191919" text-anchor="end">ENVIROTRACE — covered holdout</text><path d="M250,34 L589.8,34 Q593.8,34 593.8,38.0 L593.8,43.0 Q593.8,47 589.8,47 L250,47 Z" fill="#257de0"><title>ENVIROTRACE — covered holdout · top-1 parent recovery: 78.8%</title></path><text x="599.8" y="44" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">78.8</text><path d="M250,49 L642.5,49 Q646.5,49 646.5,53.0 L646.5,58.0 Q646.5,62 642.5,62 L250,62 Z" fill="#f47230"><title>ENVIROTRACE — covered holdout · top-5 parent recovery: 90.9%</title></path><text x="652.5" y="60" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">90.9</text><text x="240" y="93" font-size="11.5" fill="#191919" text-anchor="end">ENVIROTRACE — all held-out</text><path d="M250,78 L429.2,78 Q433.2,78 433.2,82.0 L433.2,87.0 Q433.2,91 429.2,91 L250,91 Z" fill="#257de0"><title>ENVIROTRACE — all held-out · top-1 parent recovery: 42.0%</title></path><text x="439.2" y="88" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">42.0</text><path d="M250,93 L518.7,93 Q522.7,93 522.7,97.0 L522.7,102.0 Q522.7,106 518.7,106 L250,106 Z" fill="#f47230"><title>ENVIROTRACE — all held-out · top-5 parent recovery: 62.5%</title></path><text x="528.7" y="104" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">62.5</text><text x="240" y="137" font-size="11.5" fill="#191919" text-anchor="end">Control — templates, no model</text><path d="M250,122 L403.1,122 Q407.1,122 407.1,126.0 L407.1,131.0 Q407.1,135 403.1,135 L250,135 Z" fill="#257de0"><title>Control — templates, no model · top-1 parent recovery: 36.0%</title></path><text x="413.1" y="132" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">36.0</text><path d="M250,137 L504.4,137 Q508.4,137 508.4,141.0 L508.4,146.0 Q508.4,150 504.4,150 L250,150 Z" fill="#f47230"><title>Control — templates, no model · top-5 parent recovery: 59.3%</title></path><text x="514.4" y="148" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">59.3</text><text x="240" y="181" font-size="11.5" fill="#191919" text-anchor="end">Baseline — fingerprint similarity</text><path d="M250,166 L365.9,166 Q369.9,166 369.9,170.0 L369.9,175.0 Q369.9,179 365.9,179 L250,179 Z" fill="#257de0"><title>Baseline — fingerprint similarity · top-1 parent recovery: 27.5%</title></path><text x="375.9" y="176" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">27.5</text><path d="M250,181 L511.8,181 Q515.8,181 515.8,185.0 L515.8,190.0 Q515.8,194 511.8,194 L250,194 Z" fill="#f47230"><title>Baseline — fingerprint similarity · top-5 parent recovery: 61.0%</title></path><text x="521.8" y="192" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">61.0</text></svg></div>
+  <div class="fig" style="margin-top:14px"><svg viewBox="0 0 740 220" width="100%" style="max-width:740px" role="img" aria-label="Parent recovery by system" font-family="inherit"><rect x="250" y="6" width="9" height="9" rx="2" fill="#257de0"/><text x="264" y="14.5" font-size="11.5" fill="#666c72">top-1 parent recovery</text><rect x="404.4" y="6" width="9" height="9" rx="2" fill="#f47230"/><text x="418.4" y="14.5" font-size="11.5" fill="#666c72">top-5 parent recovery</text><line x1="250.0" y1="28" x2="250.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="250.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">0%</text><line x1="359.0" y1="28" x2="359.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="359.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">25%</text><line x1="468.0" y1="28" x2="468.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="468.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">50%</text><line x1="577.0" y1="28" x2="577.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="577.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">75%</text><line x1="686.0" y1="28" x2="686.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="686.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">100%</text><text x="240" y="49" font-size="11.5" fill="#191919" text-anchor="end">ENVIROTRACE — covered holdout</text><path d="M250,34 L578.7,34 Q582.7,34 582.7,38.0 L582.7,43.0 Q582.7,47 578.7,47 L250,47 Z" fill="#257de0"><title>ENVIROTRACE — covered holdout · top-1 parent recovery: 76.3%</title></path><text x="588.7" y="44" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">76.3</text><path d="M250,49 L641.7,49 Q645.7,49 645.7,53.0 L645.7,58.0 Q645.7,62 641.7,62 L250,62 Z" fill="#f47230"><title>ENVIROTRACE — covered holdout · top-5 parent recovery: 90.8%</title></path><text x="651.7" y="60" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">90.8</text><text x="240" y="93" font-size="11.5" fill="#191919" text-anchor="end">ENVIROTRACE — all held-out</text><path d="M250,78 L429.2,78 Q433.2,78 433.2,82.0 L433.2,87.0 Q433.2,91 429.2,91 L250,91 Z" fill="#257de0"><title>ENVIROTRACE — all held-out · top-1 parent recovery: 42.0%</title></path><text x="439.2" y="88" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">42.0</text><path d="M250,93 L534.7,93 Q538.7,93 538.7,97.0 L538.7,102.0 Q538.7,106 534.7,106 L250,106 Z" fill="#f47230"><title>ENVIROTRACE — all held-out · top-5 parent recovery: 66.2%</title></path><text x="544.7" y="104" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">66.2</text><text x="240" y="137" font-size="11.5" fill="#191919" text-anchor="end">Control — templates, no model</text><path d="M250,122 L412.4,122 Q416.4,122 416.4,126.0 L416.4,131.0 Q416.4,135 412.4,135 L250,135 Z" fill="#257de0"><title>Control — templates, no model · top-1 parent recovery: 38.2%</title></path><text x="422.4" y="132" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">38.2</text><path d="M250,137 L527.4,137 Q531.4,137 531.4,141.0 L531.4,146.0 Q531.4,150 527.4,150 L250,150 Z" fill="#f47230"><title>Control — templates, no model · top-5 parent recovery: 64.5%</title></path><text x="537.4" y="148" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">64.5</text><text x="240" y="181" font-size="11.5" fill="#191919" text-anchor="end">Baseline — fingerprint similarity</text><path d="M250,166 L376.0,166 Q380.0,166 380.0,170.0 L380.0,175.0 Q380.0,179 376.0,179 L250,179 Z" fill="#257de0"><title>Baseline — fingerprint similarity · top-1 parent recovery: 29.8%</title></path><text x="386.0" y="176" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">29.8</text><path d="M250,181 L543.4,181 Q547.4,181 547.4,185.0 L547.4,190.0 Q547.4,194 543.4,194 L250,194 Z" fill="#f47230"><title>Baseline — fingerprint similarity · top-5 parent recovery: 68.2%</title></path><text x="553.4" y="192" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">68.2</text></svg></div>
 
   <h3 style="margin-top:24px">Head-level metrics, before and after real data</h3>
   <table>
@@ -1869,29 +1886,29 @@ Q 26.7 136.9, 28.1 136.9
     <tbody>
       <tr><td><b>A</b> — site localisation, top-1 atom</td>
         <td class="num old">41.0%</td>
-        <td class="num">76.6% <span class="d up">+35.6 pts</span></td>
+        <td class="num">75.5% <span class="d up">+34.5 pts</span></td>
         <td class="dim">which parent a template yields when it fires at several positions</td></tr>
       <tr><td><b>A</b> — ROC-AUC / F1</td>
         <td class="num old">0.875 / 54.2%</td>
-        <td class="num">0.966 / 82.2%</td>
+        <td class="num">0.953 / 76.6%</td>
         <td class="dim">quality of the atom ranking itself</td></tr>
       <tr><td><b>B</b> — template class, top-1</td>
         <td class="num old">36.7% <span class="dim">of 27</span></td>
-        <td class="num">64.3% <span class="d up">+27.6 pts</span>
-            <span class="dim">of 160</span></td>
+        <td class="num">58.8% <span class="d up">+22.1 pts</span>
+            <span class="dim">of 207</span></td>
         <td class="dim">which reverse edit to apply</td></tr>
       <tr><td><b>B</b> — template class, top-3</td>
         <td class="num old">81.3%</td>
-        <td class="num">76.4% <span class="d down">−4.9 pts</span></td>
+        <td class="num">75.5% <span class="d down">−5.8 pts</span></td>
         <td class="dim">six times the classes, so not a like-for-like fall</td></tr>
       <tr><td><b>C</b> — mechanism</td>
         <td class="num old">58.3%</td>
-        <td class="num">86.0% <span class="d up">+27.7 pts</span></td>
+        <td class="num">82.6% <span class="d up">+24.3 pts</span></td>
         <td class="dim">sunlight, bacteria, chlorination — narrows the discharge hypothesis</td></tr>
     </tbody>
   </table>
 
-  <div class="fig" style="margin-top:14px"><svg viewBox="0 0 740 220" width="100%" style="max-width:740px" role="img" aria-label="Head metrics before and after real data" font-family="inherit"><rect x="250" y="6" width="9" height="9" rx="2" fill="#257de0"/><text x="264" y="14.5" font-size="11.5" fill="#666c72">before — rule-generated</text><rect x="417.20000000000005" y="6" width="9" height="9" rx="2" fill="#f47230"/><text x="431.20000000000005" y="14.5" font-size="11.5" fill="#666c72">now — Tier 1 confirmed</text><line x1="250.0" y1="28" x2="250.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="250.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">0%</text><line x1="359.0" y1="28" x2="359.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="359.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">25%</text><line x1="468.0" y1="28" x2="468.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="468.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">50%</text><line x1="577.0" y1="28" x2="577.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="577.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">75%</text><line x1="686.0" y1="28" x2="686.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="686.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">100%</text><text x="240" y="49" font-size="11.5" fill="#191919" text-anchor="end">Head A — site localisation, top-1</text><path d="M250,34 L424.8,34 Q428.8,34 428.8,38.0 L428.8,43.0 Q428.8,47 424.8,47 L250,47 Z" fill="#257de0"><title>Head A — site localisation, top-1 · before — rule-generated: 41.0%</title></path><text x="434.8" y="44" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">41.0</text><path d="M250,49 L580.2,49 Q584.2,49 584.2,53.0 L584.2,58.0 Q584.2,62 580.2,62 L250,62 Z" fill="#f47230"><title>Head A — site localisation, top-1 · now — Tier 1 confirmed: 76.6%</title></path><text x="590.2" y="60" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">76.6</text><text x="240" y="93" font-size="11.5" fill="#191919" text-anchor="end">Head A — ROC-AUC per atom</text><path d="M250,78 L627.5,78 Q631.5,78 631.5,82.0 L631.5,87.0 Q631.5,91 627.5,91 L250,91 Z" fill="#257de0"><title>Head A — ROC-AUC per atom · before — rule-generated: 87.5%</title></path><text x="637.5" y="88" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">87.5</text><path d="M250,93 L667.1,93 Q671.1,93 671.1,97.0 L671.1,102.0 Q671.1,106 667.1,106 L250,106 Z" fill="#f47230"><title>Head A — ROC-AUC per atom · now — Tier 1 confirmed: 96.6%</title></path><text x="677.1" y="104" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">96.6</text><text x="240" y="137" font-size="11.5" fill="#191919" text-anchor="end">Head B — label top-1</text><path d="M250,122 L406.0,122 Q410.0,122 410.0,126.0 L410.0,131.0 Q410.0,135 406.0,135 L250,135 Z" fill="#257de0"><title>Head B — label top-1 · before — rule-generated: 36.7%</title></path><text x="416.0" y="132" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">36.7</text><path d="M250,137 L526.3,137 Q530.3,137 530.3,141.0 L530.3,146.0 Q530.3,150 526.3,150 L250,150 Z" fill="#f47230"><title>Head B — label top-1 · now — Tier 1 confirmed: 64.3%</title></path><text x="536.3" y="148" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">64.3</text><text x="240" y="181" font-size="11.5" fill="#191919" text-anchor="end">Head C — mechanism accuracy</text><path d="M250,166 L500.1,166 Q504.1,166 504.1,170.0 L504.1,175.0 Q504.1,179 500.1,179 L250,179 Z" fill="#257de0"><title>Head C — mechanism accuracy · before — rule-generated: 58.3%</title></path><text x="510.1" y="176" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">58.3</text><path d="M250,181 L621.1,181 Q625.1,181 625.1,185.0 L625.1,190.0 Q625.1,194 621.1,194 L250,194 Z" fill="#f47230"><title>Head C — mechanism accuracy · now — Tier 1 confirmed: 86.0%</title></path><text x="631.1" y="192" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">86.0</text></svg></div>
+  <div class="fig" style="margin-top:14px"><svg viewBox="0 0 740 220" width="100%" style="max-width:740px" role="img" aria-label="Head metrics before and after real data" font-family="inherit"><rect x="250" y="6" width="9" height="9" rx="2" fill="#257de0"/><text x="264" y="14.5" font-size="11.5" fill="#666c72">before — rule-generated</text><rect x="417.20000000000005" y="6" width="9" height="9" rx="2" fill="#f47230"/><text x="431.20000000000005" y="14.5" font-size="11.5" fill="#666c72">now — Tier 1 confirmed</text><line x1="250.0" y1="28" x2="250.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="250.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">0%</text><line x1="359.0" y1="28" x2="359.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="359.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">25%</text><line x1="468.0" y1="28" x2="468.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="468.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">50%</text><line x1="577.0" y1="28" x2="577.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="577.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">75%</text><line x1="686.0" y1="28" x2="686.0" y2="206" stroke="#e4e6e8" stroke-width="1"/><text x="686.0" y="217" font-size="10" fill="#8b9196" text-anchor="middle">100%</text><text x="240" y="49" font-size="11.5" fill="#191919" text-anchor="end">Head A — site localisation, top-1</text><path d="M250,34 L424.8,34 Q428.8,34 428.8,38.0 L428.8,43.0 Q428.8,47 424.8,47 L250,47 Z" fill="#257de0"><title>Head A — site localisation, top-1 · before — rule-generated: 41.0%</title></path><text x="434.8" y="44" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">41.0</text><path d="M250,49 L575.2,49 Q579.2,49 579.2,53.0 L579.2,58.0 Q579.2,62 575.2,62 L250,62 Z" fill="#f47230"><title>Head A — site localisation, top-1 · now — Tier 1 confirmed: 75.5%</title></path><text x="585.2" y="60" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">75.5</text><text x="240" y="93" font-size="11.5" fill="#191919" text-anchor="end">Head A — ROC-AUC per atom</text><path d="M250,78 L627.5,78 Q631.5,78 631.5,82.0 L631.5,87.0 Q631.5,91 627.5,91 L250,91 Z" fill="#257de0"><title>Head A — ROC-AUC per atom · before — rule-generated: 87.5%</title></path><text x="637.5" y="88" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">87.5</text><path d="M250,93 L661.7,93 Q665.7,93 665.7,97.0 L665.7,102.0 Q665.7,106 661.7,106 L250,106 Z" fill="#f47230"><title>Head A — ROC-AUC per atom · now — Tier 1 confirmed: 95.3%</title></path><text x="671.7" y="104" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">95.3</text><text x="240" y="137" font-size="11.5" fill="#191919" text-anchor="end">Head B — label top-1</text><path d="M250,122 L406.0,122 Q410.0,122 410.0,126.0 L410.0,131.0 Q410.0,135 406.0,135 L250,135 Z" fill="#257de0"><title>Head B — label top-1 · before — rule-generated: 36.7%</title></path><text x="416.0" y="132" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">36.7</text><path d="M250,137 L502.5,137 Q506.5,137 506.5,141.0 L506.5,146.0 Q506.5,150 502.5,150 L250,150 Z" fill="#f47230"><title>Head B — label top-1 · now — Tier 1 confirmed: 58.8%</title></path><text x="512.5" y="148" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">58.8</text><text x="240" y="181" font-size="11.5" fill="#191919" text-anchor="end">Head C — mechanism accuracy</text><path d="M250,166 L500.1,166 Q504.1,166 504.1,170.0 L504.1,175.0 Q504.1,179 500.1,179 L250,179 Z" fill="#257de0"><title>Head C — mechanism accuracy · before — rule-generated: 58.3%</title></path><text x="510.1" y="176" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">58.3</text><path d="M250,181 L606.0,181 Q610.0,181 610.0,185.0 L610.0,190.0 Q610.0,194 606.0,194 L250,194 Z" fill="#f47230"><title>Head C — mechanism accuracy · now — Tier 1 confirmed: 82.6%</title></path><text x="616.0" y="192" font-size="11" fill="#666c72" font-variant-numeric="tabular-nums">82.6</text></svg></div>
 
   <h3 style="margin-top:24px">Module IV — does profile-level inference pay off?</h3>
   <p class="dim">The central claim of the proposal, now tested on real co-detected
@@ -1903,27 +1920,27 @@ Q 26.7 136.9, 28.1 136.9
       <th class="num">Joint profile inference</th><th>Reading</th></tr></thead>
     <tbody>
       <tr><td>True parent recovered</td>
-        <td class="num">70.0%</td>
-        <td class="num">62.0%</td>
+        <td class="num">80.0%</td>
+        <td class="num">68.0%</td>
         <td class="dim">per-product is credited if <i>any</i> of its answers is right</td></tr>
       <tr><td>Parents nominated per discharge</td>
-        <td class="num">3.56</td>
-        <td class="num"><b>1.22</b></td>
+        <td class="num">3.06</td>
+        <td class="num"><b>1.26</b></td>
         <td class="dim">how long a list the analyst has to work through</td></tr>
       <tr class="hero"><td><b>Recovery per nominated parent</b></td>
-        <td class="num">0.197</td>
-        <td class="num"><b>0.508</b>
-          <span class="d up">2.6×</span></td>
+        <td class="num">0.261</td>
+        <td class="num"><b>0.540</b>
+          <span class="d up">2.1×</span></td>
         <td class="dim">the comparable figure, and the proposal's central claim</td></tr>
       <tr><td>Signature left unexplained</td><td class="num">—</td>
-        <td class="num">2.1%</td>
+        <td class="num">0.4%</td>
         <td class="dim">reported as residual, not forced onto a parent</td></tr>
     </tbody>
   </table>
   <div class="caveat">
     <b>Worked example, from the run.</b>
-    Metrafenone was detected
-    through 7
+    Sedaxane was detected
+    through 5
     co-detected transformation products. Judged one product at a time, the system
     nominates 5
     different parents. Judged jointly across the whole signature it returns
@@ -1953,16 +1970,16 @@ Q 26.7 136.9, 28.1 136.9
   <table>
     <thead><tr><th>Improvement</th><th>Area</th><th>Priority</th></tr></thead>
     <tbody><tr>
-          <td><b>Widen the template library — the single binding constraint</b><div class="dim" style="margin-top:4px">The mined library covers only 51.9% of held-out reactions, and where it has a template the system already reaches 90.9% top-5. Lowering the support threshold from 3 to 2 moves coverage to 52.1%, i.e. not at all, so the gap is real chemistry absent from training rather than a tuning knob. Ingesting enviPath's full pathway set, BioTransformer 4.0's 249 abiotic reactions and the remaining CTS libraries is what moves it. Every point of coverage is worth roughly 0.9 points of full-set top-5.</div></td>
+          <td><b>Widen the template library — the single binding constraint</b><div class="dim" style="margin-top:4px">The mined library covers only 51.9% of held-out reactions, and where it has a template the system already reaches 90.8% top-5. Two things have now been ruled out as the fix: lowering the support threshold from 3 to 2 moves coverage to 52.1%, and adding the full enviPath packages - which tripled the biotic data - left it at 51.9%, identical to the decimal. The uncovered half is a long tail of chemistry absent from the training split, so what is needed is reach into a different kind of source (BioTransformer 4.0's abiotic module, the remaining CTS libraries, photolysis and ozonation libraries), not more of the same.</div></td>
           <td><span class="tag">coverage</span></td>
           <td><span class="eff eff-high">high</span></td></tr><tr>
-          <td><b>Recover the 26% of reactions that fail round-trip validation</b><div class="dim" style="margin-top:4px">1,639 of 6,322 confirmed pairs are quarantined because the mined template will not reproduce the known substrate - mostly multi-step records and leaving groups that are not observable in the product. Chaining two templates, and handling unobservable leaving groups by retrieval rather than generation, would return most of them to the corpus and widen the library at the same time.</div></td>
+          <td><b>Recover the 26% of reactions that fail round-trip validation</b><div class="dim" style="margin-top:4px">2,191 of 8,583 confirmed pairs are quarantined because the mined template will not reproduce the known substrate - mostly multi-step records and leaving groups that are not observable in the product. Chaining two templates, and handling unobservable leaving groups by retrieval rather than generation, would return most of them to the corpus and widen the library at the same time.</div></td>
           <td><span class="tag">coverage</span></td>
           <td><span class="eff eff-high">high</span></td></tr><tr>
           <td><b>Add the spectrum-to-structure stage and propagate top-k candidates</b><div class="dim" style="margin-top:4px">Inference still starts from a known structure. A DiffMS-style front end with parallel top-k propagation, and marginalisation at the attribution layer, is what makes the system run from instrument output as the proposal specifies. It is also the stage that decides whether any of this works on a real sample.</div></td>
           <td><span class="tag">scope</span></td>
           <td><span class="eff eff-high">high</span></td></tr><tr>
-          <td><b>Make Head A earn its place in the ranker, or drop it from it</b><div class="dim" style="margin-top:4px">Switching the site term off improves full-set top-5 by 1.7 points, so as a scoring term it currently costs accuracy. Head A is still needed to choose between the several parents one template yields when it fires at several positions; the fix is to use it only for that disambiguation rather than as a global score term.</div></td>
+          <td><b>Make Head A earn its place in the ranker, or drop it from it</b><div class="dim" style="margin-top:4px">Switching the site term off improves full-set top-5 by 3.0 points, so as a scoring term it currently costs accuracy. Head A is still needed to choose between the several parents one template yields when it fires at several positions; the fix is to use it only for that disambiguation rather than as a global score term.</div></td>
           <td><span class="tag">model</span></td>
           <td><span class="eff eff-high">high</span></td></tr><tr>
           <td><b>Replace binary verification with VERIFIED / REFUTED / UNCOVERED</b><div class="dim" style="margin-top:4px">Verification is still a binary pass, and a template-generated candidate is checked with the forward direction of the same template that produced it, so it nearly always passes. An independent forward engine, and a third outcome for chemistry no rule covers, would make the verification term discriminate instead of decorate.</div></td>
@@ -1979,25 +1996,30 @@ Q 26.7 136.9, 28.1 136.9
     <b>Stated plainly, because it will be asked.</b>
     Four things on this page are unflattering and are reported rather than hidden.
     <ul class="tight">
-      <li>On the <b>full</b> holdout the system reaches 62.5% top-5
-        against 61.0% for plain fingerprint similarity and
-        59.3% for the no-model control. The real advantage is at the
-        sharp end — top-1 42.0% against 27.5% — and the
-        top-5 margin should not be oversold.</li>
+      <li>On the <b>full</b> holdout plain similarity is now <b>ahead at top-5</b>:
+        68.2% against the system's 66.2%, and further
+        ahead at top-10 (81.7% vs 72.0%). The
+        system's advantage is at the sharp end — top-1 42.0% against
+        29.8% — which is what pays when the output is a list to order
+        standards against, but the full-set top-5 claim should not be made.</li>
       <li>The mined library covers 51.9% of
-        held-out chemistry. That ceiling, not the model, caps the full-set result.</li>
+        held-out chemistry, and tripling the biotic data with the full enviPath
+        packages left that figure unchanged. That ceiling, not the model, caps the
+        full-set result.</li>
+      <li>enviPath's 290 curated rules bought nothing measurable: the shortlist scores
+        identically with and without them on validation, so the branch ships off.</li>
       <li><b>Head A fails its own ablation</b> as a scoring term: removing it improves
-        full-set top-5 by 1.7 points. The proposal pre-registered that control.</li>
+        full-set top-5 by 3.0 points. The proposal pre-registered that control.</li>
       <li>Verification remains partly circular — a generated candidate is checked with
         the forward direction of the template that generated it, so it discriminates
         among <i>retrieved</i> candidates, not generated ones.</li>
     </ul>
     Mechanism labelling is also honest by construction: only 536 of
-    6,322 pairs state a mechanism per reaction, so
-    33.3% of the corpus is masked out of
+    8,583 pairs state a mechanism per reaction, so
+    22.1% of the corpus is masked out of
     the mechanism loss instead of being given a guessed tag, and Head C's
-    86.0% is measured only on the
-    279 held-out reactions that carry one.
+    82.6% is measured only on the
+    413 held-out reactions that carry one.
   </div>
 </section>
 

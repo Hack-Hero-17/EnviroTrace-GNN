@@ -254,7 +254,8 @@ def load_reftps(path: Path) -> List[Pair]:
 # --------------------------------------------------------------------------- #
 def load_candidate_universe(swisspest: Path,
                             eawag_tp_parents: Optional[Path] = None,
-                            chet_chemicals: Optional[Path] = None) -> pd.DataFrame:
+                            chet_chemicals: Optional[Path] = None,
+                            envipath_dir: Optional[Path] = None) -> pd.DataFrame:
     """Compounds the system is allowed to RETRIEVE as a parent (P4).
 
     ``is_endpoint`` marks a compound a source records as a parent / applied
@@ -300,6 +301,20 @@ def load_candidate_universe(swisspest: Path,
                 "chem_class": "industrial", "source": "epa_chet",
             })
 
+    if envipath_dir is not None and Path(envipath_dir).exists():
+        # A compound at pathway depth 0 is what was applied or discharged - the
+        # endpoint signal the terminal classifier needs, and the one thing
+        # catalogue membership cannot supply, since many intermediates are
+        # themselves commercial chemicals.
+        from .envipath import load_packages
+        for pkg in load_packages(Path(envipath_dir)):
+            for st in pkg.structures:
+                rows.append({
+                    "name": st["name"], "smiles": st["smiles"],
+                    "is_endpoint": st["smiles"] in pkg.roots,
+                    "chem_class": "envipath", "source": st["source"],
+                })
+
     out = pd.DataFrame(rows)
     if out.empty:
         return out
@@ -311,10 +326,34 @@ def load_candidate_universe(swisspest: Path,
 
 
 # --------------------------------------------------------------------------- #
+def load_envipath(directory: Path) -> List[Pair]:
+    """The full enviPath package exports (Eawag BBD, Soil, Sludge).
+
+    These supersede the flat transformation CSV: they carry mapped reaction
+    SMIRKS, so a reaction's substrate and products are read from the reaction
+    itself rather than from a pre-flattened pair list, and multistep records -
+    which compress a whole sub-pathway into one row - can be excluded.
+    """
+    from .envipath import load_packages
+    out: List[Pair] = []
+    for pkg in load_packages(Path(directory)):
+        for r in pkg.pairs:
+            pair = _make_pair(
+                r["substrate_smiles"], r["product_smiles"],
+                r["mechanism"], r["mechanism_evidence"], r["dataset"],
+                substrate_name=r["substrate_name"], product_name=r["product_name"],
+                annotation=r["annotation"], evidence_ref=r["evidence_ref"],
+                matrix=r["matrix"])
+            if pair:
+                out.append(pair)
+    return out
+
+
 def load_all(tier1_dir: Path) -> tuple:
     """Read every Tier 1 reaction source and return (DataFrame, stats)."""
     tier1_dir = Path(tier1_dir)
     sources = [
+        (load_envipath, tier1_dir / "biotic_eawag"),
         (load_eawag_bbd, tier1_dir / "biotic_eawag" / "EAWAGBBD_Transformations.csv"),
         (load_eawag_tp_parents, tier1_dir / "biotic_eawag" / "EawagTPandParents.xlsx"),
         (load_epa_cts,
@@ -342,10 +381,13 @@ def load_all(tier1_dir: Path) -> tuple:
     rank = {"scheme": 0, "transformation_name": 0, "library_default": 1}
     df["_rank"] = df["mechanism_evidence"].map(rank).fillna(2)
     df["_unspec"] = (df["mechanism"] == "unspecified").astype(int)
-    df = (df.sort_values(["_unspec", "_rank"])
+    # where the same edge appears in both, the enviPath package wins over the
+    # flattened CSV: it carries the reaction it came from and its citation
+    df["_src"] = (~df["dataset"].astype(str).str.startswith("envipath::")).astype(int)
+    df = (df.sort_values(["_unspec", "_rank", "_src"])
             .drop_duplicates(subset=["substrate_smiles", "product_smiles"],
                              keep="first")
-            .drop(columns=["_rank", "_unspec"])
+            .drop(columns=["_rank", "_unspec", "_src"])
             .reset_index(drop=True))
 
     stats = {

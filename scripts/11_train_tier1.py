@@ -85,6 +85,9 @@ def main() -> None:
     test_s = load_split(DATA / "test.jsonl")
     templates = load_templates(DATA / "tier1_template_library.csv")
     universe = pd.read_csv(DATA / "candidate_universe.csv")
+    aux_path = DATA / "envipath_rules.csv"
+    aux_rules = (pd.read_csv(aux_path).to_dict("records")
+                 if aux_path.exists() else [])
 
     print("=" * 78)
     print("MODULE II - Tier 1 confirmed reactions only")
@@ -130,7 +133,9 @@ def main() -> None:
     print("\n" + "=" * 78)
     print("PARENT RECOVERY ON HELD-OUT CONFIRMED REACTIONS (the headline metric)")
     print("=" * 78)
-    engine = TemplateEngine(templates)
+    engine = TemplateEngine(templates, aux_rules=aux_rules)
+    print(f"  mined templates {len(templates)} + "
+          f"{len(engine.aux)} published enviPath rules")
     catalogue = Catalogue(universe)
     results = []
 

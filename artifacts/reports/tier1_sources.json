@@ -1,43 +1,47 @@
 {
   "pairs_read_per_file": {
+    "biotic_eawag": 3622,
     "EAWAGBBD_Transformations.csv": 1643,
     "EawagTPandParents.xlsx": 243,
     "epa_chet_reactions_with_smiles.csv": 4912,
     "S74_REFTPS_Transformations.csv": 106
   },
-  "pairs_after_parsing": 6904,
-  "duplicate_edges_removed": 582,
-  "pairs": 6322,
-  "unique_substrates": 3168,
-  "unique_products": 4320,
+  "pairs_after_parsing": 10526,
+  "duplicate_edges_removed": 1943,
+  "pairs": 8583,
+  "unique_substrates": 4270,
+  "unique_products": 5730,
   "by_dataset": {
-    "eawag_tp_parents": 197,
+    "eawag_tp_parents": 193,
     "epa_cts::CTS Abiotic Hydrolysis": 264,
     "epa_cts::EPA PFAS": 184,
-    "epa_cts::Miscellaneous": 1929,
+    "epa_cts::Miscellaneous": 1767,
     "reftps": 98,
-    "eawag_bbd": 1571,
-    "epa_cts::EFSA MetaPath": 1822,
-    "epa_cts::EPA Environmental Chemistry Methods": 228,
-    "epa_cts::AMOS Methods & Fact Sheets": 29
+    "envipath::EAWAG-BBD": 1361,
+    "envipath::EAWAG-SLUDGE": 455,
+    "envipath::EAWAG-SOIL": 1655,
+    "eawag_bbd": 701,
+    "epa_cts::EFSA MetaPath": 1679,
+    "epa_cts::EPA Environmental Chemistry Methods": 200,
+    "epa_cts::AMOS Methods & Fact Sheets": 26
   },
   "by_mechanism": {
-    "metabolic": 1887,
-    "microbial": 1867,
+    "metabolic": 1744,
+    "microbial": 4464,
     "reductive": 17,
     "oxidative": 104,
     "hydrolytic": 234,
-    "unspecified": 2213
+    "unspecified": 2020
   },
   "by_branch": {
-    "biotic": 3754,
+    "biotic": 6208,
     "abiotic": 355,
-    "unspecified": 2213
+    "unspecified": 2020
   },
   "mechanism_label_provenance": {
     "transformation_name": 223,
     "scheme": 313,
-    "library_default": 5786
+    "library_default": 8047
   },
-  "pairs_with_evidence_ref": 6125
+  "pairs_with_evidence_ref": 8390
 }

@@ -3,36 +3,36 @@
   "min_products_per_profile": 3,
   "parsimony": 0.25,
   "per_product": {
-    "parent_recovered": 0.7,
-    "mean_parent_set_size": 3.56,
-    "precision_per_nominated_parent": 0.1966
+    "parent_recovered": 0.8,
+    "mean_parent_set_size": 3.06,
+    "precision_per_nominated_parent": 0.2614
   },
   "joint": {
-    "parent_recovered": 0.62,
-    "mean_parent_set_size": 1.22,
-    "precision_per_nominated_parent": 0.5082,
-    "mean_residual_fraction": 0.0211,
-    "mean_coverage": 0.9789
+    "parent_recovered": 0.68,
+    "mean_parent_set_size": 1.26,
+    "precision_per_nominated_parent": 0.5397,
+    "mean_residual_fraction": 0.0044,
+    "mean_coverage": 0.9956
   },
   "worked_example": {
-    "true_parent": "COc1cc(C)c(C(=O)c2c(OC)ccc(Br)c2C)c(OC)c1OC",
-    "true_parent_name": "Metrafenone",
+    "true_parent": "Cn1cc(C(=O)Nc2ccccc2C2CC2C2CC2)c(C(F)F)n1",
+    "true_parent_name": "Sedaxane",
     "co_detected_products": [
-      "COc1cc(C)c(C(=O)c2c(C=O)cccc2OC)c(OC)c1OC",
-      "COc1cc(C)c(C(=O)c2c(O)ccc(Br)c2C)c(OC)c1OC",
-      "COc1cc(C)c(C(=O)c2c(OC)ccc(Br)c2C)c(O)c1OC",
-      "COc1cc(C)c(C(=O)c2c(OC)ccc(Br)c2C)c(OC)c1O",
-      "COc1cc(C)c(C2OC(=O)c3c(Br)ccc(OC)c32)c(OC)c1OC",
-      "COc1cc2c(c(OC)c1OC)C(c1c(OC)ccc(Br)c1C)OC2=O",
-      "COc1ccc(Br)c(C)c1C(=O)c1c(C)cc(O)c(OC)c1OC"
+      "Cn1cc(C(=O)Nc2ccccc2C(O)CC(=O)C2CC2)c(C(F)F)n1",
+      "Cn1cc(C(=O)Nc2ccccc2C(O)CC(=O)O)c(C(F)F)n1",
+      "Cn1cc(C(=O)Nc2ccccc2C(O)CC(O)C2CC2)c(C(F)F)n1",
+      "Cn1cc(C(N)=O)c(C(F)F)n1",
+      "O=C(Nc1ccccc1C1CC1C1CC1)c1c[nH]nc1C(F)F"
     ],
     "per_product_distinct_top1_parents": 5,
     "joint_parent_set": [
-      "COc1cc(C)c(C(=O)c2c(OC)ccc(Br)c2C)c(OC)c1OC"
+      "Cn1cc(C(=O)Nc2ccccc2C2CC2C2CC2)c(C(F)F)n1"
     ],
     "joint_set_size": 1,
     "coverage": 1.0,
     "residual": [],
-    "alternatives_of_comparable_cost": []
+    "alternatives_of_comparable_cost": [
+      "CC(C)[C@H]1[C@@H]2CC[C@H]1c1cccc(NC(=O)c3cn(C)nc3C(F)F)c12"
+    ]
   }
 }

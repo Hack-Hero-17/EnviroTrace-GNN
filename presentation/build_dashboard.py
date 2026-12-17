@@ -236,14 +236,16 @@ COMPARISON = [
 IMPROVEMENTS = [
     ("Widen the template library — the single binding constraint",
      "The mined library covers only 51.9% of held-out reactions, and where it has a "
-     "template the system already reaches 90.9% top-5. Lowering the support threshold "
-     "from 3 to 2 moves coverage to 52.1%, i.e. not at all, so the gap is real chemistry "
-     "absent from training rather than a tuning knob. Ingesting enviPath's full pathway "
-     "set, BioTransformer 4.0's 249 abiotic reactions and the remaining CTS libraries is "
-     "what moves it. Every point of coverage is worth roughly 0.9 points of full-set top-5.",
+     "template the system already reaches 90.8% top-5. Two things have now been ruled "
+     "out as the fix: lowering the support threshold from 3 to 2 moves coverage to "
+     "52.1%, and adding the full enviPath packages - which tripled the biotic data - "
+     "left it at 51.9%, identical to the decimal. The uncovered half is a long tail of "
+     "chemistry absent from the training split, so what is needed is reach into a "
+     "different kind of source (BioTransformer 4.0's abiotic module, the remaining CTS "
+     "libraries, photolysis and ozonation libraries), not more of the same.",
      "coverage", "high"),
     ("Recover the 26% of reactions that fail round-trip validation",
-     "1,639 of 6,322 confirmed pairs are quarantined because the mined template will not "
+     "2,191 of 8,583 confirmed pairs are quarantined because the mined template will not "
      "reproduce the known substrate - mostly multi-step records and leaving groups that "
      "are not observable in the product. Chaining two templates, and handling unobservable "
      "leaving groups by retrieval rather than generation, would return most of them to the "
@@ -256,7 +258,7 @@ IMPROVEMENTS = [
      "that decides whether any of this works on a real sample.",
      "scope", "high"),
     ("Make Head A earn its place in the ranker, or drop it from it",
-     "Switching the site term off improves full-set top-5 by 1.7 points, so as a scoring "
+     "Switching the site term off improves full-set top-5 by 3.0 points, so as a scoring "
      "term it currently costs accuracy. Head A is still needed to choose between the "
      "several parents one template yields when it fires at several positions; the fix is "
      "to use it only for that disambiguation rather than as a global score term.",
@@ -690,8 +692,9 @@ def render(corpus, mining, coverage, test, amb, base, scenarios, cases,
     <tbody>
       <tr><td><b>Where reactions come from</b></td>
         <td class="old">31 hand-written rules applied to a catalogue</td>
-        <td><b>{t1_sources.get('pairs', 0):,} documented reactions</b> — Eawag-BBD,
-            EPA CTS/CHET, NORMAN S74, Eawag TP↔parent</td>
+        <td><b>{t1_sources.get('pairs', 0):,} documented reactions</b> — the full
+            enviPath package exports (Eawag BBD, Soil, Sludge), EPA CTS/CHET,
+            NORMAN S74, Eawag TP↔parent</td>
         <td class="dim">removes the circularity: the data is no longer produced by the
             thing being tested</td></tr>
       <tr><td><b>Confirmed reactions in training</b></td>
@@ -769,6 +772,22 @@ def render(corpus, mining, coverage, test, amb, base, scenarios, cases,
             the comparison is now made on parent recovery</td></tr>
     </tbody>
   </table>
+
+  <div class="caveat" style="background:#eef4fd;border-color:#cfe0f7">
+    <b>What the enviPath packages added, and what they did not.</b>
+    The original enviPath exports replaced the flat transformation CSV, taking the
+    corpus from 6,322 to {t1_sources.get('pairs', 0):,} confirmed reactions, scaffold
+    diversity from 692 to {t1_corp.get('unique_scaffolds', 0)}, and the retrieval
+    catalogue from 4,906 to {t1.get('catalogue_size', 0):,} compounds — with a citation
+    per reaction, multistep records excluded, and 846 pathway-root compounds that mark
+    what was actually applied or discharged. What they did <b>not</b> change is the
+    held-out template coverage: 51.9% before, 51.9% after, identical to the decimal.
+    The two runs use different holdouts (702 and 959 reactions), so the recovery
+    figures are not strictly comparable and no improvement is claimed from them.
+    enviPath's 290 curated rules were also wired in as a third candidate source and
+    measured: they reproduce ~22% of confirmed Eawag-BBD reactions and changed the
+    validation shortlist by nothing at all, so that branch ships off by default.
+  </div>
 
   <div class="caveat">
     <b>One correction found and fixed during this work, stated because it matters.</b>
@@ -999,15 +1018,20 @@ def render(corpus, mining, coverage, test, amb, base, scenarios, cases,
     <b>Stated plainly, because it will be asked.</b>
     Four things on this page are unflattering and are reported rather than hidden.
     <ul class="tight">
-      <li>On the <b>full</b> holdout the system reaches {pct(FULL.get('top5'))} top-5
-        against {pct(FP.get('top5'))} for plain fingerprint similarity and
-        {pct(CTRL.get('top5'))} for the no-model control. The real advantage is at the
-        sharp end — top-1 {pct(FULL.get('top1'))} against {pct(FP.get('top1'))} — and the
-        top-5 margin should not be oversold.</li>
+      <li>On the <b>full</b> holdout plain similarity is now <b>ahead at top-5</b>:
+        {pct(FP.get('top5'))} against the system's {pct(FULL.get('top5'))}, and further
+        ahead at top-10 ({pct(FP.get('top10'))} vs {pct(FULL.get('top10'))}). The
+        system's advantage is at the sharp end — top-1 {pct(FULL.get('top1'))} against
+        {pct(FP.get('top1'))} — which is what pays when the output is a list to order
+        standards against, but the full-set top-5 claim should not be made.</li>
       <li>The mined library covers {pct(t1_corpus.get('test_template_coverage'))} of
-        held-out chemistry. That ceiling, not the model, caps the full-set result.</li>
+        held-out chemistry, and tripling the biotic data with the full enviPath
+        packages left that figure unchanged. That ceiling, not the model, caps the
+        full-set result.</li>
+      <li>enviPath's 290 curated rules bought nothing measurable: the shortlist scores
+        identically with and without them on validation, so the branch ships off.</li>
       <li><b>Head A fails its own ablation</b> as a scoring term: removing it improves
-        full-set top-5 by 1.7 points. The proposal pre-registered that control.</li>
+        full-set top-5 by 3.0 points. The proposal pre-registered that control.</li>
       <li>Verification remains partly circular — a generated candidate is checked with
         the forward direction of the template that generated it, so it discriminates
         among <i>retrieved</i> candidates, not generated ones.</li>

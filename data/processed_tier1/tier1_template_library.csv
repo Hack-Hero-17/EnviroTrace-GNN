@@ -1,161 +1,208 @@
 template_id,reverse_template,forward_template,support,mechanism,mechanism_counts,radius,example_product,example_parent
-T0000,[OH]-[c:1]>>[cH:1],[cH:1]>>O-[c:1],135,metabolic,"{'microbial': 30, 'metabolic': 47, 'unspecified': 58}",0,Oc1cccc(Cl)c1O,Oc1ccccc1Cl
-T0001,[OH]-[CH2:1]>>[CH3:1],[CH3:1]>>O-[CH2:1],103,metabolic,"{'microbial': 21, 'metabolic': 37, 'unspecified': 45}",0,O=C(CO)c1ccccc1,CC(=O)c1ccccc1
-T0002,[OH:1]>>C-[O:1],[CH3]-[O:1]>>[OH:1],77,metabolic,"{'microbial': 4, 'metabolic': 38, 'unspecified': 31, 'hydrolytic': 4}",0,COC(=O)c1cccc(C(=O)O)c1,COC(=O)c1cccc(C(=O)OC)c1
-T0003,[O]=[S:1]>>[S:1],[S:1]>>O=[S:1],59,metabolic,"{'oxidative': 3, 'reductive': 1, 'microbial': 4, 'metabolic': 12, 'unspecified': 39}",0,CNC(=O)Oc1cc(C)c(S(C)=O)c(C)c1,CNC(=O)Oc1cc(C)c(SC)c(C)c1
-T0004,[OH]-[CH2]-[CH]1-[O]-[CH](-[O:1])-[CH](-[OH])-[CH](-[OH])-[CH]-1-[OH]>>[OH:1],[OH:1]>>O-C-C1-O-C(-[O:1])-C(-O)-C(-O)-C-1-O,58,metabolic,"{'metabolic': 57, 'unspecified': 1}",0,CC(=O)c1cc(O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)cc(C(F)(F)F)c1,CC(=O)c1cc(O)cc(C(F)(F)F)c1
-T0005,[OH]-[CH:1]>>[CH2:1],[CH2:1]>>O-[CH:1],54,metabolic,"{'microbial': 11, 'metabolic': 14, 'unspecified': 29}",0,C[C@H](O)c1ccccc1,CCc1ccccc1
-T0006,[OH]-[C:1]>>[CH:1],[CH:1]>>O-[C:1],49,microbial,"{'microbial': 23, 'metabolic': 4, 'unspecified': 19, 'oxidative': 3}",0,CC(C)(O)c1ccc(NC(N)=O)cc1,CC(C)c1ccc(NC(N)=O)cc1
-T0007,[OH]-[C:1]=[O:2]>>[CH2:1]-[OH:2],[CH2:1]-[OH:2]>>O-[C:1]=[O:2],45,metabolic,"{'metabolic': 24, 'unspecified': 19, 'microbial': 2}",0,COP(O)(=S)Oc1c(Cl)cc(C(=O)O)cc1Cl,COP(O)(=S)Oc1c(Cl)cc(CO)cc1Cl
-T0008,[cH:1]>>Cl-[c:1],[Cl]-[c:1]>>[cH:1],43,microbial,"{'microbial': 11, 'metabolic': 3, 'unspecified': 29}",0,O=C([O-])c1ccccc1,O=C([O-])c1ccccc1Cl
-T0009,[NH2:1]>>O=[N+:1]-[O-],[O]=[N+:1]-[O-]>>[NH2:1],40,microbial,"{'microbial': 12, 'unspecified': 27, 'reductive': 1}",0,Cc1c(N)cc(N)cc1[N+](=O)[O-],Cc1c([N+](=O)[O-])cc(N)cc1[N+](=O)[O-]
-T0010,[NH:1]>>C-[N:1],[CH3]-[N:1]>>[NH:1],38,metabolic,"{'metabolic': 10, 'unspecified': 24, 'microbial': 4}",0,CNC(=O)Nc1ccc(Cl)c(Cl)c1,CN(C)C(=O)Nc1ccc(Cl)c(Cl)c1
-T0011,[C:1]=[O:2]>>[CH:1]-[OH:2],[CH:1]-[OH:2]>>[C:1]=[O:2],30,microbial,"{'microbial': 21, 'unspecified': 4, 'metabolic': 4, 'reductive': 1}",0,CC(C(=O)[O-])c1cccc(C(=O)C(=O)[O-])c1,CC(C(=O)[O-])c1cccc(C(O)C(=O)[O-])c1
-T0012,[O]=[P:1]>>S=[P:1],[S]=[P:1]>>O=[P:1],29,microbial,"{'microbial': 3, 'metabolic': 2, 'unspecified': 24}",0,CCOP(=O)(OCC)Oc1ccc([N+](=O)[O-])cc1,CCOP(=S)(OCC)Oc1ccc([N+](=O)[O-])cc1
-T0013,[CH3]-[C](=[O])-[NH:1]>>[NH2:1],[NH2:1]>>C-C(=O)-[NH:1],26,metabolic,"{'metabolic': 11, 'unspecified': 13, 'microbial': 2}",0,CC(=O)Nc1cccc(Cl)c1,Nc1cccc(Cl)c1
-T0014,[O-]-[C:1]>>[CH:1],[CH:1]>>[O-]-[C:1],26,microbial,{'microbial': 26},0,CCN(CC)C(=O)c1cccc(C(=O)[O-])c1,CCN(CC)C(=O)c1cccc(C=O)c1
-T0015,[OH]-[c:1]>>Cl-[c:1],[Cl]-[c:1]>>O-[c:1],26,microbial,"{'microbial': 8, 'metabolic': 2, 'unspecified': 16}",0,Oc1cc(O)c(Cl)cc1O,Oc1cc(Cl)c(O)cc1Cl
-T0016,[NH2:1]>>C-[NH:1],[CH3]-[NH:1]>>[NH2:1],25,metabolic,"{'metabolic': 4, 'microbial': 4, 'unspecified': 17}",0,CC(C)c1ccc(NC(N)=O)cc1,CNC(=O)Nc1ccc(C(C)C)cc1
-T0017,[CH:1]=[O:2]>>[CH2:1]-[OH:2],[CH2:1]-[OH:2]>>[CH:1]=[O:2],23,microbial,"{'microbial': 20, 'unspecified': 3}",0,CCN(CC)C(=O)c1cccc(C=O)c1,CCN(CC)C(=O)c1cccc(CO)c1
-T0018,[O]=[C](-[OH])-[CH]1-[O]-[CH](-[O:1])-[CH](-[OH])-[CH](-[OH])-[CH]-1-[OH]>>[OH:1],[OH:1]>>O=C(-O)-C1-O-C(-[O:1])-C(-O)-C(-O)-C-1-O,22,metabolic,"{'metabolic': 20, 'unspecified': 2}",0,CC(C)OC(=O)Nc1ccc(O[C@@H]2O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]2O)c(Cl)c1,CC(C)OC(=O)Nc1ccc(O)c(Cl)c1
-T0019,[OH]-[C:1]>>Cl-[C:1],[Cl]-[C:1]>>O-[C:1],21,hydrolytic,"{'hydrolytic': 19, 'microbial': 2}",0,O=C(O)Sc1ccccc1,O=C(Cl)Sc1ccccc1
-T0020,[O]=[S](=[O])(-[OH])-[O:1]>>[OH:1],[OH:1]>>O=S(=O)(-O)-[O:1],20,metabolic,"{'metabolic': 14, 'unspecified': 6}",0,O=S(=O)(O)Oc1ccccc1Cl,Oc1ccccc1Cl
-T0021,[OH]-[C:1]>>N-[C:1],[NH2]-[C:1]>>O-[C:1],19,metabolic,"{'hydrolytic': 1, 'metabolic': 3, 'unspecified': 13, 'microbial': 2}",0,CC(C)NCC(O)COc1ccc(CC(=O)O)cc1,CC(C)NCC(O)COc1ccc(CC(N)=O)cc1
-T0022,[OH]-[CH2:1]>>Cl-[CH2:1],[Cl]-[CH2:1]>>O-[CH2:1],19,microbial,"{'microbial': 8, 'metabolic': 4, 'unspecified': 7}",0,CCc1cccc(CC)c1N(COC)C(=O)CO,CCc1cccc(CC)c1N(COC)C(=O)CCl
-T0023,[O:1]=[CH:2]>>[OH:1]-[CH2:2],[OH:1]-[CH2:2]>>[O:1]=[CH:2],18,microbial,"{'microbial': 14, 'unspecified': 3, 'oxidative': 1}",0,O=Cc1ccccc1,OCc1ccccc1
-T0024,[OH]-[C:2]=[O:1]>>[OH:1]-[CH2:2],[OH:1]-[CH2:2]>>O-[C:2]=[O:1],17,metabolic,"{'metabolic': 5, 'unspecified': 10, 'oxidative': 1, 'microbial': 1}",0,O=C(O)c1cc(Cl)c(O)c(Cl)c1,OCc1cc(Cl)c(O)c(Cl)c1
-T0025,[O]=[C:2]-[NH2:1]>>[N:1]#[C:2],[N:1]#[C:2]>>O=[C:2]-[NH2:1],17,hydrolytic,"{'hydrolytic': 8, 'microbial': 4, 'metabolic': 2, 'unspecified': 2, 'oxidative': 1}",0,NC(=O)c1ccccc1,N#Cc1ccccc1
-T0026,[O]=[C](-[OH])-[CH2]-[NH]-[C:1]>>O-[C:1],[OH]-[C:1]>>O=C(-O)-C-N-[C:1],16,metabolic,"{'metabolic': 7, 'unspecified': 9}",0,O=C(O)CNC(=O)CCCOc1ccc(Cl)cc1Cl,O=C(O)CCCOc1ccc(Cl)cc1Cl
-T0027,[CH3]-[C](-[CH3])(-[CH2]-[O]-[P](=[O])(-[OH])-[O]-[P](=[O])(-[OH])-[O]-[CH2]-[CH]1-[O]-[CH](-[n]2:[cH]:[n]:[c]3:[c](-[NH2]):[n]:[cH]:[n]:[c]:3:2)-[CH](-[OH])-[CH]-1-[O]-[P](=[O])(-[OH])-[OH])-[CH](-[OH])-[C](=[O])-[NH]-[CH2]-[CH2]-[C](=[O])-[NH]-[CH2]-[CH2]-[S]-[C:1]>>[O-]-[C:1],[O-]-[C:1]>>C-C(-C)(-C-O-P(=O)(-O)-O-P(=O)(-O)-O-C-C1-O-C(-n2:c:n:c3:c(-N):n:c:n:c:3:2)-C(-O)-C-1-O-P(=O)(-O)-O)-C(-O)-C(=O)-N-C-C-C(=O)-N-C-C-S-[C:1],15,microbial,{'microbial': 15},0,C=CC(=O)SCCNC(=O)CCNC(=O)[C@H](O)C(C)(C)COP(=O)(O)OP(=O)(O)OC[C@H]1O[C@@H](n2cnc3c(N)ncnc32)[C@H](O)[C@@H]1OP(=O)(O)O,C=CC(=O)[O-]
-T0028,[C:1](=[O:2])-[OH:3]>>C-[O:2]-[C:1]=[O:3],[CH3]-[O:2]-[C:1]=[O:3]>>[C:1](=[O:2])-[OH:3],14,hydrolytic,"{'hydrolytic': 3, 'metabolic': 3, 'unspecified': 7, 'microbial': 1}",0,CC(C)OC(=O)N[C@H](C(=O)NC(CC(=O)O)c1ccc(Cl)cc1)C(C)C,COC(=O)CC(NC(=O)[C@@H](NC(=O)OC(C)C)C(C)C)c1ccc(Cl)cc1
-T0029,[CH3]-[O:1]>>[OH:1],[OH:1]>>C-[O:1],14,metabolic,"{'metabolic': 1, 'unspecified': 12, 'microbial': 1}",0,COc1ccc(NC(=O)OC(C)C)cc1Cl,CC(C)OC(=O)Nc1ccc(O)c(Cl)c1
-T0030,[O]=[C:1]-[OH]>>[CH3:1],[CH3:1]>>O=[C:1]-O,14,metabolic,"{'unspecified': 7, 'microbial': 1, 'metabolic': 6}",0,CCC(CC)Nc1c([N+](=O)[O-])cc(C(=O)O)c(C)c1[N+](=O)[O-],CCC(CC)Nc1c([N+](=O)[O-])cc(C)c(C)c1[N+](=O)[O-]
-T0031,[CH:1]>>Cl-[C:1],[Cl]-[C:1]>>[CH:1],13,microbial,"{'oxidative': 1, 'microbial': 9, 'unspecified': 3}",0,O=C(O)C(F)(F)OC(F)(C(F)(F)F)C(F)(F)OC(F)(F)C(F)C(F)(F)F,O=C(O)C(F)(F)OC(F)(C(F)(F)F)C(F)(F)OC(F)(F)C(F)(Cl)C(F)(F)F
-T0032,[OH]-[C:1]>>F-[C:1],[F]-[C:1]>>O-[C:1],12,hydrolytic,"{'hydrolytic': 7, 'oxidative': 2, 'microbial': 3}",0,O=C(O)c1ccccc1,O=C(F)c1ccccc1
-T0033,[CH2:1]-[CH2:2]>>[CH:1]=[CH:2],[CH:1]=[CH:2]>>[CH2:1]-[CH2:2],10,microbial,"{'microbial': 8, 'metabolic': 2}",0,O=C([O-])CCC(=O)CC(=O)[O-],O=C([O-])/C=C\C(=O)CC(=O)[O-]
-T0034,[CH:1]=[C:2]>>F-[C:2]-[CH2:1],[F]-[C:2]-[CH2:1]>>[CH:1]=[C:2],10,microbial,"{'microbial': 7, 'unspecified': 3}",0,O=CC=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,O=CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
-T0035,[O-]-[N+:1]>>[N:1],[N:1]>>[O-]-[N+:1],10,oxidative,"{'oxidative': 3, 'microbial': 2, 'metabolic': 1, 'unspecified': 4}",0,C#CC[N+](C)([O-])Cc1ccccc1,C#CCN(C)Cc1ccccc1
-T0036,[c:1]-[NH2:2]>>C-C-[NH:2]-[c:1],[CH3]-[CH2]-[NH:2]-[c:1]>>[c:1]-[NH2:2],10,microbial,"{'microbial': 5, 'unspecified': 5}",1,CC(C)(C)Nc1nc(N)nc(Cl)n1,CCNc1nc(Cl)nc(NC(C)(C)C)n1
-T0037,[NH2:1]>>C-C(-C)-[NH:1],[CH3]-[CH](-[CH3])-[NH:1]>>[NH2:1],9,microbial,"{'unspecified': 6, 'microbial': 3}",0,CCOP(N)(=O)Oc1ccc(SC)c(C)c1,CCOP(=O)(NC(C)C)Oc1ccc(SC)c(C)c1
-T0038,[O-]-[C:1]>>N-[C:1],[NH2]-[C:1]>>[O-]-[C:1],9,microbial,{'microbial': 9},0,O=C([O-])c1ccccc1,NC(=O)c1ccccc1
-T0039,[CH3]-[S:1]>>[SH:1],[SH:1]>>C-[S:1],8,metabolic,"{'unspecified': 7, 'metabolic': 1}",0,CSCc1ccc(Cl)cc1,SCc1ccc(Cl)cc1
-T0040,[NH2:1]>>N-C(=O)-[NH:1],[NH2]-[C](=[O])-[NH:1]>>[NH2:1],8,metabolic,"{'microbial': 2, 'metabolic': 3, 'unspecified': 3}",0,CC(C)c1ccc(N)cc1,CC(C)c1ccc(NC(N)=O)cc1
-T0041,[OH:1]-[CH2:2]>>[O:1]=[CH:2],[O:1]=[CH:2]>>[OH:1]-[CH2:2],8,metabolic,"{'metabolic': 3, 'unspecified': 5}",0,OCc1ccccc1Cl,O=Cc1ccccc1Cl
-T0042,[OH:1]>>C-C-[O:1],[CH3]-[CH2]-[O:1]>>[OH:1],8,microbial,"{'microbial': 1, 'unspecified': 6, 'hydrolytic': 1}",0,CCOC(=O)CCC(=O)O,CCOC(=O)CCC(=O)OCC
-T0043,[OH]-[c:1]:[c:2]-[OH]>>[cH:1]:[cH:2],[cH:1]:[cH:2]>>O-[c:1]:[c:2]-O,8,microbial,"{'microbial': 7, 'metabolic': 1}",0,Cc1ccc(O)c(O)c1C,Cc1ccccc1C
-T0044,[O]=[C:1]-[NH2:2]>>[C:1]#[N:2],[C:1]#[N:2]>>O=[C:1]-[NH2:2],8,metabolic,"{'metabolic': 4, 'hydrolytic': 1, 'microbial': 1, 'unspecified': 2}",0,N#Cc1c(Cl)c(Cl)c(Cl)c(C(N)=O)c1Cl,N#Cc1c(Cl)c(Cl)c(Cl)c(C#N)c1Cl
-T0045,[O]=[CH:1]>>[CH3:1],[CH3:1]>>O=[CH:1],8,microbial,"{'microbial': 2, 'unspecified': 6}",0,O=Cc1ccc(O)cc1,Cc1ccc(O)cc1
-T0046,[cH:1]>>Br-[c:1],[Br]-[c:1]>>[cH:1],8,microbial,"{'unspecified': 4, 'microbial': 4}",0,N#Cc1ccc(O)c(Br)c1,N#Cc1cc(Br)c(O)c(Br)c1
-T0047,[CH2:1]>>Cl-[CH:1],[Cl]-[CH:1]>>[CH2:1],7,microbial,"{'microbial': 4, 'unspecified': 3}",0,ClCCl,ClC(Cl)Cl
-T0048,[CH3:1]>>Cl-[CH2:1],[Cl]-[CH2:1]>>[CH3:1],7,metabolic,"{'microbial': 1, 'metabolic': 2, 'unspecified': 4}",0,CC(=O)N(c1ccccc1)C(C)C,CC(C)N(C(=O)CCl)c1ccccc1
-T0049,[CH:1]=[CH:2]>>[CH2:1]-[CH2:2],[CH2:1]-[CH2:2]>>[CH:1]=[CH:2],7,microbial,"{'microbial': 6, 'metabolic': 1}",0,O=C(O)/C=C/C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,O=C(O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
-T0050,[NH:1]>>O-C-[N:1],[OH]-[CH2]-[N:1]>>[NH:1],7,metabolic,"{'unspecified': 4, 'metabolic': 3}",0,CNC(=O)Nc1ccc(Cl)c(Cl)c1,CN(CO)C(=O)Nc1ccc(Cl)c(Cl)c1
-T0051,[OH]-[CH:1]-[CH2:2]>>[CH:1]=[CH:2],[CH:1]=[CH:2]>>O-[CH:1]-[CH2:2],7,microbial,{'microbial': 7},0,O=C([O-])C(=O)CC(O)CCl,O=C([O-])C(=O)C/C=C/Cl
-T0052,[O]=[S:1](=[O])-[OH]>>[SH:1],[SH:1]>>O=[S:1](=O)-O,7,metabolic,"{'metabolic': 3, 'unspecified': 4}",0,O=S(=O)(O)c1cc(C(F)(F)F)ccc1F,Fc1ccc(C(F)(F)F)cc1S
-T0053,[O]=[S:1]=[O]>>[S:1],[S:1]>>O=[S:1]=O,7,oxidative,"{'unspecified': 6, 'oxidative': 1}",0,CNC(=O)Oc1cc(C)c(S(C)(=O)=O)c(C)c1,CNC(=O)Oc1cc(C)c(SC)c(C)c1
-T0054,[CH:1]-[OH:2]>>[C:1]=[O:2],[C:1]=[O:2]>>[CH:1]-[OH:2],6,microbial,"{'unspecified': 1, 'reductive': 1, 'microbial': 2, 'metabolic': 2}",0,CC(O)c1ccc(Cl)cc1Cl,CC(=O)c1ccc(Cl)cc1Cl
-T0055,[NH2:1]-[c:2]>>N-C(=O)-[NH:1]-[c:2],[NH2]-[C](=[O])-[NH:1]-[c:2]>>[NH2:1]-[c:2],6,unspecified,{'unspecified': 6},1,Nc1ccc(C(=O)O)c(Cl)c1,NC(=O)Nc1ccc(C(=O)O)c(Cl)c1
-T0056,[NH:1]-[OH:2]>>[O-]-[N+:1]=[O:2],[O-]-[N+:1]=[O:2]>>[NH:1]-[OH:2],6,microbial,{'microbial': 6},0,Cc1c(NO)cc(N)cc1[N+](=O)[O-],Cc1c([N+](=O)[O-])cc(N)cc1[N+](=O)[O-]
-T0057,[NH:1]>>C-C-[N:1],[CH3]-[CH2]-[N:1]>>[NH:1],6,microbial,"{'microbial': 1, 'unspecified': 5}",0,CCNCC(=O)Nc1c(C)cccc1C,CCN(CC)CC(=O)Nc1c(C)cccc1C
-T0058,[OH:1]-[c:2]>>C-C(-C(=O)-O)-[O:1]-[c:2],[CH3]-[CH](-[C](=[O])-[OH])-[O:1]-[c:2]>>[OH:1]-[c:2],6,metabolic,"{'metabolic': 2, 'unspecified': 4}",1,Oc1ccc(Cl)cc1Cl,C[C@@H](Oc1ccc(Cl)cc1Cl)C(=O)O
-T0059,[OH:1]>>F-C(-F)(-F)-C(-F)(-F)-C(-F)(-F)-C(-F)(-F)-C(-F)(-F)-C(-F)(-F)-C(-F)(-F)-C(-F)(-F)-C-C-[O:1],[F]-[C](-[F])(-[F])-[C](-[F])(-[F])-[C](-[F])(-[F])-[C](-[F])(-[F])-[C](-[F])(-[F])-[C](-[F])(-[F])-[C](-[F])(-[F])-[C](-[F])(-[F])-[CH2]-[CH2]-[O:1]>>[OH:1],6,microbial,{'microbial': 6},0,Cc1ccc(NC(=O)OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc1NC(=O)O,Cc1ccc(NC(=O)OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc1NC(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
-T0060,[OH:1]>>O=[N+](-[O-])-[O:1],[O]=[N+](-[O-])-[O:1]>>[OH:1],6,microbial,{'microbial': 6},0,O=[N+]([O-])OCC(O)CO,O=[N+]([O-])OCC(CO)O[N+](=O)[O-]
-T0061,[OH]-[P:1]>>S-[P:1],[SH]-[P:1]>>O-[P:1],6,metabolic,"{'metabolic': 1, 'unspecified': 4, 'microbial': 1}",0,COP(=O)(O)Oc1c(Cl)cc(C)cc1Cl,COP(=O)(S)Oc1c(Cl)cc(C)cc1Cl
-T0062,[OH]-[c:1]>>N-[c:1],[NH2]-[c:1]>>O-[c:1],6,microbial,"{'microbial': 1, 'unspecified': 5}",0,Oc1ccc(O)c(O)c1,Nc1ccc(O)c(O)c1
-T0063,[O]=[CH]-[NH:1]>>[NH2:1],[NH2:1]>>O=C-[NH:1],6,metabolic,"{'metabolic': 1, 'unspecified': 5}",0,COC(=O)NS(=O)(=O)c1ccc(NC=O)cc1,COC(=O)NS(=O)(=O)c1ccc(N)cc1
-T0064,[O]=[C](-[OH])-[CH2]-[C](=[O])-[O:1]>>[OH:1],[OH:1]>>O=C(-O)-C-C(=O)-[O:1],6,metabolic,"{'unspecified': 1, 'metabolic': 5}",0,O=C(O)CC(=O)OC[C@H]1O[C@@H](Oc2ccc(C(F)(F)F)cc2Cl)[C@H](O)[C@@H](O)[C@@H]1O,OC[C@H]1O[C@@H](Oc2ccc(C(F)(F)F)cc2Cl)[C@H](O)[C@@H](O)[C@@H]1O
-T0065,[O]=[S](=[O])(-[O-])-[O:1]>>[OH:1],[OH:1]>>O=S(=O)(-[O-])-[O:1],6,microbial,"{'metabolic': 1, 'microbial': 5}",0,Nc1ccc(OS(=O)(=O)[O-])c(Cl)c1,Nc1ccc(O)c(Cl)c1
-T0066,[c:1]1:[cH:2]:[cH:3]:[c:4]:[c:5]:[c:6]:1>>[CH:1]1-[CH:2]=[CH:3]-[c:4]:[c:5]-[CH:6]-1,[CH:1]1-[CH:2]=[CH:3]-[c:4]:[c:5]-[CH:6]-1>>[c:1]1:[cH:2]:[cH:3]:[c:4]:[c:5]:[c:6]:1,6,microbial,{'microbial': 6},0,Oc1ccc2ccccc2c1O,O[C@@H]1c2ccccc2C=C[C@@H]1O
-T0067,[nH:1]>>C-[n:1],[CH3]-[n:1]>>[nH:1],6,metabolic,"{'unspecified': 4, 'metabolic': 2}",0,Cc1cc(=O)n(-c2ccccc2)[nH]1,Cc1cc(=O)n(-c2ccccc2)n1C
-T0068,[C:1]=[CH:2]>>[CH:1]-[CH2:2],[CH:1]-[CH2:2]>>[C:1]=[CH:2],5,microbial,{'microbial': 5},0,C/C(=C\C(C)(C)C)C(=O)SCCNC(=O)CCNC(=O)[C@H](O)C(C)(C)COP(=O)(O)OP(=O)(O)OC[C@H]1O[C@@H](n2cnc3c(N)ncnc32)[C@H](O)[C@@H]1OP(=O)(O)O,CC(CC(C)(C)C)C(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)(O)OP(=O)(O)OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)(O)O
-T0069,[CH:1]-[C:2](=[O:3])-[OH:4]>>C-C-[O:3]-[C:2](-[CH:1])=[O:4],[CH3]-[CH2]-[O:3]-[C:2](-[CH:1])=[O:4]>>[CH:1]-[C:2](=[O:3])-[OH:4],5,unspecified,{'unspecified': 5},1,CC(Oc1ccc(O)cc1)C(=O)O,CCOC(=O)C(C)Oc1ccc(O)cc1
-T0070,[CH:1]>>F-[C:1],[F]-[C:1]>>[CH:1],5,microbial,{'microbial': 5},0,O=C([O-])C(F)F,O=C([O-])C(F)(F)F
-T0071,[F]-[C:1]>>F-C(-F)(-F)-[C:1],[F]-[C](-[F])(-[F])-[C:1]>>F-[C:1],5,oxidative,"{'oxidative': 1, 'unspecified': 4}",0,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
-T0072,[N:1]>>[O-]-[N+:1],[O-]-[N+:1]>>[N:1],5,reductive,"{'reductive': 2, 'microbial': 2, 'unspecified': 1}",0,CCN(CC)CC(=O)Nc1c(C)cccc1C,CC[N+]([O-])(CC)CC(=O)Nc1c(C)cccc1C
-T0073,[NH2:1]-[c:2]>>C-C(=O)-[NH:1]-[c:2],[CH3]-[C](=[O])-[NH:1]-[c:2]>>[NH2:1]-[c:2],5,microbial,"{'microbial': 2, 'metabolic': 1, 'hydrolytic': 2}",1,Nc1ccc(O)cc1,CC(=O)Nc1ccc(O)cc1
-T0074,[NH2:1]>>O-C-[NH:1],[OH]-[CH2]-[NH:1]>>[NH2:1],5,metabolic,"{'metabolic': 3, 'unspecified': 2}",0,NC(=O)c1ccccc1C(=O)O,O=C(O)c1ccccc1C(=O)NCO
-T0075,[NH2:1]>>O-[NH:1],[OH]-[NH:1]>>[NH2:1],5,microbial,{'microbial': 5},0,Cc1c(N)cc(N)cc1N,Cc1c(N)cc(N)cc1NO
-T0076,[NH:1]>>O-C-C-[N:1],[OH]-[CH2]-[CH2]-[N:1]>>[NH:1],5,metabolic,"{'microbial': 2, 'metabolic': 3}",0,OCCNCCO,OCCN(CCO)CCO
-T0077,[O:1]=[C:2]-[OH:3]>>C-[O:1]-[C:2]=[O:3],[CH3]-[O:1]-[C:2]=[O:3]>>[O:1]=[C:2]-[OH:3],5,hydrolytic,"{'hydrolytic': 1, 'unspecified': 3, 'metabolic': 1}",0,O=C(O)c1cc(Cl)ccc1Cl,COC(=O)c1cc(Cl)ccc1Cl
-T0078,[OH]-[CH2]-[CH](-[OH])-[CH2:1]>>C1-O-C-1-[CH2:1],[CH2]1-[O]-[CH]-1-[CH2:1]>>O-C-C(-O)-[CH2:1],5,microbial,{'microbial': 5},0,OCC(O)CBr,BrCC1CO1
-T0079,[OH]-[CH2]-[CH]1-[O]-[CH](-[O]-[c:1])-[CH](-[OH])-[CH](-[OH])-[CH]-1-[OH]>>[cH:1],[cH:1]>>O-C-C1-O-C(-O-[c:1])-C(-O)-C(-O)-C-1-O,5,metabolic,{'metabolic': 5},0,OC[C@H]1O[C@@H](Oc2ccc(C(O)(Cn3cncn3)c3ccc(F)cc3)c(F)c2)[C@H](O)[C@@H](O)[C@@H]1O,OC(Cn1cncn1)(c1ccc(F)cc1)c1ccccc1F
-T0080,[OH]-[CH:1]>>N-[CH:1],[NH2]-[CH:1]>>O-[CH:1],5,metabolic,"{'metabolic': 4, 'unspecified': 1}",0,CCc1cccc(C)c1N(C(=O)CSCC(O)C(=O)O)C(C)COC,CCc1cccc(C)c1N(C(=O)CSCC(N)C(=O)O)C(C)COC
-T0081,[OH]-[CH:2]-[CH2:1]>>[CH:1]=[CH:2],[CH:1]=[CH:2]>>O-[CH:2]-[CH2:1],5,microbial,{'microbial': 5},0,O=C([O-])CCCCCC(O)/C=C(/[O-])C(=O)O,O=C([O-])CCCC/C=C/C=C(/[O-])C(=O)O
-T0082,[O]=[C:1]-[OH]>>Cl-[CH2:1],[Cl]-[CH2:1]>>O=[C:1]-O,5,microbial,"{'microbial': 3, 'metabolic': 2}",0,CCc1cccc(C)c1N(C(=O)C(=O)O)C(C)COC,CCc1cccc(C)c1N(C(=O)CCl)C(C)COC
-T0083,[O]=[C:1]>>N-[CH:1],[NH2]-[CH:1]>>O=[C:1],5,microbial,"{'microbial': 1, 'unspecified': 3, 'metabolic': 1}",0,O=C(O)C(=O)Cc1ccc(O)cc1,N[C@@H](Cc1ccc(O)cc1)C(=O)O
-T0084,[O]=[CH:1]>>N-[CH2:1],[NH2]-[CH2:1]>>O=[CH:1],5,microbial,"{'microbial': 4, 'unspecified': 1}",0,O=CCc1ccc(O)c([N+](=O)[O-])c1,NCCc1ccc(O)c([N+](=O)[O-])c1
-T0085,[CH2:1]-[C:2](=[O:3])-[OH:4]>>C-C-[O:3]-[C:2](-[CH2:1])=[O:4],[CH3]-[CH2]-[O:3]-[C:2](-[CH2:1])=[O:4]>>[CH2:1]-[C:2](=[O:3])-[OH:4],4,unspecified,{'unspecified': 4},1,CCOC(=O)C(CC(=O)O)SP(=S)(OC)OC,CCOC(=O)CC(SP(=S)(OC)OC)C(=O)OCC
-T0086,[CH3]-[C](-[CH3])(-[CH2]-[O]-[P](=[O])(-[OH])-[O]-[P](=[O])(-[OH])-[O]-[CH2]-[CH]1-[O]-[CH](-[n]2:[cH]:[n]:[c]3:[c](-[NH2]):[n]:[cH]:[n]:[c]:3:2)-[CH](-[OH])-[CH]-1-[O]-[P](=[O])(-[OH])-[OH])-[CH](-[OH])-[C](=[O])-[NH]-[CH2]-[CH2]-[C](=[O])-[NH]-[CH2]-[CH2]-[S]-[C:1]>>O-[C:1],[OH]-[C:1]>>C-C(-C)(-C-O-P(=O)(-O)-O-P(=O)(-O)-O-C-C1-O-C(-n2:c:n:c3:c(-N):n:c:n:c:3:2)-C(-O)-C-1-O-P(=O)(-O)-O)-C(-O)-C(=O)-N-C-C-C(=O)-N-C-C-S-[C:1],4,microbial,{'microbial': 4},0,CCCCCCCCCCCC(=O)SCCNC(=O)CCNC(=O)[C@H](O)C(C)(C)COP(=O)(O)OP(=O)(O)OC[C@H]1O[C@@H](n2cnc3c(N)ncnc32)[C@H](O)[C@@H]1OP(=O)(O)O,CCCCCCCCCCCC(=O)O
-T0087,[CH3]-[O:1]-[C:2]=[O:3]>>[O:1]=[C:2]-[OH:3],[O:1]=[C:2]-[OH:3]>>C-[O:1]-[C:2]=[O:3],4,metabolic,"{'unspecified': 2, 'metabolic': 2}",0,COC(=O)COc1ccc(Cl)cc1C,Cc1cc(Cl)ccc1OCC(=O)O
-T0088,[NH2:1]>>C-O-c1:c:c(-O-C):n:c(-N-C(=O)-[NH:1]):n:1,[CH3]-[O]-[c]1:[cH]:[c](-[O]-[CH3]):[n]:[c](-[NH]-[C](=[O])-[NH:1]):[n]:1>>[NH2:1],4,hydrolytic,"{'hydrolytic': 2, 'unspecified': 2}",0,COC(=O)c1ccccc1CS(N)(=O)=O,COC(=O)c1ccccc1CS(=O)(=O)NC(=O)Nc1nc(OC)cc(OC)n1
-T0089,[NH2:1]>>C-[N:1]-C,[CH3]-[N:1]-[CH3]>>[NH2:1],4,microbial,"{'microbial': 3, 'unspecified': 1}",0,CC(C)c1ccc(NC(N)=O)cc1,CC(C)c1ccc(NC(=O)N(C)C)cc1
-T0090,[NH2:1]>>O=C(-c1:c(-F):c:c:c:c:1-F)-[NH:1],[O]=[C](-[c]1:[c](-[F]):[cH]:[cH]:[cH]:[c]:1-[F])-[NH:1]>>[NH2:1],4,hydrolytic,{'hydrolytic': 4},0,NC(=O)Nc1cc(Cl)c(OC(F)(F)C(F)C(F)(F)F)cc1Cl,O=C(NC(=O)c1c(F)cccc1F)Nc1cc(Cl)c(OC(F)(F)C(F)C(F)(F)F)cc1Cl
-T0091,[NH:1]>>C-C-C-[N:1],[CH3]-[CH2]-[CH2]-[N:1]>>[NH:1],4,unspecified,{'unspecified': 4},0,CCCNc1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],CCCN(CCC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-]
-T0092,[NH:1]>>C-O-C-[N:1],[CH3]-[O]-[CH2]-[N:1]>>[NH:1],4,microbial,"{'microbial': 2, 'unspecified': 2}",0,CCc1cccc(CC)c1NC(=O)CCl,CCc1cccc(CC)c1N(COC)C(=O)CCl
-T0093,[NH:1]>>O=C-[N:1],[O]=[CH]-[N:1]>>[NH:1],4,unspecified,{'unspecified': 4},0,CNC(=O)Nc1ccc(Cl)c(Cl)c1,CN(C=O)C(=O)Nc1ccc(Cl)c(Cl)c1
-T0094,[OH:1]-[CH2:2]>>O=P(-O)(-O)-[O:1]-[CH2:2],[O]=[P](-[OH])(-[OH])-[O:1]-[CH2:2]>>[OH:1]-[CH2:2],4,microbial,{'microbial': 4},1,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,O=P(O)(O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
-T0095,[OH:1]>>C-C(-C)-O-C(=O)-c1:c:c:c:c:c:1-[O:1],[CH3]-[CH](-[CH3])-[O]-[C](=[O])-[c]1:[cH]:[cH]:[cH]:[cH]:[c]:1-[O:1]>>[OH:1],4,unspecified,{'unspecified': 4},0,CCOP(O)(=S)NC(C)C,CCOP(=S)(NC(C)C)Oc1ccccc1C(=O)OC(C)C
-T0096,[OH:1]>>Cl-c1:c:c:c(-[O:1]):c(-Cl):c:1,[Cl]-[c]1:[cH]:[cH]:[c](-[O:1]):[c](-[Cl]):[cH]:1>>[OH:1],4,microbial,"{'microbial': 2, 'unspecified': 2}",0,CC(=O)Nc1ccc(O)cc1,CC(=O)Nc1ccc(Oc2ccc(Cl)cc2Cl)cc1
-T0097,[OH]-[C:1]>>O=C(-O)-C-N-[C:1],[O]=[C](-[OH])-[CH2]-[NH]-[C:1]>>O-[C:1],4,metabolic,"{'metabolic': 2, 'hydrolytic': 2}",0,CCc1cccc(C)c1N(C(=O)CSC[C@H](N)C(=O)O)[C@@H](C)COC,CCc1cccc(C)c1N(C(=O)CSC[C@H](N)C(=O)NCC(=O)O)[C@@H](C)COC
-T0098,[OH]-[C:2](=[O:1])-[c:3]>>O=C(-O)-[C:2](=[O:1])-[c:3],[O]=[C](-[OH])-[C:2](=[O:1])-[c:3]>>O-[C:2](=[O:1])-[c:3],4,metabolic,"{'metabolic': 3, 'unspecified': 1}",1,O=C(O)c1ccccc1CO,O=C(O)C(=O)c1ccccc1CO
-T0099,[OH]-[CH2:1]>>Br-[CH2:1],[Br]-[CH2:1]>>O-[CH2:1],4,microbial,{'microbial': 4},0,C=CCO,C=CCBr
-T0100,[OH]-[CH2:1]>>I-[CH2:1],[I]-[CH2:1]>>O-[CH2:1],4,microbial,{'microbial': 4},0,C=CCO,C=CCI
-T0101,[O]=[C:1]-[O-]>>N#[C:1],[N]#[C:1]>>O=[C:1]-[O-],4,microbial,{'microbial': 4},0,O=C([O-])c1ccccc1,N#Cc1ccccc1
-T0102,[O]=[C:1]-[OH]>>Cl-[C:1](-Cl)-Cl,[Cl]-[C:1](-[Cl])-[Cl]>>O=[C:1]-O,4,unspecified,{'unspecified': 4},0,O=C(O)C(=O)O,O=C(O)C(Cl)(Cl)Cl
-T0103,[O]=[C:1]-[OH]>>F-[C:1](-F)-F,[F]-[C:1](-[F])-[F]>>O=[C:1]-O,4,metabolic,"{'metabolic': 3, 'unspecified': 1}",0,CC(C)[C@@H](Nc1ccc(C(=O)O)cc1Cl)C(=O)O,CC(C)[C@H](Nc1ccc(C(F)(F)F)cc1Cl)C(=O)O
-T0104,[O]=[C:1]-[OH]>>N#[C:1],[N]#[C:1]>>O=[C:1]-O,4,metabolic,"{'oxidative': 1, 'metabolic': 2, 'unspecified': 1}",0,O=C(O)c1cc(Br)c(O)c(Br)c1,N#Cc1cc(Br)c(O)c(Br)c1
-T0105,[O]=[S](=[O])(-[OH])-[CH2:1]>>Cl-[CH2:1],[Cl]-[CH2:1]>>O=S(=O)(-O)-[CH2:1],4,microbial,"{'microbial': 3, 'unspecified': 1}",0,CCc1cccc(C)c1N(C(=O)CS(=O)(=O)O)C(C)COC,CCc1cccc(C)c1N(C(=O)CCl)C(C)COC
-T0106,[P:1](=[O:2])-[SH:3]>>C-[O:2]-[P:1]=[S:3],[CH3]-[O:2]-[P:1]=[S:3]>>[P:1](=[O:2])-[SH:3],4,hydrolytic,"{'hydrolytic': 1, 'unspecified': 3}",0,COP(=O)(S)Oc1c(Cl)cc(C)cc1Cl,COP(=S)(OC)Oc1c(Cl)cc(C)cc1Cl
-T0107,[c:1]1:[cH:2]:[cH:3]:[cH:4]:[c:5]:[c:6]:1>>[C:1]1=[CH:2]-[CH:3]=[CH:4]-[CH:5]-[CH:6]-1,[C:1]1=[CH:2]-[CH:3]=[CH:4]-[CH:5]-[CH:6]-1>>[c:1]1:[cH:2]:[cH:3]:[cH:4]:[c:5]:[c:6]:1,4,microbial,{'microbial': 4},0,O=C([O-])CCc1cccc(O)c1O,O=C([O-])CCC1=CC=C[C@@H](O)[C@H]1O
-T0108,[cH:1]>>O-[c:1],[OH]-[c:1]>>[cH:1],4,metabolic,"{'unspecified': 1, 'metabolic': 3}",0,O=C(O)COc1ccccc1,O=C(O)COc1ccc(O)cc1
-T0109,[cH:1]>>O=[N+](-[O-])-[c:1],[O]=[N+](-[O-])-[c:1]>>[cH:1],4,unspecified,{'unspecified': 4},0,CCCN(CCC)c1ccc(C(F)(F)F)cc1[N+](=O)[O-],CCCN(CCC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-]
-T0110,[CH2:1]=[C:2]>>O-[C:2]-[CH3:1],[OH]-[C:2]-[CH3:1]>>[CH2:1]=[C:2],3,microbial,"{'microbial': 2, 'unspecified': 1}",0,C=C(C)c1ccc(O)cc1,CC(C)(O)c1ccc(O)cc1
-T0111,[CH2:1]=[CH:2]>>[CH3:1]-[CH2:2],[CH3:1]-[CH2:2]>>[CH2:1]=[CH:2],3,microbial,"{'microbial': 2, 'unspecified': 1}",0,C=Cc1cccc(CC)c1N=C,C=Nc1c(CC)cccc1CC
-T0112,[CH2:1]>>O=C(-[O-])-[CH:1],[O]=[C](-[O-])-[CH:1]>>[CH2:1],3,microbial,{'microbial': 3},0,O=C([O-])CC/C=C\C(=O)C(=O)[O-],O=C([O-])CC(/C=C\C(=O)C(=O)[O-])C(=O)[O-]
-T0113,[CH3:1]-[C:2]>>C-C(=O)-[CH2:1]-[C:2],[CH3]-[C](=[O])-[CH2:1]-[C:2]>>[CH3:1]-[C:2],3,microbial,{'microbial': 3},1,CC(=O)C(=O)[O-],CC(=O)CC(=O)C(=O)[O-]
-T0114,[CH3:1]-[NH:2]-[C:3]>>C-O-[N:2](-[CH3:1])-[C:3],[CH3]-[O]-[N:2](-[CH3:1])-[C:3]>>[CH3:1]-[NH:2]-[C:3],3,unspecified,{'unspecified': 3},1,CNC(=O)Nc1ccc(Br)c(Cl)c1,CON(C)C(=O)Nc1ccc(Br)c(Cl)c1
-T0115,[CH3]-[CH2]-[S:1]>>[SH:1],[SH:1]>>C-C-[S:1],3,unspecified,{'unspecified': 3},0,CCOP(=O)(OCC)SCC,CCOP(=O)(S)OCC
-T0116,[CH:1]>>C-[C:1],[CH3]-[C:1]>>[CH:1],3,metabolic,"{'microbial': 1, 'metabolic': 2}",0,O=Cc1ccc(Cl)cc1,CC(=O)c1ccc(Cl)cc1
-T0117,[CH:1]>>O=C(-[O-])-[C:1],[O]=[C](-[O-])-[C:1]>>[CH:1],3,microbial,{'microbial': 3},0,CC(C)C(=O)[O-],CC(C)(C(=O)[O-])C(=O)[O-]
-T0118,[NH2:1]-[C:2]>>C-O-[NH:1]-[C:2],[CH3]-[O]-[NH:1]-[C:2]>>[NH2:1]-[C:2],3,unspecified,{'unspecified': 3},1,NC(=O)Nc1ccc(Cl)c(Cl)c1,CONC(=O)Nc1ccc(Cl)c(Cl)c1
-T0119,[NH2:1]-[C:2]>>O=C-[NH:1]-[C:2],[O]=[CH]-[NH:1]-[C:2]>>[NH2:1]-[C:2],3,microbial,"{'unspecified': 2, 'microbial': 1}",1,NC(=O)Nc1ccc(Cl)c(Cl)c1,O=CNC(=O)Nc1ccc(Cl)c(Cl)c1
-T0120,[NH2:1]>>O-C-C-[NH:1],[OH]-[CH2]-[CH2]-[NH:1]>>[NH2:1],3,microbial,"{'microbial': 2, 'metabolic': 1}",0,NCCO,OCCNCCO
-T0121,[NH2:1]>>O=C-[NH:1],[O]=[CH]-[NH:1]>>[NH2:1],3,microbial,"{'unspecified': 2, 'microbial': 1}",0,CNC(=O)Oc1cccc(N)c1,CNC(=O)Oc1cccc(NC=O)c1
-T0122,[NH2:1]>>c1:c:c:c(-[NH:1]):c:c:1,[cH]1:[cH]:[cH]:[c](-[NH:1]):[cH]:[cH]:1>>[NH2:1],3,metabolic,"{'metabolic': 2, 'unspecified': 1}",0,Cc1cc(CO)nc(N)n1,Cc1cc(CO)nc(Nc2ccccc2)n1
-T0123,[NH2]-[CH](-[CH2]-[CH2]-[C](=[O])-[NH]-[CH](-[CH2]-[S]-[C:1])-[C](=[O])-[NH]-[CH2]-[C](=[O])-[OH])-[C](=[O])-[OH]>>F-[C:1],[F]-[C:1]>>N-C(-C-C-C(=O)-N-C(-C-S-[C:1])-C(=O)-N-C-C(=O)-O)-C(=O)-O,3,metabolic,{'metabolic': 3},0,NC(CCC(=O)NC(CS/C(=C\C(=O)O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)C(=O)NCC(=O)O)C(=O)O,O=C(O)C=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
-T0124,[NH2]-[CH](-[CH2]-[CH2]-[C](=[O])-[NH]-[CH](-[CH2]-[S]-[CH2:1])-[C](=[O])-[NH]-[CH2]-[C](=[O])-[OH])-[C](=[O])-[OH]>>Cl-[CH2:1],[Cl]-[CH2:1]>>N-C(-C-C-C(=O)-N-C(-C-S-[CH2:1])-C(=O)-N-C-C(=O)-O)-C(=O)-O,3,metabolic,{'metabolic': 3},0,CCc1cccc(C)c1N(C(=O)CSCC(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O)C(C)COC,CCc1cccc(C)c1N(C(=O)CCl)C(C)COC
-T0125,[NH:1]>>C-O-C-C(-C)-[N:1],[CH3]-[O]-[CH2]-[CH](-[CH3])-[N:1]>>[NH:1],3,metabolic,"{'metabolic': 1, 'unspecified': 2}",0,CCc1cccc(C)c1NC(=O)CS(=O)(=O)O,CCc1cccc(C)c1N(C(=O)CS(=O)(=O)O)C(C)COC
-T0126,[NH:1]>>N-C(=O)-[N:1],[NH2]-[C](=[O])-[N:1]>>[NH:1],3,metabolic,"{'unspecified': 2, 'metabolic': 1}",0,COc1cc(OC)nc(Nc2ncccc2C(F)(F)F)n1,COc1cc(OC)nc(N(C(N)=O)c2ncccc2C(F)(F)F)n1
-T0127,[O-]-[C:1]>>C-C(-C)(-C-O-P(=O)(-O)-O-P(=O)(-O)-O-C-C1-O-C(-n2:c:n:c3:c(-N):n:c:n:c:3:2)-C(-O)-C-1-O-P(=O)(-O)-O)-C(-O)-C(=O)-N-C-C-C(=O)-N-C-C-S-[C:1],[CH3]-[C](-[CH3])(-[CH2]-[O]-[P](=[O])(-[OH])-[O]-[P](=[O])(-[OH])-[O]-[CH2]-[CH]1-[O]-[CH](-[n]2:[cH]:[n]:[c]3:[c](-[NH2]):[n]:[cH]:[n]:[c]:3:2)-[CH](-[OH])-[CH]-1-[O]-[P](=[O])(-[OH])-[OH])-[CH](-[OH])-[C](=[O])-[NH]-[CH2]-[CH2]-[C](=[O])-[NH]-[CH2]-[CH2]-[S]-[C:1]>>[O-]-[C:1],3,microbial,{'microbial': 3},0,CCCC(=O)[O-],CCCC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)(O)OP(=O)(O)OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)(O)O
-T0128,[O:1]=[C:2]>>F-[C:2]-[OH:1],[F]-[C:2]-[OH:1]>>[O:1]=[C:2],3,microbial,"{'microbial': 1, 'unspecified': 2}",0,O=C(F)C(F)C(F)(F)F,OC(F)(F)C(F)C(F)(F)F
-T0129,[O:1]=[C:2]>>[OH:1]-[CH:2],[OH:1]-[CH:2]>>[O:1]=[C:2],3,microbial,{'microbial': 3},0,O=C1Cc2cccc3cccc1c23,OC1Cc2cccc3cccc1c23
-T0130,[OH:1]>>C-C(-C(=O)-O)-[O:1],[CH3]-[CH](-[C](=[O])-[OH])-[O:1]>>[OH:1],3,metabolic,"{'unspecified': 2, 'metabolic': 1}",0,Cc1cc(Cl)ccc1O,Cc1cc(Cl)ccc1OC(C)C(=O)O
-T0131,[OH:1]>>C-C(-C)-[O:1],[CH3]-[CH](-[CH3])-[O:1]>>[OH:1],3,hydrolytic,"{'hydrolytic': 1, 'unspecified': 1, 'metabolic': 1}",0,CC(C)OP(=O)(O)SCc1ccccc1,CC(C)OP(=O)(OC(C)C)SCc1ccccc1
-T0132,[OH:1]>>C-N-C(=O)-[O:1],[CH3]-[NH]-[C](=[O])-[O:1]>>[OH:1],3,hydrolytic,"{'hydrolytic': 1, 'unspecified': 2}",0,CCSCc1ccccc1O,CCSCc1ccccc1OC(=O)NC
-T0133,[OH:1]>>C/C(=N\[O:1])-c1:c:c:c:c(-C(-F)(-F)-F):c:1,[CH3]/[C](=[N]\[O:1])-[c]1:[cH]:[cH]:[cH]:[c](-[C](-[F])(-[F])-[F]):[cH]:1>>[OH:1],3,metabolic,{'metabolic': 3},0,CO/N=C(\C(=O)O)c1ccccc1CO,CO/N=C(/C(=O)O)c1ccccc1CO/N=C(\C)c1cccc(C(F)(F)F)c1
-T0134,[OH:1]>>N#C-C(-c1:c:c:c:c(-O-c2:c:c:c:c:c:2):c:1)-[O:1],[N]#[C]-[CH](-[c]1:[cH]:[cH]:[cH]:[c](-[O]-[c]2:[cH]:[cH]:[cH]:[cH]:[cH]:2):[cH]:1)-[O:1]>>[OH:1],3,metabolic,{'metabolic': 3},0,CC(C)[C@H](Nc1ccc(C(F)(F)F)cc1Cl)C(=O)O,CC(C)[C@@H](Nc1ccc(C(F)(F)F)cc1Cl)C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1
-T0135,[OH]-[C:2](=[O:1])-[CH2:3]>>O=C(-O)-[CH:2](-[OH:1])-[CH2:3],[O]=[C](-[OH])-[CH:2](-[OH:1])-[CH2:3]>>O-[C:2](=[O:1])-[CH2:3],3,metabolic,"{'microbial': 1, 'metabolic': 2}",1,O=C(O)CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,O=C(O)C(O)CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
-T0136,[OH]-[C:2](=[O:1])-[c:3]>>O=C(-O)-[CH:2](-[OH:1])-[c:3],[O]=[C](-[OH])-[CH:2](-[OH:1])-[c:3]>>O-[C:2](=[O:1])-[c:3],3,metabolic,"{'metabolic': 2, 'unspecified': 1}",1,O=C(O)c1ccccc1O,O=C(O)C(O)c1ccccc1O
-T0137,[OH]-[C:2]=[O:1]>>C-[CH:2]-[OH:1],[CH3]-[CH:2]-[OH:1]>>O-[C:2]=[O:1],3,microbial,{'microbial': 3},0,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,CC(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
-T0138,[OH]-[CH2]-[CH]1-[O]-[CH](-[O:2]-[CH:1])-[CH](-[OH])-[CH](-[OH])-[CH]-1-[OH]>>[C:1]=[O:2],[C:1]=[O:2]>>O-C-C1-O-C(-[O:2]-[CH:1])-C(-O)-C(-O)-C-1-O,3,metabolic,{'metabolic': 3},0,CC1(C)CONC1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,CC1(C)CONC1=O
-T0139,[OH]-[CH2]-[CH]1-[O]-[CH](-[S]-[c:1])-[CH](-[OH])-[CH](-[OH])-[CH]-1-[OH]>>O-[c:1],[OH]-[c:1]>>O-C-C1-O-C(-S-[c:1])-C(-O)-C(-O)-C-1-O,3,metabolic,{'metabolic': 3},0,CO/N=C(\C1=NOCCO1)c1ccccc1Oc1ncnc(S[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)c1F,CO/N=C(/C1=NOCCO1)c1ccccc1Oc1ncnc(O)c1F
-T0140,[OH]-[CH:1]>>Br-[CH:1],[Br]-[CH:1]>>O-[CH:1],3,microbial,{'microbial': 3},0,CC(C)O,CC(C)Br
-T0141,[OH]-[CH:1]>>Cl-[CH:1],[Cl]-[CH:1]>>O-[CH:1],3,microbial,"{'hydrolytic': 1, 'microbial': 2}",0,O=CO,O=CCl
-T0142,[OH]-[P:1]>>N-[P:1],[NH2]-[P:1]>>O-[P:1],3,unspecified,{'unspecified': 3},0,CCOP(=O)(O)Oc1ccccc1C(=O)OC(C)C,CCOP(N)(=O)Oc1ccccc1C(=O)OC(C)C
-T0143,[OH]-[S:1]>>F-[S:1],[F]-[S:1]>>O-[S:1],3,microbial,{'microbial': 3},0,CC(=O)Nc1ccccc1S(=O)(=O)O,CC(=O)Nc1ccccc1S(=O)(=O)F
-T0144,[OH]-[c:1]:[c:2]-[Cl]>>Cl-[c:1]:[cH:2],[Cl]-[c:1]:[cH:2]>>O-[c:1]:[c:2]-Cl,3,metabolic,"{'metabolic': 1, 'unspecified': 2}",0,O=C(O)CCCOc1ccc(O)c(Cl)c1Cl,O=C(O)CCCOc1ccc(Cl)cc1Cl
-T0145,[OH]-[c:1]>>O=C(-[O-])-[c:1],[O]=[C](-[O-])-[c:1]>>O-[c:1],3,microbial,{'microbial': 3},0,Nc1ccc(O)cc1,Nc1ccc(C(=O)[O-])cc1
-T0146,[OH]-[c:2]:[c:1]-[Cl]>>Cl-[c:2]:[cH:1],[Cl]-[c:2]:[cH:1]>>O-[c:2]:[c:1]-Cl,3,metabolic,{'metabolic': 3},0,O=C(O)CCCOc1cc(Cl)c(O)cc1Cl,O=C(O)CCCOc1ccc(Cl)cc1Cl
-T0147,[O]=[C:1](-[OH])-[C:2]>>O=S(=O)(-O)-[C:1](-F)(-F)-[C:2],[O]=[S](=[O])(-[OH])-[C:1](-[F])(-[F])-[C:2]>>O=[C:1](-O)-[C:2],3,oxidative,"{'oxidative': 1, 'unspecified': 2}",1,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
-T0148,[O]=[C:1]-[OH]>>N-[CH2:1],[NH2]-[CH2:1]>>O=[C:1]-O,3,unspecified,{'unspecified': 3},0,O=C(O)C(O)c1ccc(O)c(O)c1,NCC(O)c1ccc(O)c(O)c1
-T0149,[O]=[C:1]>>[CH2:1],[CH2:1]>>O=[C:1],3,metabolic,"{'unspecified': 1, 'metabolic': 2}",0,CC(=O)Nc1nc(Cl)nc(NC(C)C)n1,CCNc1nc(Cl)nc(NC(C)C)n1
-T0150,[O]=[C](-[OH])-[CH2]-[C](=[O])-[O]-[CH2]-[CH]1-[O]-[CH](-[O:1])-[CH](-[OH])-[CH](-[OH])-[CH]-1-[OH]>>[OH:1],[OH:1]>>O=C(-O)-C-C(=O)-O-C-C1-O-C(-[O:1])-C(-O)-C(-O)-C-1-O,3,metabolic,{'metabolic': 3},0,Cc1cc(Cl)c(O[C@@H]2O[C@H](COC(=O)CC(=O)O)[C@@H](O)[C@H](O)[C@H]2O)c(Cl)c1,Cc1cc(Cl)c(O)c(Cl)c1
-T0151,[S:1]-[OH:2]>>F-[S:1]=[O:2],[F]-[S:1]=[O:2]>>[S:1]-[OH:2],3,microbial,{'microbial': 3},0,O=S(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,O=S(=O)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
-T0152,[S:1]>>O=[S:1],[O]=[S:1]>>[S:1],3,microbial,"{'unspecified': 2, 'microbial': 1}",0,CCN(CC)C(=O)SCc1ccc(Cl)cc1,CCN(CC)C(=O)S(=O)Cc1ccc(Cl)cc1
-T0153,[c:1](:[c:2]:[c:3]):[c:4]>>[CH:1](-[CH:2]-[c:3])-[c:4],[CH:1](-[CH:2]-[c:3])-[c:4]>>[c:1](:[c:2]:[c:3]):[c:4],3,microbial,{'microbial': 3},0,Oc1c(O)c2c3ccccc3cc3ccc4cccc1c4c32,O[C@@H]1c2cccc3ccc4cc5ccccc5c(c4c23)[C@@H]1O
-T0154,[c:1]-[NH2:2]>>C-C(=O)-[NH:2]-[c:1],[CH3]-[C](=[O])-[NH:2]-[c:1]>>[c:1]-[NH2:2],3,microbial,"{'unspecified': 1, 'microbial': 1, 'hydrolytic': 1}",1,CC(C)Nc1nc(N)nc(Cl)n1,CC(=O)Nc1nc(Cl)nc(NC(C)C)n1
-T0155,[c:1]1:[cH:2]:[cH:3]:[c:4]:[c:5]:[c:6]:1>>[c:1]1:[c:6]-[CH:5]-[CH:4]-[CH:3]=[CH:2]-1,[c:1]1:[c:6]-[CH:5]-[CH:4]-[CH:3]=[CH:2]-1>>[c:1]1:[cH:2]:[cH:3]:[c:4]:[c:5]:[c:6]:1,3,microbial,{'microbial': 3},0,OCc1ccc2ccc(O)c(O)c2c1,OCc1ccc2c(c1)[C@@H](O)[C@@H](O)C=C2
-T0156,[c:1]1:[cH:2]:[cH:3]:[cH:4]:[c:5]:[c:6]:1>>[CH:1]1-[CH:2]=[CH:3]-[CH:4]=[C:5]-[CH:6]-1,[CH:1]1-[CH:2]=[CH:3]-[CH:4]=[C:5]-[CH:6]-1>>[c:1]1:[cH:2]:[cH:3]:[cH:4]:[c:5]:[c:6]:1,3,microbial,{'microbial': 3},0,Oc1cccc(Cl)c1O,O[C@@H]1C=CC=C(Cl)[C@@H]1O
-T0157,[cH:1]:[cH:2]:[cH:3]>>O=C(-O)-[c:2](:[cH:1]):[cH:3],[O]=[C](-[OH])-[c:2](:[cH:1]):[cH:3]>>[cH:1]:[cH:2]:[cH:3],3,microbial,"{'microbial': 1, 'unspecified': 1, 'metabolic': 1}",1,Oc1cccc(O)c1O,O=C(O)c1cc(O)c(O)c(O)c1
-T0158,[cH:1]>>N-[c:1],[NH2]-[c:1]>>[cH:1],3,metabolic,"{'metabolic': 1, 'unspecified': 2}",0,COC(=O)NS(=O)(=O)c1ccccc1,COC(=O)NS(=O)(=O)c1ccc(N)cc1
-T0159,[cH:1]>>O=C(-O)-[c:1],[O]=[C](-[OH])-[c:1]>>[cH:1],3,microbial,"{'unspecified': 2, 'microbial': 1}",0,CCc1cncc(C(=O)O)c1,CCc1cnc(C(=O)O)c(C(=O)O)c1
+T0000,[OH]-[c:1]>>[cH:1],[cH:1]>>O-[c:1],204,microbial,"{'microbial': 81, 'metabolic': 60, 'unspecified': 63}",0,Oc1cccc(Cl)c1O,Oc1ccccc1Cl
+T0001,[OH]-[CH2:1]>>[CH3:1],[CH3:1]>>O-[CH2:1],124,microbial,"{'microbial': 44, 'metabolic': 38, 'unspecified': 42}",0,CCN(CC)C(=O)c1cccc(CO)c1,CCN(CC)C(=O)c1cccc(C)c1
+T0002,[OH:1]>>C-[O:1],[CH3]-[O:1]>>[OH:1],118,microbial,"{'microbial': 54, 'metabolic': 36, 'unspecified': 24, 'hydrolytic': 4}",0,O=C([O-])c1ccc(O)cc1,COc1ccc(C(=O)[O-])cc1
+T0003,[OH]-[CH:1]>>[CH2:1],[CH2:1]>>O-[CH:1],91,microbial,"{'microbial': 39, 'metabolic': 23, 'unspecified': 29}",0,C[C@@H](O)c1ccccc1,CCc1ccccc1
+T0004,[O]=[S:1]>>[S:1],[S:1]>>O=[S:1],76,microbial,"{'oxidative': 3, 'reductive': 1, 'microbial': 33, 'metabolic': 9, 'unspecified': 30}",0,CNC(=O)Oc1cc(C)c(S(C)=O)c(C)c1,CNC(=O)Oc1cc(C)c(SC)c(C)c1
+T0005,[OH]-[CH2]-[CH]1-[O]-[CH](-[O:1])-[CH](-[OH])-[CH](-[OH])-[CH]-1-[OH]>>[OH:1],[OH:1]>>O-C-C1-O-C(-[O:1])-C(-O)-C(-O)-C-1-O,61,metabolic,"{'metabolic': 57, 'unspecified': 1, 'microbial': 3}",0,CC(=O)c1cc(O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)cc(C(F)(F)F)c1,CC(=O)c1cc(O)cc(C(F)(F)F)c1
+T0006,[OH]-[C:1]>>[CH:1],[CH:1]>>O-[C:1],59,microbial,"{'microbial': 36, 'metabolic': 4, 'unspecified': 16, 'oxidative': 3}",0,CC(C)(O)c1ccc(N)cc1,CC(C)c1ccc(N)cc1
+T0007,[OH]-[C:1]=[O:2]>>[CH2:1]-[OH:2],[CH2:1]-[OH:2]>>O-[C:1]=[O:2],55,metabolic,"{'microbial': 19, 'metabolic': 22, 'unspecified': 14}",0,COCC(=O)Nc1c(I)c(C(=O)NCC(O)CO)c(I)c(C(=O)N(C)CC(O)C(=O)O)c1I,COCC(=O)Nc1c(I)c(C(=O)NCC(O)CO)c(I)c(C(=O)N(C)CC(O)CO)c1I
+T0008,[NH2:1]>>O=[N+:1]-[O-],[O]=[N+:1]-[O-]>>[NH2:1],48,microbial,"{'microbial': 25, 'unspecified': 22, 'reductive': 1}",0,Cc1c(N)cc(N)cc1[N+](=O)[O-],Cc1c([N+](=O)[O-])cc(N)cc1[N+](=O)[O-]
+T0009,[NH:1]>>C-[N:1],[CH3]-[N:1]>>[NH:1],48,microbial,"{'metabolic': 11, 'microbial': 23, 'unspecified': 14}",0,CNC(=O)Nc1ccc(Cl)c(Cl)c1,CN(C)C(=O)Nc1ccc(Cl)c(Cl)c1
+T0010,[cH:1]>>Cl-[c:1],[Cl]-[c:1]>>[cH:1],47,microbial,"{'microbial': 15, 'metabolic': 3, 'unspecified': 29}",0,O=C([O-])c1ccccc1,O=C([O-])c1ccccc1Cl
+T0011,[O-]-[C:1]>>[CH:1],[CH:1]>>[O-]-[C:1],45,microbial,{'microbial': 45},0,O=C([O-])c1ccccc1,O=Cc1ccccc1
+T0012,[O]=[C:1]-[OH]>>[CH3:1],[CH3:1]>>O=[C:1]-O,44,microbial,"{'microbial': 32, 'unspecified': 8, 'metabolic': 4}",0,CCN(CC)C(=O)c1cccc(C(=O)O)c1,CCN(CC)C(=O)c1cccc(C)c1
+T0013,[C:1]=[O:2]>>[CH:1]-[OH:2],[CH:1]-[OH:2]>>[C:1]=[O:2],42,microbial,"{'microbial': 37, 'unspecified': 3, 'metabolic': 2}",0,O=C([O-])C(=O)c1ccccc1,O=C([O-])[C@@H](O)c1ccccc1
+T0014,[OH]-[C:1]>>N-[C:1],[NH2]-[C:1]>>O-[C:1],33,microbial,"{'hydrolytic': 1, 'microbial': 18, 'metabolic': 2, 'unspecified': 12}",0,CC(C)NCC(O)COc1ccc(CC(=O)O)cc1,CC(C)NCC(O)COc1ccc(CC(N)=O)cc1
+T0015,[CH3]-[C](=[O])-[NH:1]>>[NH2:1],[NH2:1]>>C-C(=O)-[NH:1],31,microbial,"{'microbial': 11, 'metabolic': 7, 'unspecified': 13}",0,CC(=O)NC(C)COc1c(C)cccc1C,Cc1cccc(C)c1OCC(C)N
+T0016,[NH2:1]>>C-[NH:1],[CH3]-[NH:1]>>[NH2:1],31,microbial,"{'metabolic': 4, 'microbial': 13, 'unspecified': 14}",0,CC(C)c1ccc(NC(N)=O)cc1,CNC(=O)Nc1ccc(C(C)C)cc1
+T0017,[OH]-[c:1]>>Cl-[c:1],[Cl]-[c:1]>>O-[c:1],31,microbial,"{'microbial': 14, 'metabolic': 2, 'unspecified': 15}",0,Oc1c(Cl)c(Cl)c(O)c(Cl)c1Cl,Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl
+T0018,[O]=[P:1]>>S=[P:1],[S]=[P:1]>>O=[P:1],30,microbial,"{'microbial': 5, 'unspecified': 25}",0,CCOP(=O)(OCC)Oc1ccc([N+](=O)[O-])cc1,CCOP(=S)(OCC)Oc1ccc([N+](=O)[O-])cc1
+T0019,[CH:1]=[O:2]>>[CH2:1]-[OH:2],[CH2:1]-[OH:2]>>[CH:1]=[O:2],28,microbial,"{'microbial': 24, 'unspecified': 3, 'metabolic': 1}",0,CCN(CC)C(=O)c1cccc(C=O)c1,CCN(CC)C(=O)c1cccc(CO)c1
+T0020,[O-]-[N+:1]>>[N:1],[N:1]>>[O-]-[N+:1],25,microbial,"{'oxidative': 8, 'microbial': 9, 'metabolic': 1, 'unspecified': 7}",0,C#CC[N+](C)([O-])Cc1ccccc1,C#CCN(C)Cc1ccccc1
+T0021,[O]=[C](-[OH])-[CH]1-[O]-[CH](-[O:1])-[CH](-[OH])-[CH](-[OH])-[CH]-1-[OH]>>[OH:1],[OH:1]>>O=C(-O)-C1-O-C(-[O:1])-C(-O)-C(-O)-C-1-O,25,metabolic,"{'metabolic': 16, 'unspecified': 9}",0,CC(OC1OC(C(=O)O)C(O)C(O)C1O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,CC(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+T0022,[CH3]-[C](-[CH3])(-[CH2]-[O]-[P](=[O])(-[OH])-[O]-[P](=[O])(-[OH])-[O]-[CH2]-[CH]1-[O]-[CH](-[n]2:[cH]:[n]:[c]3:[c](-[NH2]):[n]:[cH]:[n]:[c]:3:2)-[CH](-[OH])-[CH]-1-[O]-[P](=[O])(-[OH])-[OH])-[CH](-[OH])-[C](=[O])-[NH]-[CH2]-[CH2]-[C](=[O])-[NH]-[CH2]-[CH2]-[S]-[C:1]>>[O-]-[C:1],[O-]-[C:1]>>C-C(-C)(-C-O-P(=O)(-O)-O-P(=O)(-O)-O-C-C1-O-C(-n2:c:n:c3:c(-N):n:c:n:c:3:2)-C(-O)-C-1-O-P(=O)(-O)-O)-C(-O)-C(=O)-N-C-C-C(=O)-N-C-C-S-[C:1],22,microbial,{'microbial': 22},0,CC(C)=CCC/C(C)=C/C(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)(O)OP(=O)(O)OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)(O)O,CC(C)=CCC/C(C)=C/C(=O)[O-]
+T0023,[O]=[S](=[O])(-[OH])-[O:1]>>[OH:1],[OH:1]>>O=S(=O)(-O)-[O:1],22,metabolic,"{'metabolic': 17, 'unspecified': 5}",0,O=S(=O)(O)Oc1ccccc1Cl,Oc1ccccc1Cl
+T0024,[OH]-[C:1]>>Cl-[C:1],[Cl]-[C:1]>>O-[C:1],21,hydrolytic,"{'hydrolytic': 19, 'microbial': 2}",0,O=C(O)Sc1ccccc1,O=C(Cl)Sc1ccccc1
+T0025,[CH3]-[O:1]>>[OH:1],[OH:1]>>C-[O:1],20,microbial,"{'microbial': 8, 'metabolic': 2, 'unspecified': 10}",0,COc1ccc(S(C)(=O)=O)c(COCC(F)(F)F)c1Cl,CS(=O)(=O)c1ccc(O)c(Cl)c1COCC(F)(F)F
+T0026,[OH]-[C:2]=[O:1]>>[OH:1]-[CH2:2],[OH:1]-[CH2:2]>>O-[C:2]=[O:1],20,microbial,"{'microbial': 5, 'metabolic': 4, 'unspecified': 10, 'oxidative': 1}",0,O=C(O)c1cc(Cl)c(O)c(Cl)c1,OCc1cc(Cl)c(O)c(Cl)c1
+T0027,[OH]-[CH2:1]>>Cl-[CH2:1],[Cl]-[CH2:1]>>O-[CH2:1],20,microbial,"{'microbial': 14, 'metabolic': 3, 'unspecified': 3}",0,CCc1cccc(CC)c1N(COC)C(=O)CO,CCc1cccc(CC)c1N(COC)C(=O)CCl
+T0028,[C:1](=[O:2])-[OH:3]>>C-[O:2]-[C:1]=[O:3],[CH3]-[O:2]-[C:1]=[O:3]>>[C:1](=[O:2])-[OH:3],19,microbial,"{'hydrolytic': 2, 'microbial': 10, 'metabolic': 3, 'unspecified': 4}",0,CC(C)OC(=O)N[C@H](C(=O)NC(CC(=O)O)c1ccc(Cl)cc1)C(C)C,COC(=O)CC(NC(=O)[C@@H](NC(=O)OC(C)C)C(C)C)c1ccc(Cl)cc1
+T0029,[O:1]=[CH:2]>>[OH:1]-[CH2:2],[OH:1]-[CH2:2]>>[O:1]=[CH:2],19,microbial,"{'microbial': 15, 'unspecified': 3, 'oxidative': 1}",0,O=Cc1ccc(S(=O)(=O)[O-])cc1,O=S(=O)([O-])c1ccc(CO)cc1
+T0030,[O]=[C:1]-[NH2:2]>>[C:1]#[N:2],[C:1]#[N:2]>>O=[C:1]-[NH2:2],18,microbial,"{'metabolic': 7, 'hydrolytic': 1, 'microbial': 8, 'unspecified': 2}",0,N#Cc1c(Cl)c(Cl)c(Cl)c(C(N)=O)c1Cl,N#Cc1c(Cl)c(Cl)c(Cl)c(C#N)c1Cl
+T0031,[CH:1]>>Cl-[C:1],[Cl]-[C:1]>>[CH:1],16,microbial,"{'oxidative': 1, 'microbial': 13, 'unspecified': 2}",0,O=C(O)C(F)(F)OC(F)(C(F)(F)F)C(F)(F)OC(F)(F)C(F)C(F)(F)F,O=C(O)C(F)(F)OC(F)(C(F)(F)F)C(F)(F)OC(F)(F)C(F)(Cl)C(F)(F)F
+T0032,[O]=[C:1]>>[CH2:1],[CH2:1]>>O=[C:1],16,microbial,"{'microbial': 13, 'unspecified': 2, 'metabolic': 1}",0,CCNC(C)C(=O)c1cccc(C(F)(F)F)c1,CCNC(C)Cc1cccc(C(F)(F)F)c1
+T0033,[OH]-[c:1]:[c:2]-[OH]>>[cH:1]:[cH:2],[cH:1]:[cH:2]>>O-[c:1]:[c:2]-O,15,microbial,"{'microbial': 13, 'metabolic': 1, 'unspecified': 1}",0,Cc1cc(O)c(O)cc1C,Cc1ccccc1C
+T0034,[OH]-[c:1]>>N-[c:1],[NH2]-[c:1]>>O-[c:1],15,microbial,"{'microbial': 10, 'unspecified': 5}",0,O=C([O-])c1cc([N+](=O)[O-])ccc1O,Nc1ccc([N+](=O)[O-])cc1C(=O)[O-]
+T0035,[O]=[C:2]-[NH2:1]>>[N:1]#[C:2],[N:1]#[C:2]>>O=[C:2]-[NH2:1],15,hydrolytic,"{'hydrolytic': 8, 'microbial': 4, 'metabolic': 1, 'unspecified': 2}",0,NC(=O)c1ccccc1,N#Cc1ccccc1
+T0036,[O]=[C](-[OH])-[CH2]-[NH]-[C:1]>>O-[C:1],[OH]-[C:1]>>O=C(-O)-C-N-[C:1],15,metabolic,"{'metabolic': 7, 'unspecified': 8}",0,O=C(O)CNC(=O)CCCOc1ccc(Cl)cc1Cl,O=C(O)CCCOc1ccc(Cl)cc1Cl
+T0037,[CH:1]=[CH:2]>>[CH2:1]-[CH2:2],[CH2:1]-[CH2:2]>>[CH:1]=[CH:2],13,microbial,"{'microbial': 12, 'metabolic': 1}",0,Cc1cccc(C)c1OCC(C)NC(=O)/C=C/C(=O)O,Cc1cccc(C)c1OCC(C)NC(=O)CCC(=O)O
+T0038,[NH2:1]-[c:2]>>N-C(=O)-[NH:1]-[c:2],[NH2]-[C](=[O])-[NH:1]-[c:2]>>[NH2:1]-[c:2],12,microbial,"{'microbial': 8, 'unspecified': 4}",1,Nc1ccc(Cl)c(Cl)c1,NC(=O)Nc1ccc(Cl)c(Cl)c1
+T0039,[OH]-[C:1]>>F-[C:1],[F]-[C:1]>>O-[C:1],12,hydrolytic,"{'hydrolytic': 7, 'oxidative': 2, 'microbial': 3}",0,O=C(O)c1ccccc1,O=C(F)c1ccccc1
+T0040,[CH2:1]-[CH2:2]>>[CH:1]=[CH:2],[CH:1]=[CH:2]>>[CH2:1]-[CH2:2],11,microbial,"{'microbial': 10, 'metabolic': 1}",0,CC(C(=O)[O-])C(=O)CCC(=O)[O-],CC(C(=O)[O-])C(=O)/C=C\C(=O)[O-]
+T0041,[NH:1]>>C-C-[N:1],[CH3]-[CH2]-[N:1]>>[NH:1],11,microbial,"{'microbial': 10, 'unspecified': 1}",0,CCNCC(=O)Nc1c(C)cccc1C,CCN(CC)CC(=O)Nc1c(C)cccc1C
+T0042,[O-]-[C:1]>>N-[C:1],[NH2]-[C:1]>>[O-]-[C:1],11,microbial,{'microbial': 11},0,O=C([O-])c1ccccc1Cl,NC(=O)c1ccccc1Cl
+T0043,[O]=[CH:1]>>[CH3:1],[CH3:1]>>O=[CH:1],11,microbial,"{'microbial': 6, 'unspecified': 5}",0,O=Cc1ccc(O)cc1,Cc1ccc(O)cc1
+T0044,[c:1]-[NH2:2]>>C-C-[NH:2]-[c:1],[CH3]-[CH2]-[NH:2]-[c:1]>>[c:1]-[NH2:2],11,microbial,"{'microbial': 6, 'unspecified': 5}",1,CC(C)(C)Nc1nc(N)nc(Cl)n1,CCNc1nc(Cl)nc(NC(C)(C)C)n1
+T0045,[CH3:1]>>Cl-[CH2:1],[Cl]-[CH2:1]>>[CH3:1],10,microbial,"{'microbial': 4, 'metabolic': 2, 'unspecified': 4}",0,CC(=O)N(c1ccccc1)C(C)C,CC(C)N(C(=O)CCl)c1ccccc1
+T0046,[CH:1]=[C:2]>>F-[C:2]-[CH2:1],[F]-[C:2]-[CH2:1]>>[CH:1]=[C:2],10,microbial,"{'microbial': 7, 'unspecified': 3}",0,O=CC=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,O=CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+T0047,[OH:1]-[c:2]>>C-C(-C(=O)-O)-[O:1]-[c:2],[CH3]-[CH](-[C](=[O])-[OH])-[O:1]-[c:2]>>[OH:1]-[c:2],10,microbial,"{'microbial': 8, 'metabolic': 1, 'unspecified': 1}",1,Oc1ccc(Cl)cc1Cl,CC(Oc1ccc(Cl)cc1Cl)C(=O)O
+T0048,[O]=[C:1]>>N-[CH:1],[NH2]-[CH:1]>>O=[C:1],10,microbial,"{'microbial': 7, 'unspecified': 3}",0,O=C([O-])C(=O)Cc1ccc(O)cc1,N[C@@H](Cc1ccc(O)cc1)C(=O)[O-]
+T0049,[CH3]-[S:1]>>[SH:1],[SH:1]>>C-[S:1],9,microbial,"{'unspecified': 8, 'microbial': 1}",0,CSCc1ccc(Cl)cc1,SCc1ccc(Cl)cc1
+T0050,[CH:1]-[OH:2]>>[C:1]=[O:2],[C:1]=[O:2]>>[CH:1]-[OH:2],9,microbial,"{'unspecified': 2, 'reductive': 1, 'microbial': 6}",0,CC(O)c1ccc(Cl)cc1Cl,CC(=O)c1ccc(Cl)cc1Cl
+T0051,[NH2:1]>>C-C(-C)-[NH:1],[CH3]-[CH](-[CH3])-[NH:1]>>[NH2:1],9,microbial,"{'unspecified': 6, 'microbial': 3}",0,CCOP(N)(=O)Oc1ccc(SC)c(C)c1,CCOP(=O)(NC(C)C)Oc1ccc(SC)c(C)c1
+T0052,[NH2:1]>>N-C(=O)-[NH:1],[NH2]-[C](=[O])-[NH:1]>>[NH2:1],9,microbial,"{'microbial': 4, 'metabolic': 3, 'unspecified': 2}",0,CC(C)(O)c1ccc(N)cc1,CC(C)(O)c1ccc(NC(N)=O)cc1
+T0053,[O:1]=[C:2]>>[OH:1]-[CH:2],[OH:1]-[CH:2]>>[O:1]=[C:2],9,microbial,"{'microbial': 6, 'unspecified': 1, 'metabolic': 2}",0,O=C(c1ccc(O)cc1)c1ccc(O)cc1,Oc1ccc(C(O)c2ccc(O)cc2)cc1
+T0054,[OH:1]>>C-C-[O:1],[CH3]-[CH2]-[O:1]>>[OH:1],9,microbial,"{'microbial': 4, 'unspecified': 4, 'hydrolytic': 1}",0,CCOC(=O)c1ccccc1C(=O)O,CCOC(=O)c1ccccc1C(=O)OCC
+T0055,[OH]-[CH:2]-[CH2:1]>>[CH:1]=[CH:2],[CH:1]=[CH:2]>>O-[CH:2]-[CH2:1],9,microbial,{'microbial': 9},0,CCC(O)CC(=O)C(=O)[O-],C/C=C/CC(=O)C(=O)[O-]
+T0056,[cH:1]>>Br-[c:1],[Br]-[c:1]>>[cH:1],9,microbial,"{'microbial': 8, 'unspecified': 1}",0,N#Cc1ccc(O)cc1,N#Cc1ccc(O)c(Br)c1
+T0057,[nH:1]>>C-[n:1],[CH3]-[n:1]>>[nH:1],9,microbial,"{'microbial': 4, 'unspecified': 3, 'metabolic': 2}",0,COc1cc(-c2n[nH]c(OC(F)F)c2Cl)c(F)cc1Cl,COc1cc(-c2nn(C)c(OC(F)F)c2Cl)c(F)cc1Cl
+T0058,[CH2:1]>>Cl-[CH:1],[Cl]-[CH:1]>>[CH2:1],8,microbial,"{'microbial': 6, 'unspecified': 2}",0,O=[N+]([O-])CCl,O=[N+]([O-])C(Cl)Cl
+T0059,[CH:1]-[C:2](=[O:3])-[OH:4]>>C-C-[O:3]-[C:2](-[CH:1])=[O:4],[CH3]-[CH2]-[O:3]-[C:2](-[CH:1])=[O:4]>>[CH:1]-[C:2](=[O:3])-[OH:4],8,microbial,"{'microbial': 6, 'unspecified': 2}",1,CC(Oc1ccc(O)cc1)C(=O)O,CCOC(=O)C(C)Oc1ccc(O)cc1
+T0060,[N:1]>>[O-]-[N+:1],[O-]-[N+:1]>>[N:1],8,reductive,"{'reductive': 4, 'microbial': 3, 'unspecified': 1}",0,CCN(CC)CC(=O)Nc1c(C)cccc1C,CC[N+]([O-])(CC)CC(=O)Nc1c(C)cccc1C
+T0061,[O]=[C:1]-[OH]>>O=C(-O)-[CH2:1],[O]=[C](-[OH])-[CH2:1]>>O=[C:1]-O,8,microbial,"{'metabolic': 2, 'microbial': 6}",0,CCc1cccc(C)c1N(C(=O)CSC[C@H](NC(=O)CC[C@H](N)C(=O)O)C(=O)NCC(=O)O)[C@@H](C)COC,CCc1cccc(C)c1N(C(=O)CSCC(NC(=O)CCC(N)C(=O)O)C(=O)NCCC(=O)O)[C@@H](C)COC
+T0062,[O]=[CH]-[NH:1]>>[NH2:1],[NH2:1]>>O=C-[NH:1],8,microbial,"{'microbial': 3, 'metabolic': 1, 'unspecified': 4}",0,Cc1cccc(C)c1OCC(C)NC=O,Cc1cccc(C)c1OCC(C)N
+T0063,[O]=[S:1](=[O])-[OH]>>[SH:1],[SH:1]>>O=[S:1](=O)-O,8,microbial,"{'microbial': 2, 'metabolic': 2, 'unspecified': 4}",0,CCOCN(C(=O)CS(=O)(=O)O)c1c(C)cccc1CC,CCOCN(C(=O)CS)c1c(C)cccc1CC
+T0064,[OH:1]-[CH2:2]>>[O:1]=[CH:2],[O:1]=[CH:2]>>[OH:1]-[CH2:2],7,metabolic,"{'metabolic': 3, 'unspecified': 3, 'microbial': 1}",0,OCc1ccccc1Cl,O=Cc1ccccc1Cl
+T0065,[OH]-[CH:1]-[CH2:2]>>[CH:1]=[CH:2],[CH:1]=[CH:2]>>O-[CH:1]-[CH2:2],7,microbial,"{'microbial': 6, 'metabolic': 1}",0,O=C([O-])C(=O)CC(O)CCl,O=C([O-])C(=O)C/C=C/Cl
+T0066,[OH]-[CH:5]1-[CH:4]=[CH:3]-[CH:2]=[C:1]-[CH:6]-1-[OH]>>[c:1]1:[cH:2]:[cH:3]:[cH:4]:[cH:5]:[cH:6]:1,[c:1]1:[cH:2]:[cH:3]:[cH:4]:[cH:5]:[cH:6]:1>>O-[CH:5]1-[CH:4]=[CH:3]-[CH:2]=[C:1]-[CH:6]-1-O,7,microbial,{'microbial': 7},0,O=C([O-])CCC1=CC=C[C@@H](O)[C@H]1O,O=C([O-])CCc1ccccc1
+T0067,[O]=[C:1]-[OH]>>N#[C:1],[N]#[C:1]>>O=[C:1]-O,7,metabolic,"{'oxidative': 1, 'metabolic': 4, 'unspecified': 1, 'microbial': 1}",0,O=C(O)c1cc(Br)c(O)c(Br)c1,N#Cc1cc(Br)c(O)c(Br)c1
+T0068,[c:1]1:[cH:2]:[cH:3]:[cH:4]:[c:5]:[c:6]:1>>[C:1]1=[CH:2]-[CH:3]=[CH:4]-[CH:5]-[CH:6]-1,[C:1]1=[CH:2]-[CH:3]=[CH:4]-[CH:5]-[CH:6]-1>>[c:1]1:[cH:2]:[cH:3]:[cH:4]:[c:5]:[c:6]:1,7,microbial,{'microbial': 7},0,C=Cc1cccc(O)c1O,C=CC1=CC=C[C@@H](O)[C@H]1O
+T0069,[CH3:1]>>O=C(-O)-[CH2:1],[O]=[C](-[OH])-[CH2:1]>>[CH3:1],6,microbial,"{'metabolic': 2, 'microbial': 4}",0,CCc1cccc(C)c1N(C(=O)CS(C)(=O)=O)[C@@H](C)CO,CCc1cccc(C)c1N(C(=O)CS(=O)(=O)CC(=O)O)[C@@H](C)CO
+T0070,[NH2:1]>>O=C-[NH:1],[O]=[CH]-[NH:1]>>[NH2:1],6,microbial,{'microbial': 6},0,CN(C)C(=O)c1ccc(N)cc1S(N)(=O)=O,CN(C)C(=O)c1ccc(NC=O)cc1S(N)(=O)=O
+T0071,[NH:1]-[OH:2]>>[O-]-[N+:1]=[O:2],[O-]-[N+:1]=[O:2]>>[NH:1]-[OH:2],6,microbial,{'microbial': 6},0,Cc1c(NO)cc(N)cc1[N+](=O)[O-],Cc1c([N+](=O)[O-])cc(N)cc1[N+](=O)[O-]
+T0072,[NH:1]>>O-C-C-[N:1],[OH]-[CH2]-[CH2]-[N:1]>>[NH:1],6,microbial,"{'microbial': 3, 'metabolic': 3}",0,Cc1cccc(C)c1NC(=O)CCl,Cc1cccc(C)c1N(CCO)C(=O)CCl
+T0073,[NH:1]>>O-C-[N:1],[OH]-[CH2]-[N:1]>>[NH:1],6,metabolic,"{'unspecified': 4, 'metabolic': 2}",0,CNC(=O)Nc1ccc(Cl)c(Cl)c1,CN(CO)C(=O)Nc1ccc(Cl)c(Cl)c1
+T0074,[O:1]=[C:2]-[OH:3]>>C-[O:1]-[C:2]=[O:3],[CH3]-[O:1]-[C:2]=[O:3]>>[O:1]=[C:2]-[OH:3],6,microbial,"{'hydrolytic': 1, 'microbial': 3, 'metabolic': 1, 'unspecified': 1}",0,O=C(O)c1cc(Cl)ccc1Cl,COC(=O)c1cc(Cl)ccc1Cl
+T0075,[OH:1]>>F-C(-F)(-F)-C(-F)(-F)-C(-F)(-F)-C(-F)(-F)-C(-F)(-F)-C(-F)(-F)-C(-F)(-F)-C(-F)(-F)-C-C-[O:1],[F]-[C](-[F])(-[F])-[C](-[F])(-[F])-[C](-[F])(-[F])-[C](-[F])(-[F])-[C](-[F])(-[F])-[C](-[F])(-[F])-[C](-[F])(-[F])-[C](-[F])(-[F])-[CH2]-[CH2]-[O:1]>>[OH:1],6,microbial,{'microbial': 6},0,Cc1ccc(NC(=O)OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc1NC(=O)O,Cc1ccc(NC(=O)OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc1NC(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+T0076,[OH:1]>>O=[N+](-[O-])-[O:1],[O]=[N+](-[O-])-[O:1]>>[OH:1],6,microbial,{'microbial': 6},0,O=[N+]([O-])OCC(CO)(CO)CO[N+](=O)[O-],O=[N+]([O-])OCC(CO)(CO[N+](=O)[O-])CO[N+](=O)[O-]
+T0077,[OH:1]>>c1:c:c:c(-[O:1]):c:c:1,[cH]1:[cH]:[cH]:[c](-[O:1]):[cH]:[cH]:1>>[OH:1],6,microbial,"{'microbial': 5, 'metabolic': 1}",0,Oc1ccccc1,c1ccc(Oc2ccccc2)cc1
+T0078,[OH]-[C:1]=[O:2]>>C-[O:2]-[CH2:1],[CH3]-[O:2]-[CH2:1]>>O-[C:1]=[O:2],6,microbial,"{'oxidative': 1, 'microbial': 4, 'metabolic': 1}",0,CC(C)NCC(O)COc1ccc(CC(=O)O)cc1,COCCc1ccc(OCC(O)CNC(C)C)cc1
+T0079,[OH]-[CH:1]>>Br-[CH:1],[Br]-[CH:1]>>O-[CH:1],6,microbial,"{'microbial': 4, 'metabolic': 2}",0,CC(C)O,CC(C)Br
+T0080,[OH]-[CH:1]>>N-[CH:1],[NH2]-[CH:1]>>O-[CH:1],6,metabolic,"{'metabolic': 4, 'unspecified': 1, 'microbial': 1}",0,CCc1cccc(C)c1N(C(=O)CSCC(O)C(=O)O)C(C)COC,CCc1cccc(C)c1N(C(=O)CSCC(N)C(=O)O)C(C)COC
+T0081,[OH]-[P:1]>>S-[P:1],[SH]-[P:1]>>O-[P:1],6,metabolic,"{'metabolic': 1, 'unspecified': 4, 'microbial': 1}",0,COP(=O)(O)Oc1c(Cl)cc(C)cc1Cl,COP(=O)(S)Oc1c(Cl)cc(C)cc1Cl
+T0082,[O]=[C:1]>>S=[C:1],[S]=[C:1]>>O=[C:1],6,microbial,"{'microbial': 5, 'metabolic': 1}",0,COC(=O)NC(=O)Nc1ccccc1NC(=S)NC(=O)OC,COC(=O)NC(=S)Nc1ccccc1NC(=S)NC(=O)OC
+T0083,[O]=[C](-[OH])-[CH2]-[C](=[O])-[O:1]>>[OH:1],[OH:1]>>O=C(-O)-C-C(=O)-[O:1],6,metabolic,"{'unspecified': 1, 'metabolic': 5}",0,O=C(O)CC(=O)OC[C@H]1O[C@@H](Oc2ccc(C(F)(F)F)cc2Cl)[C@H](O)[C@@H](O)[C@@H]1O,OC[C@H]1O[C@@H](Oc2ccc(C(F)(F)F)cc2Cl)[C@H](O)[C@@H](O)[C@@H]1O
+T0084,[O]=[S:1]=[O]>>[S:1],[S:1]>>O=[S:1]=O,6,microbial,"{'unspecified': 5, 'microbial': 1}",0,CNC(=O)Oc1cc(C)c(S(C)(=O)=O)c(C)c1,CNC(=O)Oc1cc(C)c(SC)c(C)c1
+T0085,[cH:1]>>O=C(-[O-])-[c:1],[O]=[C](-[O-])-[c:1]>>[cH:1],6,microbial,{'microbial': 6},0,O=C([O-])c1ccc(O)c(O)c1,O=C([O-])c1ccc(O)c(O)c1C(=O)[O-]
+T0086,[CH2:1]-[C:2](=[O:3])-[OH:4]>>C-C-[O:3]-[C:2](-[CH2:1])=[O:4],[CH3]-[CH2]-[O:3]-[C:2](-[CH2:1])=[O:4]>>[CH2:1]-[C:2](=[O:3])-[OH:4],5,microbial,"{'microbial': 2, 'unspecified': 3}",1,COP(=S)(OC)SC(CC(=O)O)C(=O)O,CCOC(=O)CC(SP(=S)(OC)OC)C(=O)O
+T0087,[CH3]-[O:1]-[C:2]=[O:3]>>[O:1]=[C:2]-[OH:3],[O:1]=[C:2]-[OH:3]>>C-[O:1]-[C:2]=[O:3],5,metabolic,"{'unspecified': 3, 'metabolic': 2}",0,COC(=O)COc1ccc(Cl)cc1C,Cc1cc(Cl)ccc1OCC(=O)O
+T0088,[CH:1]>>F-[C:1],[F]-[C:1]>>[CH:1],5,microbial,{'microbial': 5},0,O=C([O-])C(F)F,O=C([O-])C(F)(F)F
+T0089,[F]-[C:1]>>F-C(-F)(-F)-[C:1],[F]-[C](-[F])(-[F])-[C:1]>>F-[C:1],5,oxidative,"{'oxidative': 1, 'unspecified': 4}",0,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+T0090,[NH2:1]>>O-C-[NH:1],[OH]-[CH2]-[NH:1]>>[NH2:1],5,metabolic,"{'metabolic': 3, 'unspecified': 1, 'microbial': 1}",0,NC(=O)c1ccccc1C(=O)O,O=C(O)c1ccccc1C(=O)NCO
+T0091,[NH2:1]>>O-[NH:1],[OH]-[NH:1]>>[NH2:1],5,microbial,{'microbial': 5},0,Cc1c(NO)cc(N)cc1[N+](=O)[O-],Cc1c(NO)cc(NO)cc1[N+](=O)[O-]
+T0092,[NH2:1]>>O=C(-c1:c(-F):c:c:c:c:1-F)-[NH:1],[O]=[C](-[c]1:[c](-[F]):[cH]:[cH]:[cH]:[c]:1-[F])-[NH:1]>>[NH2:1],5,hydrolytic,"{'hydrolytic': 4, 'microbial': 1}",0,NC(=O)Nc1cc(Cl)c(OC(F)(F)C(F)C(F)(F)F)cc1Cl,O=C(NC(=O)c1c(F)cccc1F)Nc1cc(Cl)c(OC(F)(F)C(F)C(F)(F)F)cc1Cl
+T0093,[NH:1]>>C-C(-C(=O)-O)-[N:1],[CH3]-[CH](-[C](=[O])-[OH])-[N:1]>>[NH:1],5,microbial,"{'microbial': 4, 'metabolic': 1}",0,Cc1cccc(C)c1NC(=O)CO,Cc1cccc(C)c1N(C(=O)CO)[C@H](C)C(=O)O
+T0094,[NH:1]>>O=C(-O)-C-[N:1],[O]=[C](-[OH])-[CH2]-[N:1]>>[NH:1],5,microbial,{'microbial': 5},0,CC(C)NC(=O)NC(=O)Nc1cc(Cl)cc(Cl)c1,CC(C)NC(=O)N(CC(=O)O)C(=O)Nc1cc(Cl)cc(Cl)c1
+T0095,[O-]-[C:1]>>O=C(-[O-])/C(-O)=C\C=C/[C:1],[O]=[C](-[O-])/[C](-[OH])=[CH]\[CH]=[CH]/[C:1]>>[O-]-[C:1],5,microbial,{'microbial': 5},0,Nc1ccccc1C(=O)[O-],Nc1ccccc1C(=O)/C=C\C=C(\O)C(=O)[O-]
+T0096,[OH]-[C:1]>>O=C(-O)-C-N-[C:1],[O]=[C](-[OH])-[CH2]-[NH]-[C:1]>>O-[C:1],5,metabolic,"{'microbial': 1, 'metabolic': 2, 'hydrolytic': 2}",0,CCOCN(C(=O)CSSCC(N)C(=O)O)c1c(C)cccc1CC,CCOCN(C(=O)CSSCC(N)C(=O)NCC(=O)O)c1c(C)cccc1CC
+T0097,[OH]-[CH2:1]>>Br-[CH2:1],[Br]-[CH2:1]>>O-[CH2:1],5,microbial,{'microbial': 5},0,C=CCO,C=CCBr
+T0098,[OH]-[CH2]-[CH](-[OH])-[CH2:1]>>C1-O-C-1-[CH2:1],[CH2]1-[O]-[CH]-1-[CH2:1]>>O-C-C(-O)-[CH2:1],5,microbial,{'microbial': 5},0,OCC(O)CCl,ClCC1CO1
+T0099,[OH]-[CH:1]-[CH:2]-[OH]>>O1-[CH:1]-[CH:2]-1,[O]1-[CH:1]-[CH:2]-1>>O-[CH:1]-[CH:2]-O,5,hydrolytic,"{'hydrolytic': 3, 'microbial': 2}",0,OC1c2cc3ccc4cccc5ccc(c2C(O)C(O)C1O)c3c45,O[C@@H]1[C@H]2O[C@H]2c2c(cc3ccc4cccc5ccc2c3c45)[C@H]1O
+T0100,[O]=[C:1]-[OH]>>Cl-[CH2:1],[Cl]-[CH2:1]>>O=[C:1]-O,5,microbial,"{'microbial': 3, 'metabolic': 2}",0,CCc1cccc(C)c1N(C(=O)C(=O)O)C(C)COC,CCc1cccc(C)c1N(C(=O)CCl)C(C)COC
+T0101,[O]=[CH:1]>>N-[CH2:1],[NH2]-[CH2:1]>>O=[CH:1],5,microbial,"{'microbial': 4, 'unspecified': 1}",0,O=CCc1ccc(O)c([N+](=O)[O-])c1,NCCc1ccc(O)c([N+](=O)[O-])c1
+T0102,[O]=[CH]-[N:1]>>[NH:1],[NH:1]>>O=C-[N:1],5,microbial,"{'microbial': 4, 'unspecified': 1}",0,CC(Cc1ccccc1)N(C)C=O,CNC(C)Cc1ccccc1
+T0103,[c:1]-[OH:2]>>C-C-[O:2]-[c:1],[CH3]-[CH2]-[O:2]-[c:1]>>[c:1]-[OH:2],5,microbial,"{'microbial': 4, 'unspecified': 1}",1,CNc1nc(N)nc(O)n1,CCOc1nc(N)nc(NC)n1
+T0104,[cH:1]>>O-[c:1],[OH]-[c:1]>>[cH:1],5,metabolic,"{'unspecified': 1, 'metabolic': 4}",0,O=C(O)COc1ccccc1,O=C(O)COc1ccc(O)cc1
+T0105,[CH2:1]=[CH:2]>>[CH3:1]-[CH2:2],[CH3:1]-[CH2:2]>>[CH2:1]=[CH:2],4,microbial,"{'microbial': 3, 'unspecified': 1}",0,C=Cc1cccc(CC)c1N=C,C=Nc1c(CC)cccc1CC
+T0106,[CH2:1]>>O=C(-[O-])-[CH:1],[O]=[C](-[O-])-[CH:1]>>[CH2:1],4,microbial,{'microbial': 4},0,CCC(=O)C(C)(C)C,CC(C(=O)[O-])C(=O)C(C)(C)C
+T0107,[CH3:1]-[NH:2]-[C:3]>>C-O-[N:2](-[CH3:1])-[C:3],[CH3]-[O]-[N:2](-[CH3:1])-[C:3]>>[CH3:1]-[NH:2]-[C:3],4,microbial,"{'microbial': 2, 'unspecified': 2}",1,CNC(=O)Nc1ccc(Br)cc1,CON(C)C(=O)Nc1ccc(Br)cc1
+T0108,[CH3:1]>>O=C(-[O-])-[CH2:1],[O]=[C](-[O-])-[CH2:1]>>[CH3:1],4,microbial,{'microbial': 4},0,CC(=O)C(C)(C)C,CC(C)(C)C(=O)CC(=O)[O-]
+T0109,[CH3]-[C](-[CH3])(-[CH2]-[O]-[P](=[O])(-[OH])-[O]-[P](=[O])(-[OH])-[O]-[CH2]-[CH]1-[O]-[CH](-[n]2:[cH]:[n]:[c]3:[c](-[NH2]):[n]:[cH]:[n]:[c]:3:2)-[CH](-[OH])-[CH]-1-[O]-[P](=[O])(-[OH])-[OH])-[CH](-[OH])-[C](=[O])-[NH]-[CH2]-[CH2]-[C](=[O])-[NH]-[CH2]-[CH2]-[S]-[C:1]>>O-[C:1],[OH]-[C:1]>>C-C(-C)(-C-O-P(=O)(-O)-O-P(=O)(-O)-O-C-C1-O-C(-n2:c:n:c3:c(-N):n:c:n:c:3:2)-C(-O)-C-1-O-P(=O)(-O)-O)-C(-O)-C(=O)-N-C-C-C(=O)-N-C-C-S-[C:1],4,microbial,{'microbial': 4},0,CC(C)=CCCC(C)CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)(O)OP(=O)(O)OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)(O)O,CC(C)=CCCC(C)CC(=O)O
+T0110,[CH:1]>>O=C(-[O-])-[C:1],[O]=[C](-[O-])-[C:1]>>[CH:1],4,microbial,{'microbial': 4},0,CC(C)C(=O)/C=C\C=C(\O)C(=O)[O-],CC(C)C(=O)/C=C\C(C(=O)[O-])=C(\O)C(=O)[O-]
+T0111,[NH2:1]>>C-C-[NH:1],[CH3]-[CH2]-[NH:1]>>[NH2:1],4,microbial,{'microbial': 4},0,CCN,CCNCC
+T0112,[NH2:1]>>C-O-c1:c:c(-O-C):n:c(-N-C(=O)-[NH:1]):n:1,[CH3]-[O]-[c]1:[cH]:[c](-[O]-[CH3]):[n]:[c](-[NH]-[C](=[O])-[NH:1]):[n]:1>>[NH2:1],4,hydrolytic,"{'hydrolytic': 2, 'unspecified': 1, 'microbial': 1}",0,COC(=O)c1ccccc1CS(N)(=O)=O,COC(=O)c1ccccc1CS(=O)(=O)NC(=O)Nc1nc(OC)cc(OC)n1
+T0113,[NH2:1]>>C-[N:1]-C,[CH3]-[N:1]-[CH3]>>[NH2:1],4,microbial,"{'microbial': 3, 'unspecified': 1}",0,CC(C)c1ccc(NC(N)=O)cc1,CC(C)c1ccc(NC(=O)N(C)C)cc1
+T0114,[NH2]-[CH](-[CH2]-[CH2]-[C](=[O])-[NH]-[CH](-[CH2]-[S]-[CH2:1])-[C](=[O])-[NH]-[CH2]-[C](=[O])-[OH])-[C](=[O])-[OH]>>Cl-[CH2:1],[Cl]-[CH2:1]>>N-C(-C-C-C(=O)-N-C(-C-S-[CH2:1])-C(=O)-N-C-C(=O)-O)-C(=O)-O,4,metabolic,"{'microbial': 1, 'metabolic': 3}",0,CCc1cccc(C)c1N(COC(C)C)C(=O)CSC[C@H](NC(=O)CC[C@H](N)C(=O)O)C(=O)NCC(=O)O,CCc1cccc(C)c1N(COC(C)C)C(=O)CCl
+T0115,[NH:1]>>C-C-C-[N:1],[CH3]-[CH2]-[CH2]-[N:1]>>[NH:1],4,microbial,"{'microbial': 2, 'unspecified': 2}",0,CCCNc1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],CCCN(CCC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-]
+T0116,[NH:1]>>C-O-C-[N:1],[CH3]-[O]-[CH2]-[N:1]>>[NH:1],4,microbial,"{'microbial': 2, 'unspecified': 2}",0,CCc1cccc(CC)c1NC(=O)CCl,CCc1cccc(CC)c1N(COC)C(=O)CCl
+T0117,[NH:1]>>O=C-[N:1],[O]=[CH]-[N:1]>>[NH:1],4,microbial,"{'unspecified': 3, 'microbial': 1}",0,CNC(=O)Nc1ccc(Cl)c(Cl)c1,CN(C=O)C(=O)Nc1ccc(Cl)c(Cl)c1
+T0118,[O:1]=[C:2]>>F-[C:2]-[OH:1],[F]-[C:2]-[OH:1]>>[O:1]=[C:2],4,microbial,"{'microbial': 2, 'unspecified': 2}",0,O=C(F)C(F)C(F)(F)F,OC(F)(F)C(F)C(F)(F)F
+T0119,[OH:1]-[CH2:2]>>O=P(-O)(-O)-[O:1]-[CH2:2],[O]=[P](-[OH])(-[OH])-[O:1]-[CH2:2]>>[OH:1]-[CH2:2],4,microbial,{'microbial': 4},1,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,O=P(O)(O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+T0120,[OH:1]-[CH:2]>>[O:1]=[C:2],[O:1]=[C:2]>>[OH:1]-[CH:2],4,microbial,"{'unspecified': 2, 'microbial': 1, 'metabolic': 1}",0,OC(CCl)c1ccc(Cl)cc1Cl,O=C(CCl)c1ccc(Cl)cc1Cl
+T0121,[OH:1]>>C-C(-C)-O-C(=O)-c1:c:c:c:c:c:1-[O:1],[CH3]-[CH](-[CH3])-[O]-[C](=[O])-[c]1:[cH]:[cH]:[cH]:[cH]:[c]:1-[O:1]>>[OH:1],4,unspecified,{'unspecified': 4},0,CCOP(O)(=S)NC(C)C,CCOP(=S)(NC(C)C)Oc1ccccc1C(=O)OC(C)C
+T0122,[OH:1]>>Cl-c1:c:c:c(-[O:1]):c(-Cl):c:1,[Cl]-[c]1:[cH]:[cH]:[c](-[O:1]):[c](-[Cl]):[cH]:1>>[OH:1],4,microbial,"{'microbial': 2, 'unspecified': 2}",0,CC(=O)Nc1ccc(O)cc1,CC(=O)Nc1ccc(Oc2ccc(Cl)cc2Cl)cc1
+T0123,[OH:1]>>N#C-C(-c1:c:c:c:c(-O-c2:c:c:c:c:c:2):c:1)-[O:1],[N]#[C]-[CH](-[c]1:[cH]:[cH]:[cH]:[c](-[O]-[c]2:[cH]:[cH]:[cH]:[cH]:[cH]:2):[cH]:1)-[O:1]>>[OH:1],4,microbial,"{'microbial': 2, 'metabolic': 2}",0,CC(C)[C@H](C(=O)O)c1ccc(Cl)cc1,CC(C)[C@H](C(=O)O[C@H](C#N)c1cccc(Oc2ccccc2)c1)c1ccc(Cl)cc1
+T0124,[OH:1]>>O=C(-O)-C-[O:1],[O]=[C](-[OH])-[CH2]-[O:1]>>[OH:1],4,microbial,"{'unspecified': 1, 'metabolic': 1, 'microbial': 2}",0,Cc1cc(Cl)ccc1O,Cc1cc(Cl)ccc1OCC(=O)O
+T0125,[OH]-[C:2](=[O:1])-[c:3]>>O=C(-O)-[C:2](=[O:1])-[c:3],[O]=[C](-[OH])-[C:2](=[O:1])-[c:3]>>O-[C:2](=[O:1])-[c:3],4,metabolic,"{'metabolic': 3, 'unspecified': 1}",1,O=C(O)c1ccccc1CO,O=C(O)C(=O)c1ccccc1CO
+T0126,[OH]-[CH2:1]>>I-[CH2:1],[I]-[CH2:1]>>O-[CH2:1],4,microbial,{'microbial': 4},0,C=CCO,C=CCI
+T0127,[OH]-[CH2]-[CH]1-[O]-[CH](-[N:1])-[CH](-[OH])-[CH](-[OH])-[CH]-1-[OH]>>[NH:1],[NH:1]>>O-C-C1-O-C(-[N:1])-C(-O)-C(-O)-C-1-O,4,metabolic,{'metabolic': 4},0,CC(C)=C1C2CCC1c1c2cccc1N(C(=O)c1cn(C)nc1C(F)F)[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,CC(C)=C1C2CCC1c1c(NC(=O)c3cn(C)nc3C(F)F)cccc12
+T0128,[OH]-[S:1]>>N-[S:1],[NH2]-[S:1]>>O-[S:1],4,microbial,"{'microbial': 2, 'metabolic': 1, 'oxidative': 1}",0,CCCN(CCC)c1c([N+](=O)[O-])cc(S(=O)(=O)O)cc1[N+](=O)[O-],CCCN(CCC)c1c([N+](=O)[O-])cc(S(N)(=O)=O)cc1[N+](=O)[O-]
+T0129,[OH]-[c:1]:[c:2]-[OH]>>N-[c:1]:[cH:2],[NH2]-[c:1]:[cH:2]>>O-[c:1]:[c:2]-O,4,microbial,{'microbial': 4},0,Oc1ccccc1O,Nc1ccccc1
+T0130,[O]=[C:1]-[O-]>>N#[C:1],[N]#[C:1]>>O=[C:1]-[O-],4,microbial,{'microbial': 4},0,O=C([O-])Cc1ccccc1,N#CCc1ccccc1
+T0131,[O]=[C:1]-[OH]>>Cl-[C:1](-Cl)-Cl,[Cl]-[C:1](-[Cl])-[Cl]>>O=[C:1]-O,4,microbial,"{'unspecified': 3, 'microbial': 1}",0,O=C(O)C(=O)O,O=C(O)C(Cl)(Cl)Cl
+T0132,[O]=[C:1]-[OH]>>F-[C:1](-F)-F,[F]-[C:1](-[F])-[F]>>O=[C:1]-O,4,metabolic,"{'microbial': 1, 'metabolic': 2, 'unspecified': 1}",0,CC(C)C(Nc1ccc(C(=O)O)cc1Cl)C(=O)O,CC(C)C(Nc1ccc(C(F)(F)F)cc1Cl)C(=O)O
+T0133,[O]=[C:1]-[OH]>>O=C(-O)-C-[CH2:1],[O]=[C](-[OH])-[CH2]-[CH2:1]>>O=[C:1]-O,4,microbial,"{'microbial': 2, 'metabolic': 2}",0,CCc1nc2ncnn2c(N)c1C(=O)O,CCc1nc2ncnn2c(N)c1CCC(=O)O
+T0134,[O]=[C](-[OH])-[CH2]-[CH2]-[C](=[O])-[N:1]>>[NH:1],[NH:1]>>O=C(-O)-C-C-C(=O)-[N:1],4,microbial,{'microbial': 4},0,Cc1ccccc1O[C@H](CCN(C)C(=O)CCC(=O)O)c1ccccc1,CNCC[C@@H](Oc1ccccc1C)c1ccccc1
+T0135,[O]=[S](=[O])(-[OH])-[CH2:1]>>Cl-[CH2:1],[Cl]-[CH2:1]>>O=S(=O)(-O)-[CH2:1],4,microbial,"{'microbial': 3, 'unspecified': 1}",0,CC(C)N(C(=O)CS(=O)(=O)O)c1ccccc1,CC(C)N(C(=O)CCl)c1ccccc1
+T0136,[P:1](=[O:2])-[SH:3]>>C-[O:2]-[P:1]=[S:3],[CH3]-[O:2]-[P:1]=[S:3]>>[P:1](=[O:2])-[SH:3],4,hydrolytic,"{'hydrolytic': 1, 'unspecified': 3}",0,COP(=O)(S)Oc1c(Cl)cc(C)cc1Cl,COP(=S)(OC)Oc1c(Cl)cc(C)cc1Cl
+T0137,[S:1]>>O=[S:1],[O]=[S:1]>>[S:1],4,microbial,"{'unspecified': 3, 'microbial': 1}",0,CCN(CC)C(=O)SCc1ccc(Cl)cc1,CCN(CC)C(=O)S(=O)Cc1ccc(Cl)cc1
+T0138,[c:1]1:[cH:2]:[cH:3]:[c:4]:[c:5]:[c:6]:1>>[c:1]1:[c:6]-[CH:5]-[CH:4]-[CH:3]=[CH:2]-1,[c:1]1:[c:6]-[CH:5]-[CH:4]-[CH:3]=[CH:2]-1>>[c:1]1:[cH:2]:[cH:3]:[c:4]:[c:5]:[c:6]:1,4,microbial,{'microbial': 4},0,OCc1ccc2ccc(O)c(O)c2c1,OCc1ccc2c(c1)[C@@H](O)[C@@H](O)C=C2
+T0139,[cH:1]>>O=[N+](-[O-])-[c:1],[O]=[N+](-[O-])-[c:1]>>[cH:1],4,unspecified,{'unspecified': 4},0,CCCN(CCC)c1ccc(C(F)(F)F)cc1[N+](=O)[O-],CCCN(CCC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-]
+T0140,[C:1]=[CH:2]>>[CH:1]-[CH2:2],[CH:1]-[CH2:2]>>[C:1]=[CH:2],3,microbial,{'microbial': 3},0,CC(C)=CCC/C(C)=C\C(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)(O)OP(=O)(O)OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)(O)O,CC(C)=CCCC(C)CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)(O)OP(=O)(O)OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)(O)O
+T0141,[CH2:1]-[NH:2]-[CH2:3]>>C-C-[N:2](-[CH2:1])-[CH2:3],[CH3]-[CH2]-[N:2](-[CH2:1])-[CH2:3]>>[CH2:1]-[NH:2]-[CH2:3],3,microbial,{'microbial': 3},1,CC(C)n1c(CO)nc2c(F)cc(-c3nc(Nc4ccc(CN5CCNCC5)cn4)ncc3F)cc21,CCN1CCN(Cc2ccc(Nc3ncc(F)c(-c4cc(F)c5nc(CO)n(C(C)C)c5c4)n3)nc2)CC1
+T0142,[CH2:1]=[C:2]>>O-[C:2]-[CH3:1],[OH]-[C:2]-[CH3:1]>>[CH2:1]=[C:2],3,microbial,"{'microbial': 2, 'unspecified': 1}",0,C=C(C)c1ccc(O)cc1,CC(C)(O)c1ccc(O)cc1
+T0143,[CH3:1]-[C:2]>>C-C(=O)-[CH2:1]-[C:2],[CH3]-[C](=[O])-[CH2:1]-[C:2]>>[CH3:1]-[C:2],3,microbial,{'microbial': 3},1,CC(=O)C(=O)[O-],CC(=O)CC(=O)C(=O)[O-]
+T0144,[CH3:1]-[O:2]>>O=C(-O)-[CH2:1]-[O:2],[O]=[C](-[OH])-[CH2:1]-[O:2]>>[CH3:1]-[O:2],3,microbial,"{'unspecified': 2, 'microbial': 1}",1,COc1ccc(Cl)cc1Cl,O=C(O)COc1ccc(Cl)cc1Cl
+T0145,[CH3]-[CH2]-[S:1]>>[SH:1],[SH:1]>>C-C-[S:1],3,unspecified,{'unspecified': 3},0,CCOP(=O)(OCC)SCC,CCOP(=O)(S)OCC
+T0146,[CH3]-[C](-[CH3])(-[CH2]-[O]-[P](=[O])(-[O-])-[O]-[P](=[O])(-[O-])-[O]-[CH2]-[CH]1-[O]-[CH](-[n]2:[cH]:[n]:[c]3:[c](-[NH2]):[n]:[cH]:[n]:[c]:3:2)-[CH](-[OH])-[CH]-1-[O]-[P](=[O])(-[O-])-[O-])-[CH](-[OH])-[C](=[O])-[NH]-[CH2]-[CH2]-[C](=[O])-[NH]-[CH2]-[CH2]-[S]-[C:1]>>[O-]-[C:1],[O-]-[C:1]>>C-C(-C)(-C-O-P(=O)(-[O-])-O-P(=O)(-[O-])-O-C-C1-O-C(-n2:c:n:c3:c(-N):n:c:n:c:3:2)-C(-O)-C-1-O-P(=O)(-[O-])-[O-])-C(-O)-C(=O)-N-C-C-C(=O)-N-C-C-S-[C:1],3,microbial,{'microbial': 3},0,CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCCSC(=O)CCS(=O)[O-],O=C([O-])CCS(=O)[O-]
+T0147,[CH3]-[C](=[O])-[O:1]>>[OH:1],[OH:1]>>C-C(=O)-[O:1],3,metabolic,{'metabolic': 3},0,CC(=O)OC(c1ccccc1Cl)C(O)(Cn1cncn1)C1(Cl)CC1,OC(c1ccccc1Cl)C(O)(Cn1cncn1)C1(Cl)CC1
+T0148,[CH3]-[S:1]=[O]>>[SH:1],[SH:1]>>C-[S:1]=O,3,microbial,{'microbial': 3},0,CS(=O)Cc1ccc(Cl)cc1,SCc1ccc(Cl)cc1
+T0149,[CH:1]=[C:2]>>[CH2:1]-[CH:2],[CH2:1]-[CH:2]>>[CH:1]=[C:2],3,microbial,"{'unspecified': 1, 'microbial': 2}",0,CC/C=C(\CCC)C(=O)O,CCCC(CCC)C(=O)O
+T0150,[CH:1]>>O-[C:1],[OH]-[C:1]>>[CH:1],3,microbial,{'microbial': 3},0,O=C1C=CC(=O)c2ccccc21,O=C1C=C(O)C(=O)c2ccccc21
+T0151,[NH2:1]-[C:2]>>C-O-[NH:1]-[C:2],[CH3]-[O]-[NH:1]-[C:2]>>[NH2:1]-[C:2],3,microbial,"{'microbial': 2, 'unspecified': 1}",1,NC(=O)Nc1ccc(Cl)c(Cl)c1,CONC(=O)Nc1ccc(Cl)c(Cl)c1
+T0152,[NH2:1]-[C:2]>>O=C-[NH:1]-[C:2],[O]=[CH]-[NH:1]-[C:2]>>[NH2:1]-[C:2],3,microbial,"{'unspecified': 2, 'microbial': 1}",1,NC(=O)Nc1ccc(Cl)c(Cl)c1,O=CNC(=O)Nc1ccc(Cl)c(Cl)c1
+T0153,[NH2:1]-[c:2]>>C-C(=O)-[NH:1]-[c:2],[CH3]-[C](=[O])-[NH:1]-[c:2]>>[NH2:1]-[c:2],3,microbial,"{'microbial': 2, 'metabolic': 1}",1,Nc1ccc(O)cc1,CC(=O)Nc1ccc(O)cc1
+T0154,[NH2:1]>>N=C(-N)-[NH:1],[NH]=[C](-[NH2])-[NH:1]>>[NH2:1],3,microbial,{'microbial': 3},0,N=C(N)NCCCCCCCCN(CCCCCCCCN)C(=N)N,N=C(N)NCCCCCCCCN(CCCCCCCCNC(=N)N)C(=N)N
+T0155,[NH2:1]>>O-C-C-[NH:1],[OH]-[CH2]-[CH2]-[NH:1]>>[NH2:1],3,microbial,"{'microbial': 2, 'metabolic': 1}",0,NCCO,OCCNCCO
+T0156,[NH2:1]>>O=C(-O)-c1:c:c:c:c:c:1-S(=O)(=O)-N-C(=O)-[NH:1],[O]=[C](-[OH])-[c]1:[cH]:[cH]:[cH]:[cH]:[c]:1-[S](=[O])(=[O])-[NH]-[C](=[O])-[NH:1]>>[NH2:1],3,microbial,"{'microbial': 2, 'unspecified': 1}",0,CCOc1nc(N)nc(N)n1,CCOc1nc(N)nc(NC(=O)NS(=O)(=O)c2ccccc2C(=O)O)n1
+T0157,[NH2:1]>>O=C(-O)-c1:c:c:c:c:c:1-S(=O)(=O)-[NH:1],[O]=[C](-[OH])-[c]1:[cH]:[cH]:[cH]:[cH]:[c]:1-[S](=[O])(=[O])-[NH:1]>>[NH2:1],3,microbial,"{'microbial': 2, 'unspecified': 1}",0,CCOc1nc(NC)nc(NC(N)=O)n1,CCOc1nc(NC)nc(NC(=O)NS(=O)(=O)c2ccccc2C(=O)O)n1
+T0158,[NH2:1]>>c1:c:c:c(-[NH:1]):c:c:1,[cH]1:[cH]:[cH]:[c](-[NH:1]):[cH]:[cH]:1>>[NH2:1],3,metabolic,"{'microbial': 1, 'metabolic': 2}",0,Cc1cc(C)nc(N)n1,Cc1cc(C)nc(Nc2ccccc2)n1
+T0159,[NH2]-[CH](-[CH2]-[CH2]-[C](=[O])-[NH]-[CH](-[CH2]-[S]-[C:1])-[C](=[O])-[NH]-[CH2]-[C](=[O])-[OH])-[C](=[O])-[OH]>>F-[C:1],[F]-[C:1]>>N-C(-C-C-C(=O)-N-C(-C-S-[C:1])-C(=O)-N-C-C(=O)-O)-C(=O)-O,3,metabolic,{'metabolic': 3},0,NC(CCC(=O)NC(CS/C(=C\C(=O)O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)C(=O)NCC(=O)O)C(=O)O,O=C(O)C=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+T0160,[NH:1]>>C-O-C-C(-C)-[N:1],[CH3]-[O]-[CH2]-[CH](-[CH3])-[N:1]>>[NH:1],3,metabolic,"{'metabolic': 1, 'unspecified': 2}",0,CCc1cccc(C)c1NC(=O)CS(=O)(=O)O,CCc1cccc(C)c1N(C(=O)CS(=O)(=O)O)C(C)COC
+T0161,[NH:1]>>N-C(=O)-[N:1],[NH2]-[C](=[O])-[N:1]>>[NH:1],3,microbial,{'microbial': 3},0,CC(c1ccc(C(F)(F)F)nc1)S(C)(=N)=O,CC(c1ccc(C(F)(F)F)nc1)S(C)(=O)=NC(N)=O
+T0162,[O-]-[C:1]>>C-C(-C)(-C-O-P(=O)(-O)-O-P(=O)(-O)-O-C-C1-O-C(-n2:c:n:c3:c(-N):n:c:n:c:3:2)-C(-O)-C-1-O-P(=O)(-O)-O)-C(-O)-C(=O)-N-C-C-C(=O)-N-C-C-S-[C:1],[CH3]-[C](-[CH3])(-[CH2]-[O]-[P](=[O])(-[OH])-[O]-[P](=[O])(-[OH])-[O]-[CH2]-[CH]1-[O]-[CH](-[n]2:[cH]:[n]:[c]3:[c](-[NH2]):[n]:[cH]:[n]:[c]:3:2)-[CH](-[OH])-[CH]-1-[O]-[P](=[O])(-[OH])-[OH])-[CH](-[OH])-[C](=[O])-[NH]-[CH2]-[CH2]-[C](=[O])-[NH]-[CH2]-[CH2]-[S]-[C:1]>>[O-]-[C:1],3,microbial,{'microbial': 3},0,CCCC(=O)[O-],CCCC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)(O)OP(=O)(O)OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)(O)O
+T0163,[O-]-[C:2]=[O:1]>>[OH:1]-[CH2:2],[OH:1]-[CH2:2]>>[O-]-[C:2]=[O:1],3,microbial,{'microbial': 3},0,O=C([O-])C(Cl)(Cl)Cl,OCC(Cl)(Cl)Cl
+T0164,[O-]-[P:1]=[O:2]>>S=[P:1]-[O-:2],[S]=[P:1]-[O-:2]>>[O-]-[P:1]=[O:2],3,microbial,{'microbial': 3},0,COP(=O)([O-])OC,COP([O-])(=S)OC
+T0165,[O:1]=[P:2]-[OH:3]>>C-[O:1]-[P:2]=[O:3],[CH3]-[O:1]-[P:2]=[O:3]>>[O:1]=[P:2]-[OH:3],3,microbial,"{'microbial': 2, 'unspecified': 1}",0,O=P(O)(O)C(O)C(Cl)(Cl)Cl,COP(=O)(O)C(O)C(Cl)(Cl)Cl
+T0166,[OH:1]>>C-C(-C(=O)-O)-[O:1],[CH3]-[CH](-[C](=[O])-[OH])-[O:1]>>[OH:1],3,microbial,"{'unspecified': 2, 'microbial': 1}",0,Cc1cc(Cl)ccc1O,Cc1cc(Cl)ccc1OC(C)C(=O)O
+T0167,[OH:1]>>C-C(-C)-[O:1],[CH3]-[CH](-[CH3])-[O:1]>>[OH:1],3,hydrolytic,"{'hydrolytic': 1, 'unspecified': 1, 'microbial': 1}",0,CC(C)OP(=O)(O)SCc1ccccc1,CC(C)OP(=O)(OC(C)C)SCc1ccccc1
+T0168,[OH:1]>>C-C(=O)-[O:1],[CH3]-[C](=[O])-[O:1]>>[OH:1],3,microbial,"{'hydrolytic': 1, 'microbial': 2}",0,CC(=O)O,CC(=O)OC(C)=O
+T0169,[OH:1]>>C-N-C(=O)-[O:1],[CH3]-[NH]-[C](=[O])-[O:1]>>[OH:1],3,hydrolytic,"{'hydrolytic': 1, 'unspecified': 2}",0,CCSCc1ccccc1O,CCSCc1ccccc1OC(=O)NC
+T0170,[OH:1]>>C/C(=N\[O:1])-c1:c:c:c:c(-C(-F)(-F)-F):c:1,[CH3]/[C](=[N]\[O:1])-[c]1:[cH]:[cH]:[cH]:[c](-[C](-[F])(-[F])-[F]):[cH]:1>>[OH:1],3,metabolic,{'metabolic': 3},0,CO/N=C(\C(=O)O)c1ccccc1CO,CO/N=C(/C(=O)O)c1ccccc1CO/N=C(\C)c1cccc(C(F)(F)F)c1
+T0171,[OH:1]>>Cl-c1:c:c:c2:n:c(-[O:1]):o:c:2:c:1,[Cl]-[c]1:[cH]:[cH]:[c]2:[n]:[c](-[O:1]):[o]:[c]:2:[cH]:1>>[OH:1],3,microbial,"{'microbial': 1, 'unspecified': 2}",0,C[C@@H](Oc1ccc(O)cc1)C(=O)O,C[C@@H](Oc1ccc(Oc2nc3ccc(Cl)cc3o2)cc1)C(=O)O
+T0172,[OH:1]>>F-c1:c(-O-c2:c:c:c:c:c:2-Cl):n:c:n:c:1-[O:1],[F]-[c]1:[c](-[O]-[c]2:[cH]:[cH]:[cH]:[cH]:[c]:2-[Cl]):[n]:[cH]:[n]:[c]:1-[O:1]>>[OH:1],3,metabolic,{'metabolic': 3},0,CO/N=C(\C1=NOCCO1)c1ccccc1O,CO/N=C(/C1=NOCCO1)c1ccccc1Oc1ncnc(Oc2ccccc2Cl)c1F
+T0173,[OH:1]>>O-c1:c:c:c(-[O:1]):c:c:1,[OH]-[c]1:[cH]:[cH]:[c](-[O:1]):[cH]:[cH]:1>>[OH:1],3,microbial,{'microbial': 3},0,Nc1c([N+](=O)[O-])ccc(O)c1Cl,Nc1c([N+](=O)[O-])ccc(Oc2ccc(O)cc2)c1Cl
+T0174,[OH]-[C:1]>>O=C1-C-C-C-C(=O)-C-1-[C:1],[O]=[C]1-[CH2]-[CH2]-[CH2]-[C](=[O])-[CH]-1-[C:1]>>O-[C:1],3,microbial,{'microbial': 3},0,CS(=O)(=O)c1ccc(C(=O)O)c(Cl)c1COCC(F)(F)F,CS(=O)(=O)c1ccc(C(=O)C2C(=O)CCCC2=O)c(Cl)c1COCC(F)(F)F
+T0175,[OH]-[C:2](=[O:1])-[CH2:3]>>O=C(-O)-[CH:2](-[OH:1])-[CH2:3],[O]=[C](-[OH])-[CH:2](-[OH:1])-[CH2:3]>>O-[C:2](=[O:1])-[CH2:3],3,microbial,"{'microbial': 2, 'metabolic': 1}",1,O=C(O)CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,O=C(O)C(O)CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+T0176,[OH]-[C:2](=[O:1])-[c:3]>>O=C(-O)-[CH:2](-[OH:1])-[c:3],[O]=[C](-[OH])-[CH:2](-[OH:1])-[c:3]>>O-[C:2](=[O:1])-[c:3],3,metabolic,"{'metabolic': 2, 'unspecified': 1}",1,O=C(O)c1ccccc1O,O=C(O)C(O)c1ccccc1O
+T0177,[OH]-[C:2]=[O:1]>>C-[CH:2]-[OH:1],[CH3]-[CH:2]-[OH:1]>>O-[C:2]=[O:1],3,microbial,{'microbial': 3},0,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,CC(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+T0178,[OH]-[CH2]-[CH]1-[O]-[CH](-[O]-[c:1])-[CH](-[OH])-[CH](-[OH])-[CH]-1-[OH]>>[cH:1],[cH:1]>>O-C-C1-O-C(-O-[c:1])-C(-O)-C(-O)-C-1-O,3,metabolic,{'metabolic': 3},0,COC(=O)Nc1ccc(OC)cc1COc1nn(-c2ccc(Cl)cc2)cc1O[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,COC(=O)Nc1ccc(OC)cc1COc1ccn(-c2ccc(Cl)cc2)n1
+T0179,[OH]-[CH2]-[CH]1-[O]-[CH](-[S]-[c:1])-[CH](-[OH])-[CH](-[OH])-[CH]-1-[OH]>>O-[c:1],[OH]-[c:1]>>O-C-C1-O-C(-S-[c:1])-C(-O)-C(-O)-C-1-O,3,metabolic,{'metabolic': 3},0,CO/N=C(\C1=NOCCO1)c1ccccc1Oc1ncnc(S[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)c1F,CO/N=C(/C1=NOCCO1)c1ccccc1Oc1ncnc(O)c1F
+T0180,[OH]-[CH:1]-[CH:2]>>[CH:1]=[C:2],[CH:1]=[C:2]>>O-[CH:1]-[CH:2],3,microbial,{'microbial': 3},0,C=C(CC(O)C(C)C(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)(O)OP(=O)(O)OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)(O)O)C(C)C,C=C(C/C=C(/C)C(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)(O)OP(=O)(O)OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)(O)O)C(C)C
+T0181,[OH]-[CH:1]>>Cl-[CH:1],[Cl]-[CH:1]>>O-[CH:1],3,microbial,"{'hydrolytic': 1, 'microbial': 2}",0,O=CO,O=CCl
+T0182,[OH]-[NH:1]>>[NH2:1],[NH2:1]>>O-[NH:1],3,microbial,"{'microbial': 2, 'unspecified': 1}",0,CC(Cc1cccc(C(F)(F)F)c1)NO,CC(N)Cc1cccc(C(F)(F)F)c1
+T0183,[OH]-[P:1]>>N-[P:1],[NH2]-[P:1]>>O-[P:1],3,unspecified,{'unspecified': 3},0,CCOP(=O)(O)Oc1ccccc1C(=O)OC(C)C,CCOP(N)(=O)Oc1ccccc1C(=O)OC(C)C
+T0184,[OH]-[S:1]>>F-[S:1],[F]-[S:1]>>O-[S:1],3,microbial,{'microbial': 3},0,CC(=O)Nc1ccccc1S(=O)(=O)O,CC(=O)Nc1ccccc1S(=O)(=O)F
+T0185,[OH]-[c:1]:[c:2]-[Cl]>>Cl-[c:1]:[cH:2],[Cl]-[c:1]:[cH:2]>>O-[c:1]:[c:2]-Cl,3,metabolic,"{'metabolic': 1, 'unspecified': 2}",0,O=C(O)CCCOc1ccc(O)c(Cl)c1Cl,O=C(O)CCCOc1ccc(Cl)cc1Cl
+T0186,[OH]-[c:1]:[c:2]-[OH]>>O=S(=O)(-[O-])-[c:1]:[cH:2],[O]=[S](=[O])(-[O-])-[c:1]:[cH:2]>>O-[c:1]:[c:2]-O,3,microbial,{'microbial': 3},0,O=C([O-])c1ccc(O)c(O)c1,O=C([O-])c1ccc(S(=O)(=O)[O-])cc1
+T0187,[OH]-[c:1]>>O=C(-[O-])-[c:1],[O]=[C](-[O-])-[c:1]>>O-[c:1],3,microbial,{'microbial': 3},0,Cc1ccc(O)c(O)c1,Cc1ccc(C(=O)[O-])c(O)c1
+T0188,[OH]-[c:1]>>O=S(=O)(-[O-])-[c:1],[O]=[S](=[O])(-[O-])-[c:1]>>O-[c:1],3,microbial,{'microbial': 3},0,CCCCCCCCCCCCc1ccc(O)cc1,CCCCCCCCCCCCc1ccc(S(=O)(=O)[O-])cc1
+T0189,[OH]-[c:2]:[c:1]-[Cl]>>Cl-[c:2]:[cH:1],[Cl]-[c:2]:[cH:1]>>O-[c:2]:[c:1]-Cl,3,metabolic,{'metabolic': 3},0,O=C(O)CCCOc1cc(Cl)c(O)cc1Cl,O=C(O)CCCOc1ccc(Cl)cc1Cl
+T0190,[O]=[C:1](-[OH])-[C:2]>>O=S(=O)(-O)-[C:1](-F)(-F)-[C:2],[O]=[S](=[O])(-[OH])-[C:1](-[F])(-[F])-[C:2]>>O=[C:1](-O)-[C:2],3,oxidative,"{'oxidative': 1, 'unspecified': 2}",1,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+T0191,[O]=[C:1]>>Cl-C(-Cl)(-Cl)-[CH:1],[Cl]-[C](-[Cl])(-[Cl])-[CH:1]>>O=[C:1],3,unspecified,{'unspecified': 3},0,O=C=O,O=CC(Cl)(Cl)Cl
+T0192,[O]=[CH:1]-[CH2:2]>>C-N-[CH2:1]-[CH2:2],[CH3]-[NH]-[CH2:1]-[CH2:2]>>O=[CH:1]-[CH2:2],3,microbial,{'microbial': 3},1,O=CCS(=O)(=O)[O-],CNCCS(=O)(=O)[O-]
+T0193,[O]=[C](-[O-])-[C:1]1-[O]-[c:5]:[c:4]-[CH:3]=[CH:2]-1>>O-c1:[c:1]:[cH:2]:[cH:3]:[c:4]:[c:5]:1,[OH]-[c]1:[c:1]:[cH:2]:[cH:3]:[c:4]:[c:5]:1>>O=C(-[O-])-[C:1]1-O-[c:5]:[c:4]-[CH:3]=[CH:2]-1,3,microbial,{'microbial': 3},0,O=C([O-])C1(O)C=Cc2ccc3ccccc3c2O1,Oc1ccc2ccc3ccccc3c2c1O
+T0194,[O]=[C](-[O-])-[CH2:1]>>[CH3:1],[CH3:1]>>O=C(-[O-])-[CH2:1],3,microbial,{'microbial': 3},0,O=C([O-])CC(=O)c1ccccc1,CC(=O)c1ccccc1
+T0195,[O]=[C](-[O-])/[C](-[OH])=[CH]\[CH]=[CH]/[C](=[O])-[CH:1]>>O-c1:c:c:c:c(-[CH:1]):c:1-O,[OH]-[c]1:[cH]:[cH]:[cH]:[c](-[CH:1]):[c]:1-[OH]>>O=C(-[O-])/C(-O)=C\C=C/C(=O)-[CH:1],3,microbial,{'microbial': 3},0,CC(C(=O)[O-])c1cccc(C(O)C(=O)/C=C\C=C(\O)C(=O)[O-])c1,CC(C(=O)[O-])c1cccc(C(O)c2cccc(O)c2O)c1
+T0196,[O]=[C](-[O-])/[C](-[OH])=[CH]\[CH]=[CH]/[C](=[O])-[c:1]>>O-c1:c:c:c:c(-[c:1]):c:1-O,[OH]-[c]1:[cH]:[cH]:[cH]:[c](-[c:1]):[c]:1-[OH]>>O=C(-[O-])/C(-O)=C\C=C/C(=O)-[c:1],3,microbial,{'microbial': 3},0,O=C([O-])/C(O)=C\C=C/C(=O)c1ccccc1C(=O)[O-],O=C([O-])c1ccccc1-c1cccc(O)c1O
+T0197,[O]=[C](-[OH])-[CH2:1]>>c1:c:c:c(-[CH2:1]):c:c:1,[cH]1:[cH]:[cH]:[c](-[CH2:1]):[cH]:[cH]:1>>O=C(-O)-[CH2:1],3,microbial,{'microbial': 3},0,Cc1cccc(C)c1N(C(=O)CC(=O)O)C(C)C(=O)O,Cc1cccc(C)c1N(C(=O)Cc1ccccc1)C(C)C(=O)O
+T0198,[O]=[C](-[OH])-[CH2]-[C](=[O])-[O]-[CH2]-[CH]1-[O]-[CH](-[O:1])-[CH](-[OH])-[CH](-[OH])-[CH]-1-[OH]>>[OH:1],[OH:1]>>O=C(-O)-C-C(=O)-O-C-C1-O-C(-[O:1])-C(-O)-C(-O)-C-1-O,3,metabolic,{'metabolic': 3},0,Cc1cc(Cl)c(O[C@@H]2O[C@H](COC(=O)CC(=O)O)[C@@H](O)[C@H](O)[C@H]2O)c(Cl)c1,Cc1cc(Cl)c(O)c(Cl)c1
+T0199,[O]=[S](=[O])(-[OH])-[O]-[c:1]:[cH:2]>>O-[c:2]:[cH:1],[OH]-[c:2]:[cH:1]>>O=S(=O)(-O)-O-[c:1]:[cH:2],3,metabolic,{'metabolic': 3},0,O=S(=O)(O)Oc1cccc(C2OC2(Cn2cncn2)c2ccc(F)cc2)c1Cl,Oc1ccc(C2OC2(Cn2cncn2)c2ccc(F)cc2)c(Cl)c1
+T0200,[S:1]-[OH:2]>>F-[S:1]=[O:2],[F]-[S:1]=[O:2]>>[S:1]-[OH:2],3,microbial,{'microbial': 3},0,O=S(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,O=S(=O)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+T0201,[cH:1]:[cH:2]:[cH:3]>>O=C(-O)-[c:2](:[cH:1]):[cH:3],[O]=[C](-[OH])-[c:2](:[cH:1]):[cH:3]>>[cH:1]:[cH:2]:[cH:3],3,microbial,"{'microbial': 1, 'unspecified': 1, 'metabolic': 1}",1,Oc1cccc(O)c1O,O=C(O)c1cc(O)c(O)c(O)c1
+T0202,[cH:1]:[cH:2]:[cH:3]>>O=C(-[O-])-[c:2](:[cH:1]):[cH:3],[O]=[C](-[O-])-[c:2](:[cH:1]):[cH:3]>>[cH:1]:[cH:2]:[cH:3],3,microbial,{'microbial': 3},1,Oc1ccccc1O,O=C([O-])c1ccc(O)c(O)c1
+T0203,[cH:1]:[n:2]>>S=[c:1]:[nH:2],[S]=[c:1]:[nH:2]>>[cH:1]:[n:2],3,microbial,"{'microbial': 2, 'metabolic': 1}",0,c1ccc2scnc2c1,S=c1[nH]c2ccccc2s1
+T0204,[cH:1]>>N-[c:1],[NH2]-[c:1]>>[cH:1],3,microbial,"{'microbial': 1, 'unspecified': 2}",0,COC(=O)NS(=O)(=O)c1ccccc1,COC(=O)NS(=O)(=O)c1ccc(N)cc1
+T0205,[cH:1]>>O=C(-O)-[c:1],[O]=[C](-[OH])-[c:1]>>[cH:1],3,microbial,"{'unspecified': 2, 'microbial': 1}",0,CCc1cncc(C(=O)O)c1,CCc1cnc(C(=O)O)c(C(=O)O)c1
+T0206,[nH:1]>>C-C(-C)-[n:1],[CH3]-[CH](-[CH3])-[n:1]>>[nH:1],3,microbial,{'microbial': 3},0,CCN1CCN(Cc2ccc(Nc3ncc(F)c(-c4cc(F)c5nc(CO)[nH]c5c4)n3)nc2)CC1,CCN1CCN(Cc2ccc(Nc3ncc(F)c(-c4cc(F)c5nc(CO)n(C(C)C)c5c4)n3)nc2)CC1

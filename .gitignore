@@ -1,3 +1,10 @@
 __pycache__/
 *.pyc
 .venv/
+
+# enviPath package exports (106 MB) - obtained under academic access and kept
+# out of git history. The corpus built from them IS committed, in
+# data/processed_tier1/, so every result in the README is reproducible without
+# them. To rebuild from source, re-export the packages from envipath.org into
+# data/Tier1/biotic_eawag/ and run scripts/10_build_tier1_corpus.py.
+data/Tier1/biotic_eawag/*_full.json

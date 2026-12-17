@@ -128,6 +128,27 @@ def main() -> None:
 
     save(reactions, templates, samples, splits, mstats, cstats, OUT)
 
+    # enviPath's own curated rule library, exported for Module III.  It is an
+    # independent published resource rather than something mined from this
+    # project's training split, so it widens candidate generation for chemistry
+    # the mined library does not cover.
+    from envirotrace.envipath import load_packages
+    ep_rules = []
+    for pkg in load_packages(TIER1 / "biotic_eawag"):
+        for r in pkg.rules:
+            ep_rules.append({
+                "rule_id": r.rule_id, "name": r.name, "description": r.description,
+                "forward_smirks": r.forward_smirks,
+                "reverse_smirks": r.reverse_smirks,
+                "package": r.package, "composite": r.composite,
+                "mechanism": r.mechanism,
+            })
+    if ep_rules:
+        import pandas as _pd
+        _pd.DataFrame(ep_rules).drop_duplicates(subset="reverse_smirks").to_csv(
+            OUT / "envipath_rules.csv", index=False)
+        print(f"\n  enviPath curated rules exported: {len(ep_rules)}")
+
     print("\n" + "=" * 78)
     print("CANDIDATE UNIVERSE (Module III retrieval, P4)")
     print("=" * 78)
@@ -135,6 +156,7 @@ def main() -> None:
         TIER1 / "candidate_universe" / "S60_SWISSPEST19.xlsx",
         TIER1 / "biotic_eawag" / "EawagTPandParents.xlsx",
         TIER1 / "abiotic_epa_cts" / "epa_chet_chemicals_all.csv",
+        TIER1 / "biotic_eawag",
     )
     universe.to_csv(OUT / "candidate_universe.csv", index=False)
     print(f"  {len(universe)} retrievable compounds, "

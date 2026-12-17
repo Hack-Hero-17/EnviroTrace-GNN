@@ -1,90 +1,93 @@
 {
   "mining": {
-    "pairs_in": 6322,
-    "mined": 6322,
-    "validated": 4683,
-    "quarantined": 1639,
-    "validation_rate": 0.741,
+    "pairs_in": 8583,
+    "mined": 8583,
+    "validated": 6392,
+    "quarantined": 2191,
+    "validation_rate": 0.745,
     "by_template_radius": {
-      "0": 4057,
-      "1": 626
+      "0": 5545,
+      "1": 847
     },
     "quarantine_reasons": {
-      "reverse template produced no output": 806,
-      "round-trip mismatch (1 candidate(s), substrate not recovered)": 813,
+      "reverse template produced no output": 1024,
+      "round-trip mismatch (1 candidate(s), substrate not recovered)": 1143,
       "no atom correspondence": 6,
+      "round-trip mismatch (2 candidate(s), substrate not recovered)": 14,
       "round-trip mismatch (3 candidate(s), substrate not recovered)": 3,
-      "round-trip mismatch (2 candidate(s), substrate not recovered)": 10,
       "round-trip mismatch (4 candidate(s), substrate not recovered)": 1
     },
-    "mean_site_size": 4.36,
+    "mean_site_size": 4.2,
     "validated_by_mechanism": {
-      "metabolic": 1443,
-      "microbial": 1381,
+      "metabolic": 1324,
+      "microbial": 3356,
       "reductive": 17,
       "oxidative": 78,
       "hydrolytic": 151,
-      "unspecified": 1613
+      "unspecified": 1466
     },
-    "train_reactions_validated": 3278,
-    "distinct_templates_in_train": 1590,
-    "template_classes_kept": 160,
+    "train_reactions_validated": 4474,
+    "distinct_templates_in_train": 2096,
+    "template_classes_kept": 207,
     "min_support": 3,
-    "train_reactions_in_kept_classes": 1727,
+    "train_reactions_in_kept_classes": 2403,
     "template_support_quantiles": {
       "p50": 5,
       "p90": 25,
-      "max": 135
+      "max": 204
     }
   },
   "corpus": {
-    "samples": 3132,
-    "unique_products": 2688,
-    "unique_parents": 1946,
-    "unique_scaffolds": 692,
-    "template_classes": 161,
-    "mean_atoms_per_product": 19.95,
-    "mean_site_atoms": 4.4,
-    "atom_level_labels": 62486,
-    "positive_atom_labels": 13785,
+    "samples": 4321,
+    "unique_products": 3638,
+    "unique_parents": 2706,
+    "unique_scaffolds": 948,
+    "template_classes": 208,
+    "mean_atoms_per_product": 20.09,
+    "mean_site_atoms": 4.2,
+    "atom_level_labels": 86794,
+    "positive_atom_labels": 18151,
     "by_mechanism": {
-      "microbial": 794,
-      "metabolic": 1160,
-      "hydrolytic": 81,
-      "oxidative": 40,
+      "microbial": 2194,
+      "metabolic": 1033,
+      "hydrolytic": 85,
+      "oxidative": 41,
       "reductive": 15,
-      "unspecified": 1042
+      "unspecified": 953
     },
     "by_branch": {
-      "biotic": 1954,
-      "abiotic": 136,
-      "unspecified": 1042
+      "biotic": 3227,
+      "abiotic": 141,
+      "unspecified": 953
     },
     "by_dataset": {
-      "eawag_tp_parents": 130,
-      "epa_cts::CTS Abiotic Hydrolysis": 94,
-      "eawag_bbd": 656,
-      "epa_cts::EPA PFAS": 88,
-      "epa_cts::EFSA MetaPath": 1110,
-      "epa_cts::AMOS Methods & Fact Sheets": 11,
-      "epa_cts::EPA Environmental Chemistry Methods": 77,
-      "epa_cts::Miscellaneous": 942,
-      "reftps": 24
+      "eawag_tp_parents": 122,
+      "epa_cts::CTS Abiotic Hydrolysis": 98,
+      "envipath::EAWAG-BBD": 702,
+      "envipath::EAWAG-SLUDGE": 326,
+      "envipath::EAWAG-SOIL": 862,
+      "eawag_bbd": 169,
+      "epa_cts::EPA PFAS": 90,
+      "epa_cts::EFSA MetaPath": 986,
+      "epa_cts::EPA Environmental Chemistry Methods": 72,
+      "epa_cts::AMOS Methods & Fact Sheets": 10,
+      "epa_cts::Miscellaneous": 859,
+      "reftps": 25
     },
-    "mechanism_labelled_share": 0.667,
-    "degeneracy_index_parents_per_product": 1.165,
-    "products_with_multiple_parents": 333,
-    "products_with_multiple_templates": 245
+    "mechanism_labelled_share": 0.779,
+    "degeneracy_index_parents_per_product": 1.188,
+    "products_with_multiple_parents": 513,
+    "products_with_multiple_templates": 373
   },
   "split_sizes": {
-    "train": 1727,
-    "valid": 703,
-    "test": 702
+    "train": 2403,
+    "valid": 959,
+    "test": 959
   },
   "split_overlap": {
     "scaffold_train_test": 0,
     "product_train_test": 0,
-    "parent_train_test": 78
+    "parent_train_test": 99
   },
   "test_template_coverage": 0.519
 }

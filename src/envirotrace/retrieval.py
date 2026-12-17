@@ -90,6 +90,7 @@ class ScoreWeights:
     w_endpoint: float = 0.4        # a source records it as an applied parent
     w_verified: float = 1.5        # frozen forward check reproduces the product
     template_term: str = "sqrt"    # how Head B's probability enters the score
+    w_aux_rule: float = 0.45       # flat prior for a published rule Head B cannot rank
     w_similarity: float = 1.0      # orders mass-window hits, which have no mechanism
     catalogue_only_penalty: float = 0.0   # kept for ablation; slots now do the work
     merge_pattern: str = "TTTRR"   # how generated and retrieved candidates share slots
@@ -99,7 +100,12 @@ class ScoreWeights:
 class TemplateEngine:
     """Compiled reverse templates, with the match positions they fire at."""
 
-    def __init__(self, templates: Sequence[TemplateClass]):
+    def __init__(self, templates: Sequence[TemplateClass], aux_rules=None):
+        """``aux_rules`` is an independent published library (enviPath's curated
+        biotransformation rules).  Unlike the mined templates it is not derived
+        from this project's training split, so it can propose candidates for
+        chemistry the mined library has no template for - which is half the
+        held-out set."""
         self.templates = list(templates)
         self.by_id = {t.template_id: t for t in self.templates}
         self._rxn: Dict[str, object] = {}
@@ -125,6 +131,25 @@ class TemplateEngine:
                         self._fwd[t.template_id] = fwd
             except Exception:                                      # noqa: BLE001
                 pass
+        # auxiliary published rules, compiled once, in both directions
+        self.aux: List[Tuple[str, str]] = []
+        for r in (aux_rules or []):
+            rid = str(r.get("rule_id") or r.get("name") or f"EP{len(self.aux):04d}")
+            try:
+                rev = AllChem.ReactionFromSmarts(r["reverse_smirks"])
+                if rev is None:
+                    continue
+                rev.Initialize()
+                self._rxn[rid] = rev
+                self._query[rid] = rev.GetReactantTemplate(0)
+                fwd = AllChem.ReactionFromSmarts(r["forward_smirks"])
+                if fwd is not None:
+                    fwd.Initialize()
+                    self._fwd[rid] = fwd
+                self.aux.append((rid, str(r.get("description") or "")))
+            except Exception:                                      # noqa: BLE001
+                continue
+
         self._apply_cache: Dict[Tuple[str, str], List[Tuple[str, Tuple[int, ...]]]] = {}
         self._verify_cache: Dict[Tuple[str, str, str], bool] = {}
         self.total_support = sum(t.support for t in self.templates) or 1
@@ -365,6 +390,7 @@ def retrieve(product_smiles: str,
              weights: Optional[ScoreWeights] = None,
              use_model: bool = True,
              verify: bool = True,
+             use_aux: bool = False,
              catalogue_limit: int = 60,
              verify_budget: int = 6) -> List[Candidate]:
     """Ranked parent hypotheses for one detected product.
@@ -427,6 +453,38 @@ def retrieve(product_smiles: str,
                             mechanism=engine.by_id[tid].mechanism
                             if tid in engine.by_id else mech_name))
 
+    # --- generation 2: the independent published rule library ----------------
+    # MEASURED AND OFF BY DEFAULT.  enviPath's 290 curated rules reproduce only
+    # ~22% of confirmed Eawag-BBD reactions, and on validation they bought
+    # nothing: 'TTTRR' scores identically with and without them (0.573 top-5),
+    # and every slot pattern that gives them places costs 2-10 points because
+    # they displace better candidates.  The branch is kept because it is the
+    # proposal's stated design and the negative result is worth reporting, but
+    # use_aux defaults to False so it does not cost runtime.  They enter on a
+    # flat prior - Head B has no class for them - with Head A scoring the
+    # position each one fires at.
+    if use_aux and engine.aux:
+        for rid, _desc in engine.aux:
+            for parent, match in engine.apply(rid, product_smiles):
+                k = inchikey14(parent)
+                if not k or k == inchikey14(product_smiles) or k in best:
+                    continue
+                s_site = _site_agreement(site_probs, match)
+                in_cat = catalogue.contains(parent) if catalogue else False
+                is_end = catalogue.is_endpoint(parent) if catalogue else False
+                ver = engine.verifies(rid, parent, product_smiles) if verify else False
+                score = (w.w_aux_rule
+                         + w.w_site * s_site
+                         + w.w_similarity * _similarity(product_smiles, parent)
+                         + w.w_catalogue * float(in_cat)
+                         + w.w_endpoint * float(is_end)
+                         + w.w_verified * float(ver))
+                offer(Candidate(parent_smiles=parent, score=score, template_id=rid,
+                                template_prob=0.0, site_score=s_site,
+                                in_catalogue=in_cat, is_endpoint=is_end,
+                                verified=ver, origin="envipath",
+                                mechanism="microbial"))
+
     # --- retrieval: catalogue compounds inside the mass window ---------------
     # These carry no mechanism connecting them to the product, so they rank below
     # every template-generated candidate; they exist to recover parents whose
@@ -470,23 +528,27 @@ def _merge_by_origin(ranked: List[Candidate], pattern: str) -> List[Candidate]:
     pattern 'TTTRR' gives the first three places to template-generated candidates
     and the next two to retrieval, then repeats.
     """
-    gen = [c for c in ranked if c.origin == "template"]
-    ret = [c for c in ranked if c.origin != "template"]
-    if not gen or not ret:
+    lanes = {
+        "T": [c for c in ranked if c.origin == "template"],
+        "E": [c for c in ranked if c.origin == "envipath"],
+        "R": [c for c in ranked if c.origin == "catalogue"],
+    }
+    if sum(1 for v in lanes.values() if v) < 2:
         return ranked
-    out: List[Candidate] = []
-    gi = ri = 0
     pattern = pattern or "TTTRR"
-    while gi < len(gen) or ri < len(ret):
+    pos = {k: 0 for k in lanes}
+    out: List[Candidate] = []
+    total = sum(len(v) for v in lanes.values())
+    while len(out) < total:
         slot = pattern[len(out) % len(pattern)]
-        if slot == "T" and gi < len(gen):
-            out.append(gen[gi]); gi += 1
-        elif slot == "R" and ri < len(ret):
-            out.append(ret[ri]); ri += 1
-        elif gi < len(gen):
-            out.append(gen[gi]); gi += 1
-        elif ri < len(ret):
-            out.append(ret[ri]); ri += 1
+        order = [slot] + [k for k in ("T", "E", "R") if k != slot]
+        for k in order:                      # fall through to any lane with stock
+            if pos[k] < len(lanes[k]):
+                out.append(lanes[k][pos[k]])
+                pos[k] += 1
+                break
+        else:
+            break
     return out
 
 
