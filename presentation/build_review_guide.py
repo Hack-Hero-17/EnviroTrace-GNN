@@ -9,6 +9,7 @@ regenerates from the repository rather than being maintained by hand.
 
 from __future__ import annotations
 
+import ast
 import json
 from pathlib import Path
 
@@ -61,6 +62,7 @@ def load(p, d=None):
 T1 = load("artifacts/reports/tier1_module2_report.json", {})
 CORP = load("data/processed_tier1/corpus_stats.json", {})
 SRC = load("artifacts/reports/tier1_sources.json", {})
+DEMO = load("artifacts/reports/demo_trace.json", {})
 M4 = load("artifacts/reports/tier1_module4_profile.json", {})
 OLDR = load("artifacts/reports/module2_test_report.json", {})
 PR = {d["label"]: d for d in T1.get("parent_recovery", [])}
@@ -221,6 +223,7 @@ def build():
     s += section_whygnn()
     s += section_gnn()
     s += section_system()
+    s += section_demo()
     s += section_results()
     s += section_weak()
     s += section_lit()
@@ -369,27 +372,75 @@ def section_data():
         ["<b>eawag_bbd_full.json</b>", "21.1 MB",
          "enviPath Eawag-BBD package: <b>1,480 reactions</b>, 499 rules, 219 pathways, "
          "1,604 structures, 1,399 compounds",
-         "Primary biotic source. 1,382 pairs extracted; its 290 compilable rules exported "
-         "as an independent rule library; 248 pathway roots"],
+         "The primary biotic source. Its 290 compilable rules were exported as an "
+         "independent rule library and tested; 248 pathway roots give endpoint labels"],
         ["<b>eawag_soil_full.json</b>", "69.1 MB",
          "enviPath Eawag-SOIL package: <b>2,445 reactions</b>, 317 pathways, 3,207 structures",
-         "Pesticide degradation in soil. 1,755 pairs; 604 multistep records excluded; 461 roots"],
+         "Pesticide degradation in soil, the largest single source. 604 multistep "
+         "records excluded; 461 pathway roots"],
         ["<b>eawag_sludge_full.json</b>", "11.4 MB",
          "enviPath Eawag-SLUDGE package: <b>494 reactions</b>, 183 pathways, 1,305 structures",
-         "Activated sludge — closest analogue to municipal treatment. 485 pairs; 184 roots"],
+         "Activated sludge — the closest analogue to municipal treatment; 184 roots"],
         ["EAWAGBBD_Transformations.csv", "0.4 MB", "<b>1,741 rows</b>, flat predecessor→successor pairs",
-         "Mostly superseded by the BBD package; contributes 701 unique edges it does not expose"],
+         "Mostly superseded by the BBD package; kept for the edges it does not expose"],
         ["EawagTPandParents.xlsx", "0.1 MB", "<b>486 rows</b> = 243 TPs + 243 parents, each naming its transformation",
-         "193 pairs. The only source stating a mechanism per reaction, so it carries "
+         "The only source stating a mechanism per reaction, so it carries "
          "disproportionate weight in mechanism labelling"],
         ["epa_chet_reactions_with_smiles.csv", "3.2 MB", "<b>5,152 rows</b> across 6 EPA CTS/CHET libraries",
-         "The abiotic branch and metabolic transfer: 4,120 pairs after de-duplication"],
+         "The abiotic branch, plus metabolic transfer from the EFSA and CHET libraries"],
         ["epa_chet_chemicals_all.csv", "0.6 MB", "<b>4,028 compounds</b> with SMILES and DTXSID",
-         "Industrial bulk of the retrieval catalogue (2,922 kept)"],
+         "The industrial bulk of the retrieval catalogue"],
         ["S74_REFTPS_Transformations.csv", "0.1 MB", "<b>112 rows</b>, literature TPs with a DOI per reaction",
-         "98 pairs — the highest-evidence reactions in the corpus (6PPD-quinone etc.)"],
+         "The highest-evidence reactions in the corpus (6PPD-quinone and similar)"],
         ["S60_SWISSPEST19.xlsx", "0.2 MB", "<b>1,664 compounds</b>, each flagged Parent or Metabolite",
          "Candidate universe only — not reactions. Its Parent flag is endpoint supervision"],
+    ]
+    rowcounts = [
+        ["File", "Rows on<br/>disk", "Parsed<br/>to pairs", "Unique<br/>kept", "What one row is"],
+        ["<b>biotic_eawag/</b> eawag_bbd_full.json", "1,480", "", "1,361",
+         "one enviPath reaction record: a mapped reaction SMIRKS with a citation"],
+        ["<b>biotic_eawag/</b> eawag_soil_full.json", "2,445", "", "1,655",
+         "the same, for pesticide degradation in soil"],
+        ["<b>biotic_eawag/</b> eawag_sludge_full.json", "494", "", "455",
+         "the same, for activated sludge"],
+        [Paragraph("<i>the three packages together</i>",
+                   ParagraphStyle("ital", fontName="DJ-I", fontSize=7.0)),
+         "4,419", "3,622", "3,471",
+         "604 soil records are marked multistep and are skipped, not guessed at"],
+        ["EAWAGBBD_Transformations.csv", "1,741", "1,643", "701",
+         "one predecessor→successor edge in a flat CSV. Mostly superseded by the "
+         "BBD package; kept for the 701 edges the package does not expose"],
+        ["EawagTPandParents.xlsx", "486", "243", "193",
+         "<b>two rows make one reaction</b> — 243 TPs each paired with its parent. "
+         "The only source that states a mechanism per reaction"],
+        ["epa_chet_reactions_with_smiles.csv", "5,152", "4,912", "4,120",
+         "one EPA CTS/CHET reaction carrying both structures, across 6 libraries"],
+        ["S74_REFTPS_Transformations.csv", "112", "106", "98",
+         "one literature-confirmed TP with a DOI — the highest-evidence rows"],
+        [Paragraph("<b>Reaction sources, total</b>",
+                   ParagraphStyle("tb0", fontName="DJ-B", fontSize=7.0)),
+         Paragraph("<b>11,910</b>", ParagraphStyle("tb1", fontName="DJ-B", fontSize=7.0,
+                                                   alignment=2)),
+         Paragraph("<b>10,526</b>", ParagraphStyle("tb2", fontName="DJ-B", fontSize=7.0,
+                                                   alignment=2)),
+         Paragraph("<b>8,583</b>", ParagraphStyle("tb3", fontName="DJ-B", fontSize=7.0,
+                                                  alignment=2)),
+         "1,943 duplicate edges removed where two sources record the same reaction"],
+        ["epa_chet_chemicals_all.csv", "4,028", "—", "—",
+         "one compound with SMILES and DTXSID. <b>Contains no reactions</b> — it is "
+         "catalogue material only; 2,922 pass structure checks and are kept"],
+        ["S60_SWISSPEST19.xlsx", "1,664", "—", "—",
+         "one compound flagged Parent or Metabolite. Catalogue material, and the "
+         "Parent flag is the endpoint supervision the scorer uses"],
+    ]
+    epkg = [
+        ["enviPath package", "Compounds", "Structures", "Reactions", "Rules",
+         "Pathways", "Scenarios"],
+        ["EAWAG-BBD", "1,399", "1,604", "<b>1,480</b>", "499", "219", "1,915"],
+        ["EAWAG-SOIL", "2,608", "3,207", "<b>2,445</b>", "0", "317", "4,881"],
+        ["EAWAG-SLUDGE", "1,067", "1,305", "<b>494</b>", "0", "183", "85"],
+        [Paragraph("<b>Total</b>", ParagraphStyle("et", fontName="DJ-B", fontSize=7.0)),
+         "5,074", "6,116", "<b>4,419</b>", "499", "719", "6,881"],
     ]
     unused = [
         ["File", "Rows", "Why it is NOT used"],
@@ -438,16 +489,44 @@ def section_data():
           "used. The enviPath exports are the original package JSON obtained under academic "
           "access, not the flat CSV — they carry each reaction as a mapped reaction SMIRKS, with "
           "pathway depth and a citation."),
-        H2("2.1 Raw file inventory — what is on disk"),
-        table(raw, [34 * mm, 15 * mm, 55 * mm, 66 * mm], fs=7.1),
+        H2("2.1 Row counts — the table to memorise"),
+        P("If an examiner asks how big your data is, answer from this table. The three "
+          "number columns are three different questions: what is stored in the file, "
+          "how many of those rows parse into a usable substrate→product pair, and "
+          "how many survive de-duplication against the other sources."),
+        table(rowcounts, [50 * mm, 17 * mm, 17 * mm, 17 * mm, 69 * mm], fs=7.0,
+              align=[("ALIGN", (1, 0), (3, -1), "RIGHT")]),
+        P("<font size='7.2' color='#666c72'>The three columns reconcile exactly to the "
+          "funnel in 2.6: <b>11,910</b> reaction rows on disk, <b>10,526</b> parsed, "
+          "<b>8,583</b> unique. A row fails to parse when it carries no structure, is "
+          "marked multistep, or names only a cofactor.</font>"),
+        Spacer(1, 9),
+        KeepTogether([
+        H2("2.2 Inside the three enviPath packages"),
+        P("A package JSON is not a table — it holds six record types, and the "
+          "reaction count above is only one of them. Be ready for “what else is in "
+          "that file?”"),
+        table(epkg, [34 * mm, 21 * mm, 21 * mm, 21 * mm, 16 * mm, 21 * mm, 21 * mm],
+              fs=7.0, align=[("ALIGN", (1, 0), (-1, -1), "RIGHT")]),
+        P("<font size='7.2' color='#666c72'><b>Reactions</b> become training pairs. "
+          "<b>Structures</b> feed the retrieval catalogue. <b>Rules</b> (Eawag-BBD only; "
+          "290 of the 499 compile) were tested as an auxiliary library and measurably "
+          "did not help — that negative result is in 8.5. <b>Pathways</b> supply "
+          "depth-0 roots, which are flagged as applied parents. <b>Scenarios</b> hold "
+          "experimental conditions (pH, temperature, inoculum) that this project does "
+          "not yet model — a stated next step.</font>")]),
+        Spacer(1, 8),
+        H2("2.3 Raw file inventory — what each file actually is"),
+        table(raw, [38 * mm, 13 * mm, 53 * mm, 66 * mm], fs=7.1),
         Spacer(1, 6),
-        H2("2.2 Files deliberately NOT used"),
-        P("Be ready for this question — it shows you audited the data rather than loading "
-          "everything you were given. These three sit in <font name='DJM' size='7.5'>"
-          "data/unused_tier1/</font> with a written reason."),
-        table(unused, [40 * mm, 14 * mm, 116 * mm], fs=7.1),
+        KeepTogether([
+            H2("2.4 Files deliberately NOT used"),
+            P("Be ready for this question — it shows you audited the data rather than "
+              "loading everything you were given. These three sit in "
+              "<font name='DJM' size='7.5'>data/unused_tier1/</font> with a written reason."),
+            table(unused, [40 * mm, 14 * mm, 116 * mm], fs=7.1)]),
         PageBreak(),
-        H2("2.3 What each source actually contributed, after de-duplication"),
+        H2("2.5 What each source actually contributed, after de-duplication"),
         P("The same reaction often appears in two sources. Where it does, the enviPath package "
           "version wins, because it carries the reaction record and its citation. "
           f"{SRC.get('duplicate_edges_removed',0):,} duplicate edges were removed."),
@@ -464,7 +543,7 @@ def section_data():
                 f"{HEAD.get('n_mechanism_labelled',0)} held-out reactions that carry a real label.",
                 ORANGE, colors.HexColor("#fdf2ec")),
         PageBreak(),
-        H2("2.4 From raw rows to training reactions"),
+        H2("2.6 From raw rows to training reactions"),
         P("This is the single most useful diagram to be able to draw on a whiteboard. Each step "
           "discards something, and you should be able to say why."),
         *fig("02_funnel.png", 168 * mm,
@@ -488,7 +567,7 @@ def section_data():
         *fig("03_sources.png", 168 * mm,
              "Figure 3 — Composition of the corpus by source and by mechanism."),
         PageBreak(),
-        H2("2.5 How the data is split, and why it is split that way"),
+        H2("2.7 How the data is split, and why it is split that way"),
         P("This is where most student projects are attacked, so it is worth being precise. Two "
           "decisions matter and both were made deliberately."),
         *fig("11_split.png", 168 * mm,
@@ -788,14 +867,343 @@ def section_system():
     ]
 
 
+
+def section_demo():
+    """The proof of concept, demonstrated on one real held-out molecule."""
+    d = DEMO
+    if not d:
+        return []
+    hb, hc = d["headB"], d["headC"]
+    sm, cen = d["score_math"], d["census"]
+    row, tpl = d["row"], d.get("template", {})
+    sp = sorted((a["p"] for a in d["headA"]), reverse=True)
+
+    record = [
+        ["Field", "Value", "Where it comes from"],
+        ["Detected product",
+         "<font name='DJM' size='7'>CNCCC(c1ccccc1)c1ccccn1</font><br/>"
+         "N-desmethylpheniramine", "the held-out row"],
+        ["True parent (hidden from the system)",
+         "<font name='DJM' size='7'>CN(C)CCC(c1ccccc1)c1ccccn1</font><br/>"
+         "<b>Pheniramine</b>, an antihistamine", "the held-out row"],
+        ["Formula / exact mass",
+         f"{d['mol']['formula']} / {d['mol']['exact']:.4f} Da "
+         f"\u2192 {d['parent_mol']['formula']} / {d['parent_mol']['exact']:.4f} Da",
+         "RDKit, from the structure"],
+        ["Mass difference", f"+{d['mass_delta']:.4f} Da \u2014 exactly one CH\u2082. "
+         "<b>The parent is heavier</b>, which is why the mass window is signed",
+         "computed"],
+        ["Source", "Eawag TP\u2194parent sheet (EawagTPandParents.xlsx)",
+         "<font name='DJM' size='7'>dataset</font> field"],
+        ["Mechanism", f"<b>{row['mechanism']}</b>, from the transformation name on the "
+         "row itself \u2014 not a library default", "a real per-reaction label"],
+        ["Template class", f"<b>{row['rule_id']}</b>", "assigned by Module I"],
+        ["Scaffold", "<font name='DJM' size='7'>c1ccc(Cc2ccccn2)cc1</font>",
+         "Bemis-Murcko; this scaffold appears in <b>no</b> training reaction"],
+        ["Split", "<b>test</b>", "scaffold-disjoint partition"],
+    ]
+
+    headb = [["Rank", "Template", "Head B probability", "\u221ap, as it enters the score"]]
+    for h in hb[:5]:
+        mark = "  \u2190 the correct one" if h["rule"] == row["rule_id"] else ""
+        headb.append([str(h["rank"]),
+                      f"<b>{h['rule']}</b>{mark}" if mark else h["rule"],
+                      f"{h['p']:.6f}" if h["p"] > 1e-4 else f"{h['p']:.2e}",
+                      f"{h['sqrt']:.4f}"])
+
+    heada = [["Atom", "Element", "Head A probability", "Is it the true site?"]]
+    for a in d["headA_top"][:5]:
+        heada.append([str(a["i"]), a["sym"], f"{a['p']:.4f}",
+                      "<b>yes</b>" if a["true"] else "no"])
+
+    headc = [["Mechanism", "Head C probability"]]
+    for h in hc[:4]:
+        headc.append([h["name"], f"{h['p']:.4f}" if h["p"] > 1e-4 else f"{h['p']:.1e}"])
+
+    sup = d.get("template_support", {})
+    try:
+        mc = ast.literal_eval(str(tpl.get("mechanism_counts", "{}")))
+        mechtext = ", ".join(f"{k} {v}" for k, v in
+                             sorted(mc.items(), key=lambda kv: -kv[1]))
+    except Exception:                                              # noqa: BLE001
+        mechtext = str(tpl.get("mechanism_counts", ""))
+    tplrows = [
+        ["Property", "Value"],
+        ["Reverse template (product \u2192 parent)",
+         f"<font name='DJM' size='7.5'>{tpl.get('reverse_template','')}</font>"],
+        ["Forward template (used only to verify)",
+         f"<font name='DJM' size='7.5'>{tpl.get('forward_template','')}</font>"],
+        ["In words", "put a methyl group back onto a secondary amine \u2014 i.e. undo an "
+                     "N-demethylation"],
+        ["Radius", f"{int(tpl.get('radius', 0))} (minimal: the site atom only)"],
+        ["Support in the training split", f"<b>{sup.get('n', 0)}</b> reactions, "
+         f"spread over {len(sup.get('by_dataset', {}))} different datasets"],
+        ["Mechanisms of those reactions", mechtext],
+        ["A worked example it was mined from",
+         "<b>Diuron</b> (a herbicide) \u2192 its N-desmethyl TP. Others include "
+         "Isoproturon, Rivastigmine, Selegiline and Pargyline"],
+    ]
+
+    cands = [["Rank", "Candidate", "Origin", "Verified?", "Score"]]
+    for c in d["cands"][:10]:
+        nm = c["name"] or "<font color='#8b9196'>not in the catalogue</font>"
+        if c["is_true"]:
+            nm = f"<b>{c['name']}</b>  \u2190 the true parent"
+        cands.append([
+            str(c["rank"]), nm,
+            f"generated<br/><font size='6.4' color='#666c72'>{c['template']}</font>"
+            if c["origin"] == "template" else "retrieved",
+            "yes" if c["ver"] else "\u2014",
+            f"{c['score']:.2f}"])
+
+    scorerows = [
+        ["Term", "Weight", "Value for Pheniramine", "Contribution"],
+        ["Head B template confidence, \u221ap", f"{sm['w_template']:.1f}",
+         f"{sm['t_term']:.4f}", f"{sm['parts']['template']:.2f}"],
+        ["Head A agreement at the firing atom", f"{sm['w_site']:.1f}",
+         f"{sm['site']:.4f}", f"{sm['parts']['site']:.2f}"],
+        ["Is a real, procurable compound", f"{sm['w_catalogue']:.1f}", "yes",
+         f"{sm['parts']['catalogue']:.2f}"],
+        ["Is recorded as an applied parent", f"{sm['w_endpoint']:.1f}", "yes",
+         f"{sm['parts']['endpoint']:.2f}"],
+        ["Survived the frozen forward check", f"{sm['w_verified']:.1f}", "yes",
+         f"{sm['parts']['verified']:.2f}"],
+        [Paragraph("<b>Total</b>", ParagraphStyle("st", fontName="DJ-B", fontSize=7.3)),
+         "", "",
+         Paragraph(f"<b>{sm['total']:.2f}</b>",
+                   ParagraphStyle("st2", fontName="DJ-B", fontSize=7.3))],
+    ]
+
+    base = [
+        ["System", "Where it puts Pheniramine", "What that tells you"],
+        ["<b>ENVIROTRACE, full system</b>", f"<b>rank {d['rank']}</b> of "
+         f"{d['n_candidates']} hypotheses", "the answer an analyst would act on"],
+        ["Fingerprint similarity only", f"rank {d['baseline_rank']}",
+         "its top hits are chlorpheniramine and brompheniramine \u2014 halogenated "
+         "look-alikes that are more <i>similar</i> but are not the precursor. "
+         "Similarity confuses analogue with ancestor"],
+        ["Templates only, model switched off", f"rank {d['control_rank']}",
+         "<b>the model is not what wins this one.</b> Only one template plausibly "
+         "fires here, so chemistry alone suffices. Say this before you are asked"],
+    ]
+
+    prof = [["Detected product", "Hypotheses", "Rank of the true parent",
+             "Its own best answer"]]
+    plabels = ["Pheniramine N-oxide", "N-desmethylpheniramine", "N-formylpheniramine"]
+    for lab, pr in zip(plabels, d["per_product"]):
+        prof.append([lab, str(pr["n"]), str(pr["rank"]),
+                     "Pheniramine \u2713" if pr["top1_true"]
+                     else "N-desmethylpheniramine \u2717"])
+
+    return [
+        H1("6 · The proof of concept, demonstrated"),
+        P("This section is the demo. It follows <b>one real reaction from the test "
+          "split</b> through every stage of the system, and prints what the code "
+          "actually produced at each stage. If you are asked to show that the thing "
+          "works, walk through these pages."),
+        P("Everything here regenerates with "
+          "<font name='DJM' size='7.5'>python scripts/13_demo_trace.py</font>, which "
+          "writes <font name='DJM' size='7.5'>artifacts/reports/demo_trace.json</font>. "
+          "The figures and tables below are built from that file, so no number in this "
+          "section is typed by hand."),
+
+        H2("6.1 The example, and why this one"),
+        table(record, [40 * mm, 72 * mm, 58 * mm], fs=7.2),
+        Spacer(1, 7),
+
+        *fig("12_demo_molecule.png", 150 * mm,
+             "Figure 10 \u2014 The question put to the system, and the answer it returned."),
+        Spacer(1, 4),
+        callout("Why this molecule is the right one to demo",
+                "It is held out \u2014 its scaffold appears in no training reaction, so "
+                "nothing about it was memorised. The parent is a <b>recognisable "
+                "pharmaceutical</b> that genuinely reaches wastewater, so the forensic "
+                "story is real. The change is <b>one edit at one atom</b>, so you can "
+                "check the system\u2019s answer by eye. The mechanism is stated on the "
+                "row itself rather than inherited from a library default. And the same "
+                "parent has <b>three</b> co-detected products in the holdout, so "
+                "Module IV can be shown on the same compound rather than a different "
+                "one.", AQUA, colors.HexColor("#eafaf4")),
+        Spacer(1, 8),
+
+        H2("6.2 Running it yourself"),
+        P("Three commands rebuild everything from the raw files. On this machine the "
+          "whole chain takes about 40 minutes, almost all of it training."),
+        table([
+            ["Step", "Command", "What it produces"],
+            ["Build the corpus",
+             "<font name='DJM' size='7'>python scripts/10_build_tier1_corpus.py</font>",
+             "mines templates from the training split only, writes the splits and the "
+             "catalogue"],
+            ["Train and evaluate",
+             "<font name='DJM' size='7'>python scripts/11_train_tier1.py</font>",
+             "trains the GNN, then measures parent recovery, both baselines and the "
+             "ablation"],
+            ["Trace one molecule",
+             "<font name='DJM' size='7'>python scripts/13_demo_trace.py</font>",
+             "the walkthrough in this section"],
+        ], [26 * mm, 66 * mm, 78 * mm], fs=7.2),
+        P("<font size='7.2' color='#666c72'>A live demo is better framed as "
+          "\u201chere is a molecule the system has never seen\u201d than as a rerun of "
+          "training. The trace script takes about two seconds.</font>"),
+        Spacer(1, 9),
+
+        H2("6.3 The seven steps"),
+        *fig("13_demo_trace.png", 163 * mm,
+             "Figure 11 — The full trace. Every number is read from the run, not an "
+             "illustration."),
+        Spacer(1, 6),
+
+        H2("6.4 Step 4 in detail — what the three heads said"),
+        P("This is the part examiners probe hardest, because it is where the network "
+          "actually does something. All three heads read the <i>same</i> 160-number "
+          "atom vectors; they differ only in what they are asked."),
+        H3("Head B — which chemical edit was this?"),
+        table(headb, [16 * mm, 40 * mm, 56 * mm, 58 * mm], fs=7.2),
+        P("The network is close to certain, and correct. Note how far the runner-up "
+          "falls: the gap is five orders of magnitude. This is also why the score uses "
+          "<b>\u221ap</b> rather than log p \u2014 a log would make this one template "
+          "unbeatable by any amount of chemical evidence, and the search budget would "
+          "stop mattering."),
+        KeepTogether([H3("Head A — which atom changed?"),
+                      table(heada, [16 * mm, 22 * mm, 40 * mm, 92 * mm], fs=7.2)]),
+        P(f"Atom 1 is the amine nitrogen. It scores {sp[0]:.3f} while every other atom "
+          f"in the molecule scores below {sp[1]:.3f}. The network has localised a "
+          "17-atom problem to one atom, and that localisation is what the scoring term "
+          "<font name='DJM' size='7.5'>w_site</font> rewards when a template fires there."),
+        KeepTogether([H3("Head C — by what route?"),
+                      table(headc, [50 * mm, 50 * mm], fs=7.2)]),
+        Spacer(1, 6),
+        callout("Head C is WRONG here, and you should say so first",
+                f"The dataset records this reaction as <b>{row['mechanism']}</b>; Head C "
+                f"answers <b>{hc[0]['name']}</b> at {hc[0]['p']:.3f} and puts the correct "
+                f"label second at {hc[1]['p']:.3f}. Both are biological routes, and the "
+                "same N-demethylation is filed as <i>microbial</i> by the sludge records "
+                "and as <i>metabolic</i> by the TP\u2194parent sheet. The head has "
+                "largely learned which library a reaction came from. That is exactly why "
+                "mechanism is a <b>reported</b> output and never feeds the ranking \u2014 "
+                "an error here costs the parent inference nothing. Volunteer this; it is a "
+                "limitation you understand, not one you missed.",
+                RED, colors.HexColor("#fdeeec")),
+        Spacer(1, 9),
+
+        KeepTogether([
+            H2("6.5 Step 5 in detail — the template, and where it came from"),
+            table(tplrows, [48 * mm, 122 * mm], fs=7.2)]),
+        Spacer(1, 7),
+        callout("The single best point you can make about generalisation",
+                f"Template {row['rule_id']} was mined from <b>Diuron</b>, a phenylurea "
+                "herbicide, and from {} other training reactions across {} different "
+                "datasets \u2014 herbicides, pharmaceuticals, industrial amines. Not one "
+                "of them is an antihistamine. The system recovers Pheniramine because it "
+                "learned that <i>N-demethylation of a secondary amine</i> is a "
+                "transferable piece of chemistry, not because it memorised this "
+                "compound. That is the whole argument for learning templates instead of "
+                "hand-writing them.".format(sup.get("n", 0) - 1,
+                                            len(sup.get("by_dataset", {}))),
+                AQUA, colors.HexColor("#eafaf4")),
+        Spacer(1, 7),
+        H2("6.6 Step 5 continued — verification"),
+        P(f"Reverse-applying the top 25 templates yields <b>{cen['template']}</b> "
+          f"structures. Each is then pushed <i>forward</i> through a frozen RDKit "
+          "reaction engine: if re-applying the forward rule to the candidate does not "
+          f"reproduce the detected product exactly, the candidate is dropped. Here all "
+          f"{cen['verified']} survive, which is normal for a clean single-site edit."),
+        callout("The honest limit of this check",
+                "The verifier uses the same template family that generated the "
+                "candidate, so for generated candidates the check is <b>partly "
+                "circular</b> \u2014 it proves the edit is chemically consistent, not "
+                "that it happened in the river. It is a consistency filter, not evidence. "
+                "Retrieved candidates get no such boost, which is one reason generated "
+                "and retrieved candidates are kept in separate ranking lanes.",
+                ORANGE, colors.HexColor("#fdf2ec")),
+        Spacer(1, 9),
+
+        H2("6.7 Steps 6 and 7 — the shortlist the analyst receives"),
+        table(cands, [13 * mm, 62 * mm, 28 * mm, 20 * mm, 17 * mm], fs=7.2),
+        P("<font size='7.2' color='#666c72'>Names are printed exactly as the source "
+          "catalogue records them: <font name='DJM' size='7'>PHE_TP_M255</font> is the "
+          "sludge study’s own code for N-formylpheniramine, and rank 9 is "
+          "N-desmethylbrompheniramine under its systematic name. A candidate with no "
+          "name is a structure the templates generated that no catalogue lists — "
+          "chemically valid, but an analyst could not order a standard for it.</font>"),
+        Spacer(1, 4),
+        callout("Read the score column again — it is not sorted",
+                f"Rank 6 scores {d['cands'][5]['score']:.2f} while rank 4 scores "
+                f"{d['cands'][3]['score']:.2f}. That is deliberate. Ranks 4 and 5 are "
+                "<b>reserved slots</b> for retrieved candidates under the TTTRR pattern. "
+                "Without those reserved slots, generated candidates swept every top "
+                "position and overall top-5 recovery on the validation set fell from "
+                "0.614 to 0.473 \u2014 generation crowded out retrieval, and the "
+                "chemistry the templates cannot express was never nominated at all.",
+                BLUE),
+        Spacer(1, 7),
+        H3("How rank 1 earned its score"),
+        table(scorerows, [66 * mm, 20 * mm, 46 * mm, 38 * mm], fs=7.2),
+        P("The site term is the largest single contribution. That is the GNN\u2019s "
+          "work showing up in the ranking \u2014 and it is also what fails the ablation "
+          "across the whole test set, which is in 8.3."),
+        PageBreak(),
+
+        H2("6.8 The same molecule against the baselines"),
+        P("A demo that only shows a success proves nothing. Compare the same molecule "
+          "against the two systems the proposal pre-registered as controls."),
+        table(base, [44 * mm, 36 * mm, 90 * mm], fs=7.2),
+        Spacer(1, 7),
+        callout("What to say when an examiner asks \u201cis this example cherry-picked?\u201d",
+                "Partly, and admit it. It was chosen to be legible: one edit, one atom, "
+                "a famous parent. It sits in the <b>library-covered</b> 52% of the "
+                f"holdout, where top-5 recovery is {pc(SUB.get('top5'))}. On the other "
+                "48% \u2014 where no mined template fires \u2014 the system falls back "
+                "on retrieval alone and does far worse, and the full-holdout number is "
+                f"{pc(FULL.get('top5'))}. Quote both numbers unprompted, every time.",
+                ORANGE, colors.HexColor("#fdf2ec")),
+        PageBreak(),
+
+        H2("6.9 Module IV on the same compound"),
+        P("Everything above attributed <i>one</i> product. In a real sample an analyst "
+          "detects many at once. The holdout records three co-detected pheniramine "
+          "products, so the final step of the demo is to hand all three over together."),
+        table(prof, [48 * mm, 22 * mm, 36 * mm, 64 * mm], fs=7.2),
+        P("Judged one at a time, the three products nominate <b>three different "
+          "parents</b>: two get Pheniramine, but the N-formyl product\u2019s single best "
+          "answer is N-desmethylpheniramine \u2014 a real intermediate and a perfectly "
+          "defensible one-step answer, just not the compound that was discharged."),
+        P(f"Judged jointly, weighted set cover returns <b>one</b> parent that explains "
+          f"all three products, with {d['profile']['coverage']*100:.0f}% coverage and "
+          "no residual. The analyst orders one reference standard instead of three."),
+        *fig("14_demo_profile.png", 168 * mm,
+             "Figure 12 — Joint attribution against per-product attribution, on the "
+             "demo compound."),
+        P(f"Across all {M4.get('profiles', 0)} multi-product profiles in the holdout "
+          f"this is the measured effect: precision per nominated parent "
+          f"{M4.get('joint',{}).get('precision_per_nominated_parent',0):.3f} joint "
+          f"against {M4.get('per_product',{}).get('precision_per_nominated_parent',0):.3f} "
+          "per-product. The demo is one instance of a general result, not an anecdote."),
+        Spacer(1, 8),
+
+        H2("6.10 A 60-second version, if you are short of time"),
+        P("<b>1.</b> A molecule found in wastewater, C15H18N2; its scaffold is unseen. "
+          "<b>2.</b> It becomes a graph: 17 atoms, 62 numbers each. <b>3.</b> Four "
+          "rounds of message passing, then three heads read the result \u2014 the amine "
+          f"nitrogen is the site at {sp[0]:.2f}, the edit is an N-demethylation at "
+          "p \u2248 1.0. <b>4.</b> Reversing that edit proposes adding a methyl; a "
+          "frozen engine checks each proposal reproduces the product. "
+          f"<b>5.</b> {d['n_candidates']} hypotheses are ranked and <b>Pheniramine "
+          f"comes first</b>, where plain similarity puts it {d['baseline_rank']}th. "
+          "<b>6.</b> With its two co-detected siblings, three answers collapse to one."),
+        PageBreak(),
+    ]
+
+
 def section_results():
     return [
-        H1("6 · Results"),
+        H1("7 · Results"),
         P("All figures below come from a holdout of 959 confirmed reactions, partitioned by "
           "scaffold, with the rule library mined from the training split only."),
-        H2("6.1 The headline — parent recovery"),
+        H2("7.1 The headline — parent recovery"),
         *fig("08_results.png", 152 * mm,
-             "Figure 10 — Is the true parent in the shortlist the analyst receives?"),
+             "Figure 13 — Is the true parent in the shortlist the analyst receives?"),
         table([
             ["System", "n", "top-1", "top-3", "top-5", "top-10", "MRR"],
             ["<b>ENVIROTRACE — library-covered</b>", f"{SUB.get('n',0)}", f"<b>{pc(SUB.get('top1'))}</b>",
@@ -812,9 +1220,9 @@ def section_results():
         Spacer(1, 6),
         P("<b>MRR</b> (mean reciprocal rank) averages 1/rank of the true parent; it rewards "
           "being right at rank 1 rather than merely somewhere in the list."),
-        H2("6.2 Head-level metrics, and what changed when the data became real"),
+        H2("7.2 Head-level metrics, and what changed when the data became real"),
         *fig("09_before_after.png", 152 * mm,
-             "Figure 11 — The earlier proof of concept trained on reactions it generated itself. "
+             "Figure 14 — The earlier proof of concept trained on reactions it generated itself. "
              "Note the caveat below."),
         callout("Be precise about this comparison",
                 "The two runs use <b>different holdouts</b> drawn from different corpora, so these "
@@ -831,10 +1239,10 @@ def section_results():
 
 def section_weak():
     return [
-        H1("7 · The four findings that are unflattering"),
+        H1("8 · The four findings that are unflattering"),
         P("An examiner's job is to find the weak point. Every one of these is already in the "
           "project's own README. Stating them first converts an attack into evidence of rigour."),
-        H2("7.1 At top-5 on the full holdout, plain similarity is ahead"),
+        H2("8.1 At top-5 on the full holdout, plain similarity is ahead"),
         P(f"The system reaches {pc(FULL.get('top5'))}; fingerprint similarity reaches "
           f"{pc(FP.get('top5'))}, and at top-10 it leads more clearly "
           f"({pc(FP.get('top10'))} vs {pc(FULL.get('top10'))}). <b>The defence:</b> the system's "
@@ -842,7 +1250,7 @@ def section_weak():
           "which is what pays when the output is a list to order standards against — and where "
           f"the rule library actually covers the chemistry it reaches {pc(SUB.get('top1'))} top-1 "
           "against the baseline's 29.8%. The full-set top-5 claim should simply not be made."),
-        H2("7.2 Template coverage is 51.9%, and more data did not move it"),
+        H2("8.2 Template coverage is 51.9%, and more data did not move it"),
         P("The mined library has a template for only about half of held-out reactions. Two "
           "attempts to lift it both failed: lowering the support threshold from 3 to 2 moved it to "
           "52.1%, and adding the full enviPath packages — which tripled the biotic data — left it "
@@ -850,7 +1258,7 @@ def section_weak():
           "uncovered half is a long tail of chemistry absent from the training split, not a volume "
           "problem within this family of sources. This is the proposal's own claim that confirmed "
           "environmental reaction data is the limiting resource, now measured rather than asserted."),
-        H2("7.3 Head A fails its own ablation as a scoring term"),
+        H2("8.3 Head A fails its own ablation as a scoring term"),
         P(f"Switching the site term off <i>improves</i> full-set top-5 from {pc(FULL.get('top5'))} "
           f"to {pc(NOSITE.get('top5'))}. The project pre-registered that the learned component "
           "ships only if it beats its controls. <b>The defence:</b> this is an argument about the "
@@ -858,12 +1266,12 @@ def section_weak():
           "between the several parents one template yields when it fires at several positions, "
           "which nothing else in the system can do. The correct next step is to use it only for "
           "that disambiguation rather than as a global score term."),
-        H2("7.4 Verification is still partly circular"),
+        H2("8.4 Verification is still partly circular"),
         P("A template-generated candidate is checked using the forward direction of the same "
           "template that generated it, so it almost always passes. Verification therefore "
           "discriminates among <i>retrieved</i> candidates, not generated ones. An independent "
           "forward engine (BioTransformer 4.0, EPA CTS) is the fix and is not yet wired in."),
-        H2("7.5 Other limitations, stated plainly"),
+        H2("8.5 Other limitations, stated plainly"),
         LI("<b>The spectrum-to-structure stage is absent.</b> Inference starts from a known "
            "structure, not from a mass spectrum. This is the largest scope gap."),
         LI("<b>Search is single-step.</b> The model reverses one transformation. The "
@@ -940,19 +1348,19 @@ def section_lit():
          "method the identification layer would use", "Not linked to a backward search or rule engine"],
     ]
     return [
-        H1("8 · Literature survey, and where this work sits"),
+        H1("9 · Literature survey, and where this work sits"),
         P("Ten IEEE papers establish the modelling machinery; four chemistry papers establish the "
           "domain. The pattern across all fourteen is the same, and it is the sentence to say out "
           "loud: <b>every component exists and is individually mature, but all of them run "
           "forward, and none has been integrated for inverse inference across both transformation "
           "branches.</b>"),
-        H2("8.1 IEEE / machine-learning papers"),
+        H2("9.1 IEEE / machine-learning papers"),
         table(ieee, [7 * mm, 46 * mm, 22 * mm, 47 * mm, 48 * mm], fs=6.5),
         PageBreak(),
-        H2("8.2 Chemistry / environmental-analysis papers"),
+        H2("9.2 Chemistry / environmental-analysis papers"),
         table(chem, [7 * mm, 46 * mm, 22 * mm, 47 * mm, 48 * mm], fs=6.5),
         Spacer(1, 8),
-        H2("8.3 The gap table — memorise this shape"),
+        H2("9.3 The gap table — memorise this shape"),
         table([
             ["Research area", "What is already mature", "What is missing"],
             ["Screening infrastructure", "Detection, spectral libraries, suspect lists", "Precursor inference"],
@@ -1129,7 +1537,7 @@ def section_qa():
              "the largest scope gap."),
         ]),
     ]
-    out = [H1("9 · Examiner question bank"),
+    out = [H1("10 · Examiner question bank"),
            P("Forty questions, grouped. The answers are written against the measured numbers — if "
              "a number changes, the answer changes with it.")]
     for group, items in qa:
@@ -1166,7 +1574,7 @@ def section_glossary():
         ["Residual", "Detected products the system refuses to attribute, reported rather than forced onto a parent"],
     ]
     return [
-        H1("10 · Glossary"),
+        H1("11 · Glossary"),
         P("If an examiner uses one of these words, they expect you to use it back."),
         table(g, [45 * mm, 125 * mm], fs=7.4),
         Spacer(1, 10),

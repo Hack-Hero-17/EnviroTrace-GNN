@@ -1,0 +1,1886 @@
+{
+ "row": {
+  "product": "CNCCC(c1ccccc1)c1ccccn1",
+  "parent": "CN(C)CCC(c1ccccc1)c1ccccn1",
+  "parent_name": "Pheniramine",
+  "mechanism": "metabolic",
+  "rule_id": "T0009",
+  "dataset": "eawag_tp_parents",
+  "scaffold": "c1ccc(Cc2ccccn2)cc1",
+  "n_atoms": 17,
+  "mass": 226.147,
+  "evidence": "",
+  "mech_evidence": "transformation_name",
+  "sites": [
+   1
+  ]
+ },
+ "mol": {
+  "formula": "C15H18N2",
+  "mw": 226.323,
+  "exact": 226.146998576,
+  "heavy": 17,
+  "bonds": 18,
+  "rings": 2,
+  "inchikey": "GDCVFNAQLOMGMS-UHFFFAOYSA-N",
+  "ik14": "GDCVFNAQLOMGMS"
+ },
+ "parent_mol": {
+  "formula": "C16H20N2",
+  "exact": 240.16264864,
+  "heavy": 18,
+  "inchikey": "IJHNSHDBIRRJRN-UHFFFAOYSA-N",
+  "ik14": "IJHNSHDBIRRJRN"
+ },
+ "mass_delta": 14.015650063999999,
+ "graph": {
+  "n_nodes": 17,
+  "node_dim": 62,
+  "n_edges": 36,
+  "edge_dim": 8
+ },
+ "headB": [
+  {
+   "rank": 1,
+   "rule": "T0009",
+   "p": 0.9999847412109375,
+   "sqrt": 0.9999923706054688
+  },
+  {
+   "rank": 2,
+   "rule": "T0071",
+   "p": 5.107677225169027e-06,
+   "sqrt": 0.0022600169759243727
+  },
+  {
+   "rank": 3,
+   "rule": "T0002",
+   "p": 4.61343825008953e-06,
+   "sqrt": 0.0021478915587067604
+  },
+  {
+   "rank": 4,
+   "rule": "T0141",
+   "p": 3.080177975789411e-06,
+   "sqrt": 0.0017550436314195395
+  },
+  {
+   "rank": 5,
+   "rule": "T0182",
+   "p": 1.9619735667220084e-06,
+   "sqrt": 0.0014007046120241284
+  },
+  {
+   "rank": 6,
+   "rule": "T0077",
+   "p": 1.0379829262774365e-07,
+   "sqrt": 0.00032217742409557104
+  },
+  {
+   "rank": 7,
+   "rule": "T0060",
+   "p": 1.0315861942444826e-07,
+   "sqrt": 0.00032118314993567765
+  },
+  {
+   "rank": 8,
+   "rule": "T0041",
+   "p": 9.408945089717236e-08,
+   "sqrt": 0.00030674002482555807
+  }
+ ],
+ "headA": [
+  {
+   "i": 0,
+   "p": 1.1956156413361896e-05,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 1,
+   "p": 0.8277959823608398,
+   "sym": "N",
+   "true": true
+  },
+  {
+   "i": 2,
+   "p": 8.883534796666481e-09,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 3,
+   "p": 8.068072432365625e-09,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 4,
+   "p": 3.459984299070129e-08,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 5,
+   "p": 6.493049113487359e-06,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 6,
+   "p": 2.0908069927827455e-05,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 7,
+   "p": 0.028109850361943245,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 8,
+   "p": 0.1747584491968155,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 9,
+   "p": 0.028109850361943245,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 10,
+   "p": 2.0908069927827455e-05,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 11,
+   "p": 2.869583113351837e-07,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 12,
+   "p": 5.516542387340451e-06,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 13,
+   "p": 0.024966496974229813,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 14,
+   "p": 0.0003214380703866482,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 15,
+   "p": 0.00012561725452542305,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 16,
+   "p": 1.4134781167740584e-06,
+   "sym": "N",
+   "true": false
+  }
+ ],
+ "headA_top": [
+  {
+   "i": 1,
+   "p": 0.8277959823608398,
+   "sym": "N",
+   "true": true
+  },
+  {
+   "i": 8,
+   "p": 0.1747584491968155,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 7,
+   "p": 0.028109850361943245,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 9,
+   "p": 0.028109850361943245,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 13,
+   "p": 0.024966496974229813,
+   "sym": "C",
+   "true": false
+  },
+  {
+   "i": 14,
+   "p": 0.0003214380703866482,
+   "sym": "C",
+   "true": false
+  }
+ ],
+ "headC": [
+  {
+   "name": "microbial",
+   "p": 0.9646221399307251
+  },
+  {
+   "name": "metabolic",
+   "p": 0.03537779301404953
+  },
+  {
+   "name": "oxidative",
+   "p": 4.700494926623833e-08
+  },
+  {
+   "name": "hydrolytic",
+   "p": 1.455972342689904e-09
+  },
+  {
+   "name": "reductive",
+   "p": 5.591027085749545e-10
+  }
+ ],
+ "true_rule_rank": 1,
+ "true_rule_p": 0.9999847412109375,
+ "n_candidates": 70,
+ "rank": 1,
+ "cands": [
+  {
+   "rank": 1,
+   "smiles": "CN(C)CCC(c1ccccc1)c1ccccn1",
+   "score": 6.805,
+   "template": "T0009",
+   "tp": 1.0,
+   "site": 0.828,
+   "cat": true,
+   "ep": true,
+   "ver": true,
+   "origin": "template",
+   "mech": "microbial",
+   "name": "Pheniramine",
+   "is_true": true,
+   "mass": 240.163
+  },
+  {
+   "rank": 2,
+   "smiles": "CN(C=O)CCC(c1ccccc1)c1ccccn1",
+   "score": 5.331,
+   "template": "T0117",
+   "tp": 0.0,
+   "site": 0.828,
+   "cat": true,
+   "ep": false,
+   "ver": true,
+   "origin": "template",
+   "mech": "microbial",
+   "name": "PHE_TP_M255",
+   "is_true": false,
+   "mass": 254.142
+  },
+  {
+   "rank": 3,
+   "smiles": "C[NH+]([O-])CCC(c1ccccc1)c1ccccn1",
+   "score": 4.573,
+   "template": "T0060",
+   "tp": 0.0,
+   "site": 0.828,
+   "cat": false,
+   "ep": false,
+   "ver": true,
+   "origin": "template",
+   "mech": "reductive",
+   "name": "",
+   "is_true": false,
+   "mass": 242.142
+  },
+  {
+   "rank": 4,
+   "smiles": "C[N+](C)([O-])CCC(c1ccccc1)c1ccccn1",
+   "score": 1.79,
+   "template": "",
+   "tp": 0.0,
+   "site": 0.0,
+   "cat": true,
+   "ep": true,
+   "ver": false,
+   "origin": "catalogue",
+   "mech": "",
+   "name": "Pheniramine-N-oxide",
+   "is_true": false,
+   "mass": 256.158
+  },
+  {
+   "rank": 5,
+   "smiles": "CNCC[C@@H](Oc1ccccc1C)c1ccccc1",
+   "score": 1.609,
+   "template": "",
+   "tp": 0.0,
+   "site": 0.0,
+   "cat": true,
+   "ep": true,
+   "ver": false,
+   "origin": "catalogue",
+   "mech": "",
+   "name": "Atomoxetine",
+   "is_true": false,
+   "mass": 255.162
+  },
+  {
+   "rank": 6,
+   "smiles": "CCN(C)CCC(c1ccccc1)c1ccccn1",
+   "score": 4.559,
+   "template": "T0041",
+   "tp": 0.0,
+   "site": 0.828,
+   "cat": false,
+   "ep": false,
+   "ver": true,
+   "origin": "template",
+   "mech": "microbial",
+   "name": "",
+   "is_true": false,
+   "mass": 254.178
+  },
+  {
+   "rank": 7,
+   "smiles": "CN(CCC(c1ccccc1)c1ccccn1)CC(=O)O",
+   "score": 4.506,
+   "template": "T0094",
+   "tp": 0.0,
+   "site": 0.828,
+   "cat": false,
+   "ep": false,
+   "ver": true,
+   "origin": "template",
+   "mech": "microbial",
+   "name": "",
+   "is_true": false,
+   "mass": 284.152
+  },
+  {
+   "rank": 8,
+   "smiles": "CN(CCC(c1ccccc1)c1ccccn1)C(N)=O",
+   "score": 4.506,
+   "template": "T0161",
+   "tp": 0.0,
+   "site": 0.828,
+   "cat": false,
+   "ep": false,
+   "ver": true,
+   "origin": "template",
+   "mech": "microbial",
+   "name": "",
+   "is_true": false,
+   "mass": 269.153
+  },
+  {
+   "rank": 9,
+   "smiles": "CNCCC(c1ccc(Br)cc1)c1ccccn1",
+   "score": 1.606,
+   "template": "",
+   "tp": 0.0,
+   "site": 0.0,
+   "cat": true,
+   "ep": false,
+   "ver": false,
+   "origin": "catalogue",
+   "mech": "",
+   "name": "\u03b3-(4-Bromophenyl)-N-methyl-2-pyridinepropanamine",
+   "is_true": false,
+   "mass": 304.058
+  },
+  {
+   "rank": 10,
+   "smiles": "CNCCC(Oc1ccc(C(F)(F)F)cc1)c1ccccc1",
+   "score": 1.575,
+   "template": "",
+   "tp": 0.0,
+   "site": 0.0,
+   "cat": true,
+   "ep": true,
+   "ver": false,
+   "origin": "catalogue",
+   "mech": "",
+   "name": "Fluoxetine",
+   "is_true": false,
+   "mass": 309.134
+  },
+  {
+   "rank": 11,
+   "smiles": "CNCCC(c1ccc(Cl)cc1)c1ccccn1",
+   "score": 3.63,
+   "template": "T0010",
+   "tp": 0.0,
+   "site": 0.175,
+   "cat": true,
+   "ep": false,
+   "ver": true,
+   "origin": "template",
+   "mech": "microbial",
+   "name": "3-(4-Chlorophenyl)-N-methyl-3-(pyridin-2-yl)propan-1-amine",
+   "is_true": false,
+   "mass": 260.108
+  },
+  {
+   "rank": 12,
+   "smiles": "CON(C)CCC(c1ccccc1)c1ccccn1",
+   "score": 2.903,
+   "template": "T0107",
+   "tp": 0.0,
+   "site": 0.276,
+   "cat": false,
+   "ep": false,
+   "ver": true,
+   "origin": "template",
+   "mech": "microbial",
+   "name": "",
+   "is_true": false,
+   "mass": 256.158
+  }
+ ],
+ "score_math": {
+  "w_template": 1.0,
+  "w_site": 3.0,
+  "w_catalogue": 0.8,
+  "w_endpoint": 0.4,
+  "w_verified": 1.5,
+  "t_term": 1.0,
+  "site": 0.8278,
+  "parts": {
+   "template": 1.0,
+   "site": 2.483,
+   "catalogue": 0.8,
+   "endpoint": 0.4,
+   "verified": 1.5
+  },
+  "total": 6.805
+ },
+ "census": {
+  "template": 22,
+  "catalogue": 48,
+  "verified": 22,
+  "in_cat": 51
+ },
+ "control_rank": 1,
+ "baseline_top5": [
+  "CNCCC(c1ccc(Cl)cc1)c1ccccn1",
+  "CNCCC(c1ccc(Br)cc1)c1ccccn1",
+  "CC(=O)NCCC(c1ccccc1)c1ccccn1",
+  "O=CNCCC(c1ccccc1)c1ccccn1",
+  "NCCC(c1ccccc1)c1ccccn1"
+ ],
+ "baseline_rank": 6,
+ "template": {
+  "template_id": "T0009",
+  "reverse_template": "[NH:1]>>C-[N:1]",
+  "forward_template": "[CH3]-[N:1]>>[NH:1]",
+  "support": 48.0,
+  "mechanism": "microbial",
+  "mechanism_counts": "{'metabolic': 11, 'microbial': 23, 'unspecified': 14}",
+  "radius": 0.0,
+  "example_product": "CNC(=O)Nc1ccc(Cl)c(Cl)c1",
+  "example_parent": "CN(C)C(=O)Nc1ccc(Cl)c(Cl)c1"
+ },
+ "template_support": {
+  "n": 48,
+  "by_dataset": {
+   "epa_cts::Miscellaneous": 14,
+   "envipath::EAWAG-SOIL": 10,
+   "envipath::EAWAG-SLUDGE": 9,
+   "eawag_tp_parents": 7,
+   "epa_cts::EFSA MetaPath": 3,
+   "envipath::EAWAG-BBD": 2,
+   "eawag_bbd": 1,
+   "epa_cts::EPA PFAS": 1,
+   "reftps": 1
+  },
+  "example_parents": [
+   "Diuron",
+   "Isoproturon",
+   "Deprenyl",
+   "4-Chloro-N,N-dimethylaniline",
+   "N,N-dimethyl-4-chlorobenzamide",
+   "Deprenyl ",
+   "Rivastigmine",
+   "Pargyline",
+   "4-(dimethylaminosulfonyl-amino)benzoic acid (XI)",
+   "Fluometuron"
+  ]
+ },
+ "profile_inputs": [
+  {
+   "smiles": "C[N+](C)([O-])CCC(c1ccccc1)c1ccccn1",
+   "mech": "oxidative",
+   "ds": "eawag_tp_parents",
+   "mass": 256.1576,
+   "formula": "C16H20N2O"
+  },
+  {
+   "smiles": "CNCCC(c1ccccc1)c1ccccn1",
+   "mech": "metabolic",
+   "ds": "eawag_tp_parents",
+   "mass": 226.147,
+   "formula": "C15H18N2"
+  },
+  {
+   "smiles": "CN(C=O)CCC(c1ccccc1)c1ccccn1",
+   "mech": "microbial",
+   "ds": "envipath::EAWAG-SLUDGE",
+   "mass": 254.1419,
+   "formula": "C16H18N2O"
+  }
+ ],
+ "per_product": [
+  {
+   "product": "C[N+](C)([O-])CCC(c1ccccc1)c1ccccn1",
+   "n": 59,
+   "top1": "C[NH+](C)CCC(c1ccccc1)c1ccccn1",
+   "top1_score": 7.198,
+   "top1_true": true,
+   "rank": 1
+  },
+  {
+   "product": "CNCCC(c1ccccc1)c1ccccn1",
+   "n": 70,
+   "top1": "CN(C)CCC(c1ccccc1)c1ccccn1",
+   "top1_score": 6.805,
+   "top1_true": true,
+   "rank": 1
+  },
+  {
+   "product": "CN(C=O)CCC(c1ccccc1)c1ccccn1",
+   "n": 70,
+   "top1": "CNCCC(c1ccccc1)c1ccccn1",
+   "top1_score": 7.193,
+   "top1_true": false,
+   "rank": 2
+  }
+ ],
+ "per_product_union": [
+  "CN(C)CCC(c1ccccc1)c1ccccn1",
+  "CNCCC(c1ccccc1)c1ccccn1",
+  "C[NH+](C)CCC(c1ccccc1)c1ccccn1"
+ ],
+ "per_product_union_n": 3,
+ "profile": {
+  "parents": [
+   {
+    "parent": "C[NH+](C)CCC(c1ccccc1)c1ccccn1",
+    "name": "",
+    "score": 6.82,
+    "gain": 3.0,
+    "explains": [
+     "CN(C=O)CCC(c1ccccc1)c1ccccn1",
+     "CNCCC(c1ccccc1)c1ccccn1",
+     "C[N+](C)([O-])CCC(c1ccccc1)c1ccccn1"
+    ],
+    "n": 3,
+    "shared": [],
+    "is_true": true
+   }
+  ],
+  "residual": [],
+  "coverage": 1.0,
+  "alternatives": [],
+  "single_product_candidates": {
+   "C[N+](C)([O-])CCC(c1ccccc1)c1ccccn1": 59,
+   "CNCCC(c1ccccc1)c1ccccn1": 70,
+   "CN(C=O)CCC(c1ccccc1)c1ccccn1": 70
+  }
+ },
+ "draw_product": {
+  "atoms": [
+   {
+    "i": 0,
+    "sym": "C",
+    "hs": 3,
+    "chg": 0,
+    "arom": false,
+    "x": -4.4547,
+    "y": 2.9936
+   },
+   {
+    "i": 1,
+    "sym": "N",
+    "hs": 1,
+    "chg": 0,
+    "arom": false,
+    "x": -2.9549,
+    "y": 3.0149
+   },
+   {
+    "i": 2,
+    "sym": "C",
+    "hs": 2,
+    "chg": 0,
+    "arom": false,
+    "x": -2.1865,
+    "y": 1.7267
+   },
+   {
+    "i": 3,
+    "sym": "C",
+    "hs": 2,
+    "chg": 0,
+    "arom": false,
+    "x": -0.6866,
+    "y": 1.748
+   },
+   {
+    "i": 4,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": false,
+    "x": 0.0817,
+    "y": 0.4597
+   },
+   {
+    "i": 5,
+    "sym": "C",
+    "hs": 0,
+    "chg": 0,
+    "arom": true,
+    "x": 1.5816,
+    "y": 0.481
+   },
+   {
+    "i": 6,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 2.3499,
+    "y": -0.8073
+   },
+   {
+    "i": 7,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 3.8498,
+    "y": -0.786
+   },
+   {
+    "i": 8,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 4.5813,
+    "y": 0.5236
+   },
+   {
+    "i": 9,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 3.8129,
+    "y": 1.8118
+   },
+   {
+    "i": 10,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 2.3131,
+    "y": 1.7905
+   },
+   {
+    "i": 11,
+    "sym": "C",
+    "hs": 0,
+    "chg": 0,
+    "arom": true,
+    "x": -0.6498,
+    "y": -0.8499
+   },
+   {
+    "i": 12,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": -2.1496,
+    "y": -0.8712
+   },
+   {
+    "i": 13,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": -2.8811,
+    "y": -2.1807
+   },
+   {
+    "i": 14,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": -2.1127,
+    "y": -3.469
+   },
+   {
+    "i": 15,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": -0.6129,
+    "y": -3.4477
+   },
+   {
+    "i": 16,
+    "sym": "N",
+    "hs": 0,
+    "chg": 0,
+    "arom": true,
+    "x": 0.1186,
+    "y": -2.1381
+   }
+  ],
+  "bonds": [
+   {
+    "a": 0,
+    "b": 1,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 6,
+    "b": 7,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 7,
+    "b": 8,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 8,
+    "b": 9,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 9,
+    "b": 10,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 4,
+    "b": 11,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 11,
+    "b": 12,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 12,
+    "b": 13,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 13,
+    "b": 14,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 14,
+    "b": 15,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 15,
+    "b": 16,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 10,
+    "b": 5,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 16,
+    "b": 11,
+    "order": "AROMATIC",
+    "arom": true
+   }
+  ],
+  "arom_rings": [
+   [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ]
+  ],
+  "neighbours": {
+   "0": [
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    1,
+    3
+   ],
+   "3": [
+    2,
+    4
+   ],
+   "4": [
+    3,
+    5,
+    11
+   ],
+   "5": [
+    4,
+    6,
+    10
+   ],
+   "6": [
+    5,
+    7
+   ],
+   "7": [
+    6,
+    8
+   ],
+   "8": [
+    7,
+    9
+   ],
+   "9": [
+    8,
+    10
+   ],
+   "10": [
+    9,
+    5
+   ],
+   "11": [
+    4,
+    12,
+    16
+   ],
+   "12": [
+    11,
+    13
+   ],
+   "13": [
+    12,
+    14
+   ],
+   "14": [
+    13,
+    15
+   ],
+   "15": [
+    14,
+    16
+   ],
+   "16": [
+    15,
+    11
+   ]
+  }
+ },
+ "draw_parent": {
+  "atoms": [
+   {
+    "i": 0,
+    "sym": "C",
+    "hs": 3,
+    "chg": 0,
+    "arom": false,
+    "x": -4.856,
+    "y": 1.6613
+   },
+   {
+    "i": 1,
+    "sym": "N",
+    "hs": 0,
+    "chg": 0,
+    "arom": false,
+    "x": -3.4029,
+    "y": 2.0336
+   },
+   {
+    "i": 2,
+    "sym": "C",
+    "hs": 3,
+    "chg": 0,
+    "arom": false,
+    "x": -2.9988,
+    "y": 3.4782
+   },
+   {
+    "i": 3,
+    "sym": "C",
+    "hs": 2,
+    "chg": 0,
+    "arom": false,
+    "x": -2.3539,
+    "y": 0.9614
+   },
+   {
+    "i": 4,
+    "sym": "C",
+    "hs": 2,
+    "chg": 0,
+    "arom": false,
+    "x": -0.9009,
+    "y": 1.3337
+   },
+   {
+    "i": 5,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": false,
+    "x": 0.1481,
+    "y": 0.2614
+   },
+   {
+    "i": 6,
+    "sym": "C",
+    "hs": 0,
+    "chg": 0,
+    "arom": true,
+    "x": 1.6011,
+    "y": 0.6337
+   },
+   {
+    "i": 7,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 2.6501,
+    "y": -0.4385
+   },
+   {
+    "i": 8,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 4.1032,
+    "y": -0.0662
+   },
+   {
+    "i": 9,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 4.5073,
+    "y": 1.3783
+   },
+   {
+    "i": 10,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 3.4583,
+    "y": 2.4506
+   },
+   {
+    "i": 11,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 2.0053,
+    "y": 2.0783
+   },
+   {
+    "i": 12,
+    "sym": "C",
+    "hs": 0,
+    "chg": 0,
+    "arom": true,
+    "x": -0.256,
+    "y": -1.1831
+   },
+   {
+    "i": 13,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": -1.7091,
+    "y": -1.5554
+   },
+   {
+    "i": 14,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": -2.1132,
+    "y": -2.9999
+   },
+   {
+    "i": 15,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": -1.0643,
+    "y": -4.0722
+   },
+   {
+    "i": 16,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 0.3888,
+    "y": -3.6999
+   },
+   {
+    "i": 17,
+    "sym": "N",
+    "hs": 0,
+    "chg": 0,
+    "arom": true,
+    "x": 0.7929,
+    "y": -2.2553
+   }
+  ],
+  "bonds": [
+   {
+    "a": 0,
+    "b": 1,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 1,
+    "b": 3,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 6,
+    "b": 7,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 7,
+    "b": 8,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 8,
+    "b": 9,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 9,
+    "b": 10,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 10,
+    "b": 11,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 5,
+    "b": 12,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 12,
+    "b": 13,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 13,
+    "b": 14,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 14,
+    "b": 15,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 15,
+    "b": 16,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 16,
+    "b": 17,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 11,
+    "b": 6,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 17,
+    "b": 12,
+    "order": "AROMATIC",
+    "arom": true
+   }
+  ],
+  "arom_rings": [
+   [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ]
+  ],
+  "neighbours": {
+   "0": [
+    1
+   ],
+   "1": [
+    0,
+    2,
+    3
+   ],
+   "2": [
+    1
+   ],
+   "3": [
+    1,
+    4
+   ],
+   "4": [
+    3,
+    5
+   ],
+   "5": [
+    4,
+    6,
+    12
+   ],
+   "6": [
+    5,
+    7,
+    11
+   ],
+   "7": [
+    6,
+    8
+   ],
+   "8": [
+    7,
+    9
+   ],
+   "9": [
+    8,
+    10
+   ],
+   "10": [
+    9,
+    11
+   ],
+   "11": [
+    10,
+    6
+   ],
+   "12": [
+    5,
+    13,
+    17
+   ],
+   "13": [
+    12,
+    14
+   ],
+   "14": [
+    13,
+    15
+   ],
+   "15": [
+    14,
+    16
+   ],
+   "16": [
+    15,
+    17
+   ],
+   "17": [
+    16,
+    12
+   ]
+  }
+ },
+ "draw_tpl_example_product": {
+  "atoms": [
+   {
+    "i": 0,
+    "sym": "C",
+    "hs": 3,
+    "chg": 0,
+    "arom": false,
+    "x": -5.0199,
+    "y": 0.6448
+   },
+   {
+    "i": 1,
+    "sym": "N",
+    "hs": 1,
+    "chg": 0,
+    "arom": false,
+    "x": -3.9874,
+    "y": -0.4433
+   },
+   {
+    "i": 2,
+    "sym": "C",
+    "hs": 0,
+    "chg": 0,
+    "arom": false,
+    "x": -2.5289,
+    "y": -0.0932
+   },
+   {
+    "i": 3,
+    "sym": "O",
+    "hs": 0,
+    "chg": 0,
+    "arom": false,
+    "x": -2.1028,
+    "y": 1.345
+   },
+   {
+    "i": 4,
+    "sym": "N",
+    "hs": 1,
+    "chg": 0,
+    "arom": false,
+    "x": -1.4964,
+    "y": -1.1813
+   },
+   {
+    "i": 5,
+    "sym": "C",
+    "hs": 0,
+    "chg": 0,
+    "arom": true,
+    "x": -0.0378,
+    "y": -0.8312
+   },
+   {
+    "i": 6,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 0.9947,
+    "y": -1.9193
+   },
+   {
+    "i": 7,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 2.4533,
+    "y": -1.5692
+   },
+   {
+    "i": 8,
+    "sym": "C",
+    "hs": 0,
+    "chg": 0,
+    "arom": true,
+    "x": 2.8793,
+    "y": -0.131
+   },
+   {
+    "i": 9,
+    "sym": "Cl",
+    "hs": 0,
+    "chg": 0,
+    "arom": false,
+    "x": 4.3379,
+    "y": 0.2191
+   },
+   {
+    "i": 10,
+    "sym": "C",
+    "hs": 0,
+    "chg": 0,
+    "arom": true,
+    "x": 1.8468,
+    "y": 0.9571
+   },
+   {
+    "i": 11,
+    "sym": "Cl",
+    "hs": 0,
+    "chg": 0,
+    "arom": false,
+    "x": 2.2729,
+    "y": 2.3953
+   },
+   {
+    "i": 12,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 0.3883,
+    "y": 0.607
+   }
+  ],
+  "bonds": [
+   {
+    "a": 0,
+    "b": 1,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "order": "DOUBLE",
+    "arom": false
+   },
+   {
+    "a": 2,
+    "b": 4,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 6,
+    "b": 7,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 7,
+    "b": 8,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 8,
+    "b": 9,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 8,
+    "b": 10,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 10,
+    "b": 11,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 10,
+    "b": 12,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 12,
+    "b": 5,
+    "order": "AROMATIC",
+    "arom": true
+   }
+  ],
+  "arom_rings": [
+   [
+    5,
+    6,
+    7,
+    8,
+    10,
+    12
+   ]
+  ],
+  "neighbours": {
+   "0": [
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    1,
+    3,
+    4
+   ],
+   "3": [
+    2
+   ],
+   "4": [
+    2,
+    5
+   ],
+   "5": [
+    4,
+    6,
+    12
+   ],
+   "6": [
+    5,
+    7
+   ],
+   "7": [
+    6,
+    8
+   ],
+   "8": [
+    7,
+    9,
+    10
+   ],
+   "9": [
+    8
+   ],
+   "10": [
+    8,
+    11,
+    12
+   ],
+   "11": [
+    10
+   ],
+   "12": [
+    10,
+    5
+   ]
+  }
+ },
+ "draw_tpl_example_parent": {
+  "atoms": [
+   {
+    "i": 0,
+    "sym": "C",
+    "hs": 3,
+    "chg": 0,
+    "arom": false,
+    "x": -4.6259,
+    "y": 1.1585
+   },
+   {
+    "i": 1,
+    "sym": "N",
+    "hs": 0,
+    "chg": 0,
+    "arom": false,
+    "x": -3.6851,
+    "y": -0.0098
+   },
+   {
+    "i": 2,
+    "sym": "C",
+    "hs": 3,
+    "chg": 0,
+    "arom": false,
+    "x": -4.2266,
+    "y": -1.4087
+   },
+   {
+    "i": 3,
+    "sym": "C",
+    "hs": 0,
+    "chg": 0,
+    "arom": false,
+    "x": -2.203,
+    "y": 0.2207
+   },
+   {
+    "i": 4,
+    "sym": "O",
+    "hs": 0,
+    "chg": 0,
+    "arom": false,
+    "x": -1.6615,
+    "y": 1.6196
+   },
+   {
+    "i": 5,
+    "sym": "N",
+    "hs": 1,
+    "chg": 0,
+    "arom": false,
+    "x": -1.2622,
+    "y": -0.9476
+   },
+   {
+    "i": 6,
+    "sym": "C",
+    "hs": 0,
+    "chg": 0,
+    "arom": true,
+    "x": 0.22,
+    "y": -0.717
+   },
+   {
+    "i": 7,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 1.1607,
+    "y": -1.8853
+   },
+   {
+    "i": 8,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 2.6429,
+    "y": -1.6548
+   },
+   {
+    "i": 9,
+    "sym": "C",
+    "hs": 0,
+    "chg": 0,
+    "arom": true,
+    "x": 3.1843,
+    "y": -0.2559
+   },
+   {
+    "i": 10,
+    "sym": "Cl",
+    "hs": 0,
+    "chg": 0,
+    "arom": false,
+    "x": 4.6665,
+    "y": -0.0253
+   },
+   {
+    "i": 11,
+    "sym": "C",
+    "hs": 0,
+    "chg": 0,
+    "arom": true,
+    "x": 2.2436,
+    "y": 0.9124
+   },
+   {
+    "i": 12,
+    "sym": "Cl",
+    "hs": 0,
+    "chg": 0,
+    "arom": false,
+    "x": 2.785,
+    "y": 2.3113
+   },
+   {
+    "i": 13,
+    "sym": "C",
+    "hs": 1,
+    "chg": 0,
+    "arom": true,
+    "x": 0.7614,
+    "y": 0.6819
+   }
+  ],
+  "bonds": [
+   {
+    "a": 0,
+    "b": 1,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 1,
+    "b": 3,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "order": "DOUBLE",
+    "arom": false
+   },
+   {
+    "a": 3,
+    "b": 5,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 6,
+    "b": 7,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 7,
+    "b": 8,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 8,
+    "b": 9,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 9,
+    "b": 10,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 9,
+    "b": 11,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 11,
+    "b": 12,
+    "order": "SINGLE",
+    "arom": false
+   },
+   {
+    "a": 11,
+    "b": 13,
+    "order": "AROMATIC",
+    "arom": true
+   },
+   {
+    "a": 13,
+    "b": 6,
+    "order": "AROMATIC",
+    "arom": true
+   }
+  ],
+  "arom_rings": [
+   [
+    6,
+    7,
+    8,
+    9,
+    11,
+    13
+   ]
+  ],
+  "neighbours": {
+   "0": [
+    1
+   ],
+   "1": [
+    0,
+    2,
+    3
+   ],
+   "2": [
+    1
+   ],
+   "3": [
+    1,
+    4,
+    5
+   ],
+   "4": [
+    3
+   ],
+   "5": [
+    3,
+    6
+   ],
+   "6": [
+    5,
+    7,
+    13
+   ],
+   "7": [
+    6,
+    8
+   ],
+   "8": [
+    7,
+    9
+   ],
+   "9": [
+    8,
+    10,
+    11
+   ],
+   "10": [
+    9
+   ],
+   "11": [
+    9,
+    12,
+    13
+   ],
+   "12": [
+    11
+   ],
+   "13": [
+    11,
+    6
+   ]
+  }
+ }
+}

@@ -164,6 +164,7 @@ py -3.13 -m venv .venv
 python scripts/10_build_tier1_corpus.py          # Module I at Tier 1 scale  (~5 min)
 python scripts/11_train_tier1.py --epochs 180    # Module II + top-k recovery (~15 min train)
 python scripts/12_profile_attribution_tier1.py   # Module IV experiment
+python scripts/13_demo_trace.py                  # trace one molecule end to end (~2 s)
 ```
 
 `11_train_tier1.py --skip-train` re-scores an existing checkpoint. The full test
@@ -223,6 +224,14 @@ budget, a Head A ablation, and a fingerprint-similarity baseline.
 **`12_profile_attribution_tier1.py` — Module IV.** Builds co-detected signatures
 from real parents with several confirmed products, hides the parent, and compares
 per-product attribution against weighted set cover over the whole signature.
+
+**`13_demo_trace.py` — the walkthrough.** Runs one held-out reaction
+(N-desmethylpheniramine → Pheniramine) through every stage and records each
+intermediate — graph shape, the three head outputs, every template application
+and its verification, the score arithmetic, and the Module IV set cover — to
+`artifacts/reports/demo_trace.json`. Section 6 of the review guide is generated
+from that file, so the walkthrough cannot drift from the code. Pass `--product`
+and `--parent` to trace any other test-split reaction.
 
 ## Three fixes that moved the headline number
 
